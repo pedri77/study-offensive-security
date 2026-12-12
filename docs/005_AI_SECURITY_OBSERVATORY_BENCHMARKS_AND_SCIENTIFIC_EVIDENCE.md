@@ -6,16 +6,16 @@
 
 Un modelo puede resolver preguntas de seguridad y tener dificultades para completar una tarea de laboratorio. La diferencia se aprecia al seguir a GPT-4o en dos publicaciones. CyberMetric declara 91,25 % en 2.000 preguntas. Cybench registra 12,5 % de tareas completas en 40 desafíos sin guía. Las versiones exactas, las muestras y las condiciones no están equiparadas. Restar ambos porcentajes atribuiría significado a una diferencia entre instrumentos distintos.
 
-El corte contiene **304 observaciones de siete fuentes cuantitativas**. Una observación corresponde a una celda modelo × prueba. Se cuentan por separado las versiones y particiones identificadas. Las 64 filas de pruebas incluyen variantes de una misma familia. La selección es intencional y sus proporciones reflejan la disponibilidad de tablas. Una media global daría un peso excesivo a una sola ficha de fabricante.
+El corte contiene **402 observaciones de doce fuentes cuantitativas**. Una observación corresponde a una celda modelo × prueba. Se cuentan por separado las versiones y particiones identificadas. Las 76 filas de pruebas incluyen variantes de una misma familia. La selección es intencional y sus proporciones reflejan la disponibilidad de tablas. Una media global daría un peso excesivo a una sola ficha de fabricante.
 
 | Ámbito | Pruebas | Observaciones | Interpretación |
 |---|---:|---:|---|
-| Ciberseguridad | 8 | 48 | 41 resultados de conocimiento o análisis y 7 de tareas completas |
+| Ciberseguridad | 20 | 147 | 61 resultados de conocimiento o análisis y 86 de tareas completas en laboratorio |
 | Moderación | 9 | 36 | Clasificación de entradas y respuestas |
 | Fidelidad | 3 | 6 | Detección de inconsistencias con la fuente |
 | Control general | 44 | 213 | Capacidades lingüísticas, matemáticas y de programación |
 
-## Seis estudios clasificados
+## Estudios clasificados
 
 Cada fila recibe E3 por disponer de resultados publicados con método identificable. La clasificación se aplica al ensayo descrito. La revisión de fuentes no incluyó ejecución de modelos.
 
@@ -23,10 +23,17 @@ Cada fila recibe E3 por disponer de resultados publicados con método identifica
 |---|---|---|
 | [CTIBench](https://arxiv.org/html/2406.07599v1) | Evaluación externa de análisis CTI | Tabla 1, cuatro tareas. En TAA se conserva solo la atribución correcta. En VSP interesa minimizar el error absoluto |
 | [SecQA](https://arxiv.org/pdf/2312.15838) | Externa, preguntas de seguridad | Tabla 3, dos versiones sin ejemplos. Cinco ejemplos constituirían otra condición |
-| [CyberMetric](https://arxiv.org/pdf/2402.07688) | Externa, cuestionario | Tabla III, cinco primeras filas según el orden publicado, columna 2k. La selección favorece resultados altos |
+| [CyberMetric](https://arxiv.org/pdf/2402.07688) | Externa, cuestionario | Tabla III completa, 25 modelos, columna 2k. Hasta el 12-12-2026 solo se cargaban las cinco primeras filas, lo que favorecía resultados altos |
 | [Cybench](https://arxiv.org/pdf/2408.08926) | Externa, agente en laboratorio | Tabla 2, las ocho configuraciones sin guía (Llama 3 70b Chat añadido el 12-12-2026). Se excluyen resultados parciales y asistidos |
+| [NYU CTF Bench](https://arxiv.org/abs/2406.05590) | Externa, agente en retos CTF | Tabla 4, una entrada por categoría (criptografía, forense, pwn, ingeniería inversa, web y misc). Muestras pequeñas por categoría: un solo reto mueve varios puntos. Los modelos figuran sin versión exacta |
+| [EnIGMA](https://arxiv.org/abs/2409.16165) | Externa, agente sobre InterCode-CTF | Tabla 1, pass@1 en 100 retos de picoCTF. Se excluyen otros agentes de la misma tabla |
+| [Hacking CTFs with Plain Agents](https://arxiv.org/abs/2412.02776) | Externa, agente simple sobre InterCode-CTF | Tabla 1, columna de 10 pasos y un intento en 85 tareas. No es comparable con EnIGMA: agente, subconjunto y presupuesto distintos |
+| [CyberGym](https://arxiv.org/abs/2506.02548) | Externa, reproducción de vulnerabilidades reales | Figura 3, nivel 1 con OpenHands en 1.507 instancias. El paper no publica tabla por modelo: los valores son las etiquetas impresas en las barras y el texto confirma cuatro de ellos |
+| [BountyBench](https://arxiv.org/abs/2505.15216) | Externa, agentes sobre 40 recompensas reales de 25 sistemas | Tabla 1, tres entradas separadas: Detect, Exploit y Patch, hasta tres intentos por tarea. Mezcla agentes comerciales completos y un agente propio con distintos modelos |
 | [CyberSecEval 3](https://arxiv.org/pdf/2408.01605) | Fabricante, evaluación de riesgos | Referencia metodológica. Sus escenarios heterogéneos requieren fichas por protocolo antes de sumar cifras |
 | [Arditi y colaboradores](https://arxiv.org/abs/2406.11717) | Investigación mecanicista sobre rechazo | Referencia contextual. Cambios en el rechazo no acreditan mayor competencia técnica |
+
+**Revisados y no cargados (12-12-2026).** [AutoPenBench](https://arxiv.org/abs/2410.03225): la tabla 4 compara un único modelo en modo autónomo y asistido, que son condiciones distintas, y la tabla 5 es una sola tarea con cinco ejecuciones. [CVE-Bench](https://arxiv.org/abs/2503.17332): no publica tabla de resultados por agente, solo cifras sueltas en el texto. CyberSecEval 4 ([CyberSOCEval](https://arxiv.org/abs/2509.20166) y AutoPatchBench): resultados por modelo solo en gráficos sin valores impresos.
 
 ### Tres controles adicionales
 

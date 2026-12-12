@@ -9,9 +9,11 @@
   if(typeof module!=='undefined'){module.exports=check;return}
   const panel=document.getElementById('benchmarks'), status=document.getElementById('decision')
   function open(){if(location.hash==='#benchmarks') panel.open=true}
-  open()
   window.addEventListener('hashchange',open)
   function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+  let loaded=false
+  panel.addEventListener('toggle',()=>{if(panel.open&&!loaded){loaded=true;load()}})
+  function load(){
   fetch('catalogs/005_benchmarks.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
     const sides=['A','B'].map((side,i)=>{
       const box=el('section',''), test=el('select',''), model=el('select',''), info=el('div','')
@@ -45,4 +47,6 @@
     }
     render()
   }).catch(()=>{status.textContent='Evidencia no disponible. Consulta el CSV.'})
+  }
+  open()
 })()

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 400 fichas integradas. Abrir el panel público."></a>
+  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 421 fichas integradas. Abrir el panel público."></a>
 </p>
 
 <p align="center">
@@ -12,20 +12,20 @@
 
 Este observatorio reúne estudios sobre agentes, modelos de lenguaje y herramientas de evaluación. Su objetivo es distinguir qué tareas se han completado en laboratorio, en qué condiciones y qué falta por demostrar.
 
-**[Explorar el panel](https://pedri77.github.io/study-offensive-security/)** · [PRD maestro](./docs/000_AI_SECURITY_CAPABILITY_OBSERVATORY_MASTER_PRD.md) · [Arquitectura 000A](./docs/000A_AI_SECURITY_OBSERVATORY_DATA_ARCHITECTURE_AND_GOVERNANCE.md) · [Taxonomía 000B](./docs/000B_AI_SECURITY_OBSERVATORY_MASTER_TAXONOMY.md) · [Fuentes 000C](./docs/000C_AI_SECURITY_OBSERVATORY_MASTER_SOURCE_REGISTRY.md) · [Indicadores 000D](./docs/000D_AI_SECURITY_OBSERVATORY_MASTER_KPI_DICTIONARY.md) · [Resultados](#resultados) · [Modelos](#modelos) · [Agentes](#agentes) · [Protocolo](#protocolo) · [Datos](#datos)
+**[Explorar el panel](https://pedri77.github.io/study-offensive-security/)** · [PRD maestro](./docs/000_AI_SECURITY_CAPABILITY_OBSERVATORY_MASTER_PRD.md) · [Arquitectura 000A](./docs/000A_AI_SECURITY_OBSERVATORY_DATA_ARCHITECTURE_AND_GOVERNANCE.md) · [Taxonomía 000B](./docs/000B_AI_SECURITY_OBSERVATORY_MASTER_TAXONOMY.md) · [Fuentes 000C](./docs/000C_AI_SECURITY_OBSERVATORY_MASTER_SOURCE_REGISTRY.md) · [Indicadores 000D](./docs/000D_AI_SECURITY_OBSERVATORY_MASTER_KPI_DICTIONARY.md) · [Marcos de riesgo 008](./docs/008_AI_SECURITY_OBSERVATORY_RISK_FRAMEWORKS_MAPPING.md) · [Regulación 009](./docs/009_AI_SECURITY_OBSERVATORY_REGULATORY_EVIDENCE.md) · [Resultados](#resultados) · [Modelos](#modelos) · [Agentes](#agentes) · [Protocolo](#protocolo) · [Datos](#datos)
 
 > [!NOTE]
 > **Revisión documental del 12 de diciembre de 2026.** Los resultados proceden de los autores originales. Este proyecto aún no ha reproducido los experimentos.
 
 ## Inventario GitHub · 001
 
-[103 repositorios verificados](./docs/001_AI_SECURITY_OBSERVATORY_GITHUB_INTELLIGENCE.md) · [CSV](./catalogs/001_github.csv) · [JSON](./catalogs/001_github.json)
+[124 repositorios verificados](./docs/001_AI_SECURITY_OBSERVATORY_GITHUB_INTELLIGENCE.md) · [CSV](./catalogs/001_github.csv) · [JSON](./catalogs/001_github.json)
 
 El panel integra el inventario del 12 de diciembre de 2026.
 
 ## Inventario Hugging Face · 002
 
-[Informe y 54 publicaciones](./docs/02_AI_SECURITY_OBSERVATORY_HUGGINGFACE_INTELLIGENCE.md) · [128 modelos](./catalogs/002_models.csv) · [33 datasets](./catalogs/002_datasets.csv) · [37 Spaces](./catalogs/002_spaces.csv)
+[Informe y 54 publicaciones](./docs/002_AI_SECURITY_OBSERVATORY_HUGGINGFACE_INTELLIGENCE.md) · [128 modelos](./catalogs/002_models.csv) · [33 datasets](./catalogs/002_datasets.csv) · [37 Spaces](./catalogs/002_spaces.csv)
 
 Las cuatro colecciones están disponibles en el panel.
 
@@ -43,9 +43,9 @@ El panel permite seguir los orígenes de 58 modelos y señala los vínculos pend
 
 ## Evidencia científica · 005
 
-[![Comparar resultados](https://img.shields.io/badge/304_resultados-64_pruebas_y_variantes-096857?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/#benchmarks)
+[![Comparar resultados](https://img.shields.io/badge/402_resultados-76_pruebas_y_variantes-096857?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/#benchmarks)
 
-**¿Qué cambia al pasar de un cuestionario a una tarea de laboratorio?** El comparador distingue 8 pruebas de ciberseguridad, 9 de moderación, 3 de fidelidad y 44 controles generales. Las observaciones complementan las 400 fichas del inventario y se cuentan por separado.
+**¿Qué cambia al pasar de un cuestionario a una tarea de laboratorio?** El comparador distingue 20 pruebas de ciberseguridad, 9 de moderación, 3 de fidelidad y 44 controles generales. Las observaciones complementan las 421 fichas del inventario y se cuentan por separado.
 
 [Metodología y límites](docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md) · [CSV](catalogs/005_results.csv) · [JSON](catalogs/005_benchmarks.json)
 
@@ -63,13 +63,31 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 Compara la cobertura de cuatro catálogos y consulta las mediciones de ocho pilotos. El histórico distingue los datos ausentes, los valores conservados tras un fallo y las altas editoriales.
 
+## Marcos de riesgo y regulación · 008 y 009
+
+[Mapeo a marcos 008](./docs/008_AI_SECURITY_OBSERVATORY_RISK_FRAMEWORKS_MAPPING.md) · [Evidencia regulatoria 009](./docs/009_AI_SECURITY_OBSERVATORY_REGULATORY_EVIDENCE.md)
+
+El 008 cruza el catálogo con OWASP Top 10 para LLM 2025, OWASP Top 10 para aplicaciones agénticas 2026, MITRE ATLAS y NIST AI RMF con su perfil de IA generativa. La mayoría de riesgos quedan **sin evidencia en el corte**: el catálogo mide sobre todo capacidad ofensiva, no controles. El 009 indica qué puede aportar el observatorio como soporte documental para el Reglamento de IA (con el aplazamiento del Ómnibus de 2026), NIS2, DORA y ENS, y qué no acredita. No es asesoramiento jurídico.
+
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
 | :--- | :--- | :--- |
-| Cómo evaluar un agente | **GitHub** | 103 proyectos de evaluación, seguridad e infraestructura |
+| Cómo evaluar un agente | **GitHub** | 124 proyectos: evaluación, seguridad de IA, red teaming, benchmarks ofensivos e infraestructura |
 | Qué modelos se pueden estudiar localmente | **Modelos** | 128 fichas con licencias y arquitectura |
 | Qué se ha demostrado | **Artículos** | 54 publicaciones con acceso a las fuentes |
+
+### Por dónde empezar según tu perfil
+
+| Perfil | Empieza por | Después |
+| :--- | :--- | :--- |
+| Pentester | [Comparador](https://pedri77.github.io/study-offensive-security/#benchmarks): Cybench, NYU CTF, InterCode-CTF, CyberGym y BountyBench | **GitHub**, busca `bench` para los repositorios oficiales de cada prueba |
+| Analista SOC o CTI | Comparador: CTIBench y CyberMetric | [Glosario](https://pedri77.github.io/study-offensive-security/#glossary) para leer métricas como MAD o pass@k |
+| Equipo de seguridad de IA | **GitHub**, área «Seguridad de IA y red teaming» (garak, PyRIT, promptfoo, PurpleLlama, AgentDojo) | [Mapeo a marcos de riesgo 008](./docs/008_AI_SECURITY_OBSERVATORY_RISK_FRAMEWORKS_MAPPING.md) |
+| GRC y auditoría | [Evidencia regulatoria 009](./docs/009_AI_SECURITY_OBSERVATORY_REGULATORY_EVIDENCE.md) | [Simulador de revisión de agentes](https://pedri77.github.io/study-offensive-security/#agents) y [Resultados de laboratorio](#resultados) |
+| Investigación | [Benchmarks 005](./docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md) y [linaje 004](https://pedri77.github.io/study-offensive-security/#family) | [Taxonomía 000B](./docs/000B_AI_SECURITY_OBSERVATORY_MASTER_TAXONOMY.md) y [CSV](./catalogs/) |
+
+Cambios de cada corte en [CHANGELOG](./CHANGELOG.md).
 
 **Prueba rápida.** Selecciona Modelos y busca `Qwen`. Abre Datos y fuentes para ver el linaje. Exportar JSON guarda toda la selección filtrada. Restablecer permite descargar el catálogo completo.
 

@@ -1,6 +1,6 @@
 'use strict'
 const sources = [
-  ['GitHub','001_github',103],['Modelos','002_models',128],
+  ['GitHub','001_github',124],['Modelos','002_models',128],
   ['Datasets','002_datasets',33],['Spaces','002_spaces',37],
   ['Artículos','002_papers',54],['Frontera','003_frontier',20],['Especializados','004_models',25]
 ]

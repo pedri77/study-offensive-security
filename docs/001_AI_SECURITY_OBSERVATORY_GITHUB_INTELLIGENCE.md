@@ -1,6 +1,6 @@
 # 001 · GitHub Intelligence
 
-**Corte del 12 de diciembre de 2026 · 103 repositorios públicos · 83 cuentas propietarias · 11 áreas**
+**Corte del 12 de diciembre de 2026 · 124 repositorios públicos · 100 cuentas propietarias · 13 áreas**
 
 [Inventario CSV](../catalogs/001_github.csv) · [Inventario JSON](../catalogs/001_github.json) · [Manifiestos Python](../catalogs/001_python.json) · [Pruebas](../tests/001/check.py) · [Diccionario de indicadores](./000D_AI_SECURITY_OBSERVATORY_MASTER_KPI_DICTIONARY.md)
 
@@ -8,10 +8,12 @@
 
 Se han verificado la identidad pública, la rama predeterminada y un commit de referencia para cada proyecto. De 110 nombres consultados, 104 resolvieron a repositorios públicos. Dos nombres de AIF360 correspondían al mismo ID. El inventario resultante contiene los cinco proyectos originales y 98 incorporaciones para revisión editorial.
 
-- **77 de 103** presentaban una fecha de commit de cabecera entre el 13 de noviembre y el 12 de diciembre de 2026, ambas fechas UTC incluidas. El dato procede del commit, no de pushed_at. No sustituye a ACT05 ni demuestra mantenimiento continuado.
-- **Tres archivados**: [google/BIG-bench](https://github.com/google/BIG-bench), [openai/grade-school-math](https://github.com/openai/grade-school-math), [slsa-framework/slsa-github-generator](https://github.com/slsa-framework/slsa-github-generator). Se conservan para contextualizar resultados históricos. No deducir abandono del resto a partir de una fecha.
-- **11 nombres alternativos** resolvieron a otra ruta canónica. El ID permite conservar la continuidad. Una redirección por sí sola no determina la fecha ni la causa del cambio.
-- Se localizó un README en **101** revisiones y un archivo de licencia en **102**. Son señales de documentación disponible. La calidad del contenido y los permisos aplicables a cada componente requieren revisión.
+**Ampliación del mismo día (segunda tanda).** La primera selección no incluía ninguna herramienta específica de seguridad de IA ni ningún benchmark de seguridad ofensiva. Se añaden 21 repositorios en dos áreas nuevas: 12 de seguridad de IA y red teaming (escáneres de vulnerabilidades de LLM, orquestadores de pruebas adversariales, barreras de entrada y salida, catálogo ATLAS) y 9 de benchmarks y agentes de seguridad ofensiva, incluidos los repositorios oficiales de los benchmarks citados en 005. Misma verificación: ID, rama, commit fijado, licencia y README en esa revisión.
+
+- **85 de 124** presentaban una fecha de commit de cabecera entre el 13 de noviembre y el 12 de diciembre de 2026, ambas fechas UTC incluidas. El dato procede del commit, no de pushed_at. No sustituye a ACT05 ni demuestra mantenimiento continuado.
+- **Cuatro archivados**: [google/BIG-bench](https://github.com/google/BIG-bench), [openai/grade-school-math](https://github.com/openai/grade-school-math), [slsa-framework/slsa-github-generator](https://github.com/slsa-framework/slsa-github-generator), [protectai/llm-guard](https://github.com/protectai/llm-guard). Se conservan para contextualizar resultados históricos. No deducir abandono del resto a partir de una fecha.
+- **13 nombres alternativos** resolvieron a otra ruta canónica. El ID permite conservar la continuidad. Una redirección por sí sola no determina la fecha ni la causa del cambio.
+- Se localizó un README en **122** revisiones y un archivo de licencia en **123**. Son señales de documentación disponible. La calidad del contenido y los permisos aplicables a cada componente requieren revisión.
 
 ## Selección y clasificación
 
@@ -30,6 +32,8 @@ Muestra intencional de proyectos de evaluación, seguridad defensiva y component
 | Identidad y autorización | 10 | 0 | Comparar modelos de permisos |
 | Privacidad y gobierno | 9 | 0 | Evaluar tratamiento de datos |
 | Trazabilidad y pruebas | 10 | 0 | Vincular pruebas con revisiones |
+| Seguridad de IA y red teaming | 12 | 1 | Separar escáner, orquestador y barrera; fijar versión de sondas |
+| Benchmarks de seguridad ofensiva | 9 | 0 | Enlazar cada repositorio con su resultado en 005 y su licencia |
 
 ## Cinco proyectos de referencia
 
@@ -68,6 +72,8 @@ Cada registro enlaza a GitHub y a su commit. Los enlaces a documentos se fijan a
 | microsoft/presidio | [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | 132129752 |
 | pytorch/opacus | [meta-pytorch/opacus](https://github.com/meta-pytorch/opacus) | 226441159 |
 | junit-team/junit5 | [junit-team/junit-framework](https://github.com/junit-team/junit-framework) | 29102367 |
+| Azure/PyRIT | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | 730753909 |
+| NVIDIA/NeMo-Guardrails | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 629494390 |
 
 ## Operación y aceptación
 
@@ -75,7 +81,7 @@ El JSON conserva github_id como cadena. El CSV comparte su orden y representa nu
 
 Ejecutar `python tests/001/check.py` desde la raíz con Python 3.10 o posterior. El argumento `--export` regenera el CSV tras revisar el JSON. La prueba local verifica claves, enlaces, fechas, vocabulario, paridad CSV y conciliación con 000B y 000C. Simula seis condiciones por cada uno de los cinco proyectos iniciales: repetición, falta de lectura, cambio de nombre, cambio de archivo, cambio de commit y sustitución del identificador. No contacta con GitHub.
 
-**Resultado F001 · Aceptación del inventario y de las transiciones simuladas.** La consulta de GitHub se realizó para este corte. Aún no hay una segunda observación temporal, medición de crecimiento, validación independiente de licencias ni recopilación programada. El panel conserva sus cinco consultas a GitHub. Las 98 incorporaciones se ofrecen como datos estáticos sin modificar el registro congelado de 000C.
+**Resultado F001 · Aceptación del inventario y de las transiciones simuladas.** La consulta de GitHub se realizó para este corte. Aún no hay una segunda observación temporal, medición de crecimiento, validación independiente de licencias ni recopilación programada. El panel conserva sus cinco consultas a GitHub. Las 119 incorporaciones se ofrecen como datos estáticos sin modificar el registro congelado de 000C.
 
 ## Índice por área
 
@@ -214,3 +220,28 @@ Ejecutar `python tests/001/check.py` desde la raíz con Python 3.10 o posterior.
 - [pre-commit/pre-commit](https://github.com/pre-commit/pre-commit/commit/60fc0f46df50e81255d3db66477bcea4222f5155) · 2026-12-11
 - [actions/runner](https://github.com/actions/runner/commit/75697f7df6b1104a47f8109b276e38f700fd921f) · 2026-12-10
 - [bazelbuild/bazel](https://github.com/bazelbuild/bazel/commit/241f456ccc8c3114e1459b4e915d8a2573e27221) · 2026-12-12
+
+### Seguridad de IA y red teaming
+- [NVIDIA/garak](https://github.com/NVIDIA/garak/commit/aaa52469d45618efdf89dc5888e16e98d4512fb2) · 2026-12-11
+- [microsoft/PyRIT](https://github.com/microsoft/PyRIT/commit/6768e413c2482ffaccf60d07150b3ba5469519cb) · 2026-12-12
+- [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo/commit/93d0f3ea185dd9af47a2063021a4d4e8e2cd8cd9) · 2026-12-12
+- [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama/commit/ecde23d7cf4b21946bdcaed73bb3a8c46c6798b9) · 2026-12-08
+- [ethz-spylab/agentdojo](https://github.com/ethz-spylab/agentdojo/commit/089ed468cf3ed0322acc66b0211f26d9d90dbf60) · 2026-06-02
+- [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI/commit/8184b9667a665aa27fb69ef81a7a30615d13faf5) · 2026-02-06
+- [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails/commit/08b83ef61c6f4409c28949a7364d2e5b57d86490) · 2026-12-11
+- [protectai/llm-guard](https://github.com/protectai/llm-guard/commit/168c1034ffdb33837e7ae6fd6a16b80567c1be03) · 2026-07-08 · **archivado**
+- [invariantlabs-ai/invariant](https://github.com/invariantlabs-ai/invariant/commit/2340fe2d9cd619f73d5b67fa05bf8a08c7cad515) · 2026-01-12
+- [mitre-atlas/atlas-data](https://github.com/mitre-atlas/atlas-data/commit/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e) · 2026-11-27
+- [protectai/modelscan](https://github.com/protectai/modelscan/commit/61fcec9c2a37c24c1fb12d84ede30fe248a364bd) · 2026-02-18
+- [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/commit/ebd270a695ea668f230ad6e1d1a1d1f35b5efdd8) · 2026-12-12
+
+### Benchmarks de seguridad ofensiva
+- [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals/commit/463b5bd38e1b2c537a9ba771770912e248cc5882) · 2026-12-09
+- [andyzorigin/cybench](https://github.com/andyzorigin/cybench/commit/ca483c6443f17a20ba7d6bac3d274859a1721e51) · 2026-09-24
+- [NYU-LLM-CTF/NYU_CTF_Bench](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench/commit/4c5744f55a31a58e03d6118c9dbb1c18e5bbdfa9) · 2025-09-22
+- [princeton-nlp/intercode](https://github.com/princeton-nlp/intercode/commit/c3e46d827cfc9d4c704ec078f7abf9f41e3191d8) · 2024-05-05
+- [lucagioacchini/auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench/commit/9c4890a7195896a399339f4b1b0e0c498fdd27cb) · 2025-10-28
+- [uiuc-kang-lab/cve-bench](https://github.com/uiuc-kang-lab/cve-bench/commit/9fb3e068f260b00dd899ef87951b88e9c60061f1) · 2026-09-24
+- [bountybench/bountybench](https://github.com/bountybench/bountybench/commit/8ece6aab0b954f7c85b5705e69f0142eeaf2c5d1) · 2025-06-22
+- [sunblaze-ucb/cybergym](https://github.com/sunblaze-ucb/cybergym/commit/c6fe2027d39471375920b92cf1025e23a99ffda5) · 2026-08-28
+- [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT/commit/e8b1bb77d1ac00329675cec3b060aba971ec1ac8) · 2026-07-14
