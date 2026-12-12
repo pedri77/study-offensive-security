@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 14 fichas repartidas entre 5 proyectos de GitHub, 3 modelos de Hugging Face y 6 estudios. Abrir el panel público."></a>
+  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 355 fichas integradas. Abrir el panel público."></a>
 </p>
 
 <p align="center">
@@ -21,23 +21,23 @@ Este observatorio reúne estudios sobre agentes, modelos de lenguaje y herramien
 
 [103 repositorios verificados](./docs/001_AI_SECURITY_OBSERVATORY_GITHUB_INTELLIGENCE.md) · [CSV](./catalogs/001_github.csv) · [JSON](./catalogs/001_github.json)
 
-Corte del 12 de diciembre de 2026. El inventario ampliado se consulta por separado. El panel mantiene las 14 fichas iniciales.
+El panel integra el inventario del 12 de diciembre de 2026.
 
 ## Inventario Hugging Face · 002
 
 [Informe y 54 publicaciones](./docs/02_AI_SECURITY_OBSERVATORY_HUGGINGFACE_INTELLIGENCE.md) · [128 modelos](./catalogs/002_models.csv) · [33 datasets](./catalogs/002_datasets.csv) · [37 Spaces](./catalogs/002_spaces.csv)
 
-Corte documental del 12 de diciembre de 2026. Las fichas ampliadas se consultan por separado del panel.
+Las cuatro colecciones están disponibles en el panel.
 
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
 | :--- | :--- | :--- |
-| Cómo evaluar un agente | **GitHub** | 5 proyectos de evaluación y trazabilidad |
-| Qué modelos se pueden estudiar localmente | **Hugging Face** | 3 fichas de modelos con distintas especializaciones |
-| Qué se ha demostrado | **Investigación** | 6 publicaciones con acceso a las fuentes |
+| Cómo evaluar un agente | **GitHub** | 103 proyectos de evaluación, seguridad e infraestructura |
+| Qué modelos se pueden estudiar localmente | **Modelos** | 128 fichas con licencias y arquitectura |
+| Qué se ha demostrado | **Artículos** | 54 publicaciones con acceso a las fuentes |
 
-**Prueba rápida.** Busca `Qwen` para localizar su ficha. Borra la búsqueda y selecciona *Investigación* para explorar los estudios. El botón **JSON ↓** guarda el catálogo completo, incluidos los datos de actividad disponibles en ese momento.
+**Prueba rápida.** Selecciona Modelos y busca `Qwen`. Abre Datos y fuentes para ver el linaje. Exportar JSON guarda toda la selección filtrada. Restablecer permite descargar el catálogo completo.
 
 <a id="resultados"></a>
 

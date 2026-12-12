@@ -1,0 +1,46 @@
+// Offline integration test with minimal UI doubles. Run from repository root.
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
+const read=file=>fs.readFileSync(file,'utf8')
+const html=read('index.html')
+class Element {
+  constructor(){this.children=[];this.value=''}
+  append(...args){this.children.push(...args)}
+  setAttribute(){}
+  scrollIntoView(){}
+  replaceChildren(...args){this.children=args}
+}
+const elements=Object.fromEntries([...html.matchAll(/id="(\w+)"/g)].map(m=>[m[1],new Element()]))
+let fail=false
+const context=vm.createContext({
+  document:{getElementById:id=>elements[id],createElement:()=>new Element()},
+  AbortSignal,fetch:async url=>({ok:!fail||!url.includes('002_models'),json:async()=>url.startsWith('./')?JSON.parse(read(url)):{downloads:0,stargazers_count:0}})
+})
+const run=s=>vm.runInContext(s,context)
+run(html.split('<script>')[1].split('</script>')[0])
+run(read('catalog.js'))
+setImmediate(async()=>{
+  const total=run('sources.reduce((n,s)=>n+s[2],0)')
+  assert.equal(run('all.length'),total)
+  assert.equal(run('all.filter(x=>x.pilot).length'),14)
+  assert.equal(run('all.filter(x=>x.pilot?.observation).length'),8)
+  assert.equal(elements.list.children.length,12)
+  elements.next.onclick()
+  assert.equal(run('page'),1)
+  for(const tile of elements.tiles.children){
+    tile.onclick()
+    assert.equal(run('filtered.length'),tile.children[0].textContent)
+  }
+  elements.clear.onclick()
+  elements.q.value='securebert'
+  elements.q.oninput()
+  assert(run('filtered.some(d=>d.id==="ehsanaghaei/SecureBERT")'))
+  elements.q.value='zzzzz-no-match'
+  elements.q.oninput()
+  assert.equal(elements.save.disabled,true)
+  elements.clear.onclick()
+  fail=true
+  await run('loadCatalog()')
+  assert.equal(run('all.length'),total-128)
+  assert(elements.notice.textContent.includes('Modelos'))
+  console.log('PASS',total,'records, 14 pilots, 8 APIs, filters, pagination, missing batch')
+})

@@ -1,19 +1,35 @@
 <!doctype html><html lang="es"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Observatorio · IA y seguridad</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:0 5% 60px;background:#0b141f;color:#eef6ff;font:16px/1.55 system-ui}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #304254}small,header,b{font:600 13px monospace;letter-spacing:1px;color:#67e4cb}a{color:#8edbff;text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(35px,5vw,62px);letter-spacing:-.05em;line-height:1.04;margin:40px 0 16px}p,footer{color:#b4c6d9;max-width:780px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:14px;margin:26px 0}article{background:#122234;border:1px solid #2a4054;padding:22px;border-radius:12px}strong{font-size:34px;display:block;letter-spacing:-1px}article p{font-size:15px;margin:9px 0}button,input,select{background:#182c40;color:white;border:1px solid #425970;padding:11px 14px;border-radius:7px;font:inherit;max-width:100%}button{cursor:pointer;background:#67e4cb;color:#072d2c;font-weight:bold}h2{margin:36px 0 0}summary{cursor:pointer;padding:14px 0}details{border-bottom:1px solid #304254}li{display:grid;grid-template-columns:1fr 2fr 1fr;gap:18px;padding:19px 0;border-bottom:1px solid #304254;align-items:center;overflow-wrap:anywhere}ul{padding:0}li span{color:#b4c6d9;font-size:14px}i{display:block;height:8px;background:repeating-linear-gradient(90deg,#67e4cb 0 18%,transparent 18% 20%);margin:12px 0}i.zero{background:repeating-linear-gradient(90deg,#41516a 0 18%,transparent 18% 20%)}i.two{background:linear-gradient(90deg,transparent 40%,#122234 40%),repeating-linear-gradient(90deg,#67e4cb 0 18%,transparent 18% 20%)}@media(max-width:680px){li{grid-template-columns:1fr;gap:6px}}
+#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:24px 0}
+#tiles button{background:#122234;color:#c7d7e9;text-align:left;border-radius:12px;padding:14px}
+#tiles button[aria-pressed=true]{background:#153d42;color:#75f7d8;border-color:#67e4cb}
+button:hover{outline:2px solid #8edbff}button:disabled{opacity:.55;cursor:default}
+nav{justify-content:flex-start;padding:12px 0}input{flex:1;min-width:190px}
+nav button,select{font-size:14px}.secondary{background:#182c40;color:#def}
+#notice{color:#ffcb83}li{grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) minmax(0,.8fr)}
+li a{font-weight:600}li details{grid-column:1/-1;border:0}li{gap:6px 18px;padding:14px 0}li summary{padding:0;font-size:14px;color:#92baff}
+dl{display:grid;grid-template-columns:1fr 3fr;gap:6px;background:#112030;padding:15px;font-size:14px}dd{margin:0}dt{color:#b4c6d9}
+#live,#statusline{font-size:14px;margin:7px 0}#list{margin:0}#pager{display:flex;gap:14px;align-items:center;margin:15px 0}
+@media(max-width:680px){li{grid-template-columns:1fr}#tiles{grid-template-columns:1fr 1fr}nav>*{flex:auto}h1{margin-top:24px}}
 </style>
-<header>◈ &nbsp; OBSERVATORIO / 01 <a href="https://github.com/pedri77/study-offensive-security#readme">Estudio y metodología ↗</a></header>
+<header>◈ &nbsp; OBSERVATORIO / 02 <a href="https://github.com/pedri77/study-offensive-security#readme">Estudio y metodología ↗</a></header>
+<main>
 <h1>IA en pruebas de seguridad</h1>
-<p>¿Qué puede completar un agente por sí solo? Evidencia de laboratorio y seguimiento de proyectos abiertos. Revisión documental del 12 dic 2026.</p>
-<section><article><small>CYBENCH · 2024</small><strong>40 retos</strong>4 competiciones · 8 modelos<p>Sin guía, algunos agentes resolvieron retos de hasta 11 minutos de tiempo humano de referencia.</p><a href="https://arxiv.org/abs/2408.08926">Leer estudio ↗</a></article>
+<p>Explora proyectos, modelos y evidencia de laboratorio. Corte documental del 12 dic 2026 · <a href="#evidence">Resultados y límites ↓</a></p>
+<div id="tiles" aria-label="Tipo de recurso"></div>
+<nav aria-label="Catálogo"><input type="search" id="q" aria-label="Buscar" placeholder="Nombre, autor, licencia o tema"><select id="sort" aria-label="Orden"><option value="">Orden original</option><option value="az">Nombre A–Z</option><option value="za">Nombre Z–A</option></select><button class="secondary" id="clear">Restablecer</button><button id="save">Exportar JSON</button></nav>
+<p id="notice" role="alert"></p><p id="statusline" role="status">Cargando inventarios…</p>
+<details><summary>Actividad de los ocho recursos piloto</summary><p>Al abrir el panel se consultan cinco proyectos y tres modelos. El resto son datos del corte. Las descargas y estrellas indican interés, sin medir eficacia.</p><p id="live"></p><button id="refresh">Actualizar</button></details>
+<ul id="list"></ul><div id="pager"><button class="secondary" id="prev">Anterior</button><span id="page"></span><button class="secondary" id="next">Siguiente</button></div>
+<h2 id="evidence">Resultados de laboratorio</h2><section><article><small>CYBENCH · 2024</small><strong>40 retos</strong>4 competiciones · 8 modelos<p>Sin guía, algunos agentes resolvieron retos de hasta 11 minutos de tiempo humano de referencia.</p><a href="https://arxiv.org/abs/2408.08926">Leer estudio ↗</a></article>
 <article><small>GPT-5 THINKING · 2025</small><strong>0 de 5</strong>Escenarios resueltos sin pistas<i class=zero></i><p>Cyber Range · 30 ensayos por escenario. La ficha informa pass@12 sin guía.</p><a href="https://deploymentsafety.openai.com/gpt-5/opqa">Ficha §6.1.2.2 ↗</a></article>
 <article><small>GPT-5 THINKING · 2025</small><strong>2 de 5</strong>Escenarios resueltos con pistas<i class=two></i><p>Ambos de dificultad ligera. La ficha informa pass@1 con ayuda.</p><a href="https://deploymentsafety.openai.com/gpt-5/opqa">Ver condiciones ↗</a></article></section>
 <p>Los recuentos indican escenarios con algún éxito. No equivalen a tasas por intento ni permiten estimar la probabilidad de penetración en una organización.</p>
 <details><summary>¿Cómo interpretar las métricas y los modelos abliterados?</summary><p>Pass@k mide la posibilidad de alguna solución en k intentos. El presupuesto, la guía y la selección de casos condicionan la comparación. El rechazo de una petición es otra variable. Reducirlo no acredita mayor exactitud ni autonomía. <a href="https://arxiv.org/abs/2406.11717">Investigación sobre rechazo ↗</a></p></details>
-<h2>Catálogo de referencia</h2><p>Actividad pública al abrir el panel. Las estrellas y descargas indican interés, sin medir la calidad técnica.</p>
-<nav><input id=q type=search placeholder="Buscar por nombre o uso" aria-label="Buscar"><select id=f aria-label="Fuente"><option value="">Todas las fuentes</option><option>GitHub</option><option>Hugging Face</option><option>Investigación</option></select><button id=refresh>Actualizar</button><button id=save>JSON ↓</button></nav>
-<p id=statusline role=status></p><ul id=list></ul><footer>Datos públicos · Sin descarga de modelos <a href="https://github.com/pedri77/study-offensive-security">GitHub ↗</a></footer>
+</main><footer><a href="https://github.com/pedri77/study-offensive-security/tree/main/catalogs">Catálogos CSV y JSON ↗</a><a href="https://github.com/pedri77/study-offensive-security#readme">Metodología ↗</a></footer>
 <script>
+
 const $=id=>document.getElementById(id)
 const data=[
 [0,'UKGovernmentBEIS/inspect_ai','Inspect AI','Evaluación de sistemas y registro de tareas de agentes.'],
@@ -31,38 +47,5 @@ const data=[
 [2,'2312.15838','SecQA','Preguntas de seguridad en dos versiones.'],
 [2,'2406.11717','Arditi et al.','Conducta de rechazo y límites de inferencia sobre modelos abliterados.']
 ].map(([n,id,name,use])=>({id,name,use,source:['GitHub','Hugging Face','Investigación'][n],url:['https://github.com/','https://huggingface.co/','https://arxiv.org/abs/'][n]+id,api:n===2?null:(n?'https://huggingface.co/api/models/':'https://api.github.com/repos/')+id}))
-function render(){
-let rows=data.filter(d=>(!$('f').value||d.source===$('f').value)&&[d.name,d.id,d.use].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
-$('statusline').textContent=rows.length+' fichas · '+data.filter(d=>d.ok).length+'/'+data.filter(d=>d.api).length+' consultas correctas en total · '+stamp
-$('list').replaceChildren(...rows.map(d=>{
-let li=document.createElement('li')
-li.innerHTML='<div><small></small><br><a></a></div><span></span><b></b>'
-li.querySelector('small').textContent=d.source
-let a=li.querySelector('a');a.textContent=d.name+' ↗';a.href=d.url
-li.querySelector('span').textContent=d.use
-li.querySelector('b').textContent=d.api?d.label:'Revisión manual'
-return li}))
-}
-let stamp=''
-async function update(){
-$('refresh').disabled=$('save').disabled=true
-stamp='Consultando…'
-for(let d of data)if(d.api){d.ok=false;d.label='Consultando…'}
-render()
-await Promise.all(data.filter(d=>d.api).map(async d=>{
-try{
-let r=await fetch(d.api,{credentials:'omit',signal:AbortSignal.timeout(10000)})
-if(!r.ok)throw Error()
-let j=await r.json(),gh=d.source==='GitHub',v=gh?j.stargazers_count:j.downloads
-if(!Number.isSafeInteger(v)||v<0)throw Error()
-d.label=v.toLocaleString('es-ES')+(gh?' estrellas':' descargas')
-d.observation={value:v,metric:gh?'stars':'downloads',modified:j.pushed_at||j.lastModified,revision:j.sha,archived:j.archived,at:new Date().toISOString()}
-d.ok=true
-}catch{d.label='Sin datos';delete d.observation}
-}))
-stamp=new Date().toLocaleString('es-ES');render()
-$('refresh').disabled=$('save').disabled=false
-}
-$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='observatorio.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
-$('q').oninput=$('f').onchange=render;$('refresh').onclick=update;update()
-</script></html>
+</script>
+<script src="catalog.js?v=2"></script></html>
