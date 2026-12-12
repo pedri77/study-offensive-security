@@ -31,12 +31,16 @@ dl{display:grid;grid-template-columns:1fr 3fr;gap:6px;background:#112030;padding
 #agents label{display:block;margin:10px 0}
 #agents input{width:auto;min-width:0;accent-color:#7aecd3}
 #agents fieldset{min-width:0;border:1px solid #467486;border-radius:10px}
+#history{background:#102234;margin:12px 0;border:1px solid #469987;border-radius:12px;padding:16px;overflow-wrap:anywhere}#history summary,#trend strong{color:#7aecd3;font-weight:bold}#cut{display:block;width:100%;margin:12px 0}
 </style>
-<header>◈ &nbsp; OBSERVATORIO / 06 <a href="https://github.com/pedri77/study-offensive-security#readme">Estudio y metodología ↗</a></header>
+<header>◈ &nbsp; OBSERVATORIO / 07 <a href="https://github.com/pedri77/study-offensive-security#readme">Estudio y metodología ↗</a></header>
 <main>
 <h1>IA en pruebas de seguridad</h1>
-<p>Explora proyectos, modelos y evidencia de laboratorio. Corte documental del 12 dic 2026 · <a href="#evidence">Resultados y límites ↓</a> · <a href="#benchmarks">Comparar pruebas ↓</a> · <a href="#agents">Agentes ↓</a></p>
+<p>Explora proyectos, modelos y evidencia de laboratorio. Corte documental del 12 dic 2026 · <a href="#evidence">Resultados y límites ↓</a> · <a href="#benchmarks">Comparar pruebas ↓</a> · <a href="#agents">Agentes ↓</a> · <a href="#history">Histórico ↓</a></p>
 <div id="tiles" aria-label="Tipo de recurso"></div>
+<details id="history"><summary>Histórico · cambios y salud de las fuentes</summary>
+<label>Seleccionar corte<select id="cut"></select></label><div id="trend" aria-live="polite">Cargando histórico…</div>
+<a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md">Método y recuperación ↗</a></details>
 <details id="agents"><summary>Agentes · 15 frameworks y simulador de revisión</summary>
 <p>Documentación E2 · 12 dic 2026 · Las pruebas propuestas aún no se han ejecutado en los frameworks.</p>
 <label>Proyecto<select id="framework"></select></label>
@@ -96,4 +100,4 @@ const data=[
 [2,'2406.11717','Arditi et al.','Conducta de rechazo y límites de inferencia sobre modelos abliterados.']
 ].map(([n,id,name,use])=>({id,name,use,source:['GitHub','Hugging Face','Investigación'][n],url:['https://github.com/','https://huggingface.co/','https://arxiv.org/abs/'][n]+id,api:n===2?null:(n?'https://huggingface.co/api/models/':'https://api.github.com/repos/')+id}))
 </script>
-<script src="catalog.js?v=4"></script><script src="benchmarks.js"></script><script src="agents.js"></script></html>
+<script src="catalog.js?v=4"></script><script src="benchmarks.js"></script><script src="agents.js"></script><script src="history.js"></script></html>

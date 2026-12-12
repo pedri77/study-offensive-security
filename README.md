@@ -57,6 +57,12 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 [Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
 
+## Histórico de actividad · 007
+
+[Explorar cortes y alertas](https://pedri77.github.io/study-offensive-security/#history) · [Método y recuperación](docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md) · [Índice JSON](history/index.json)
+
+Compara la cobertura de cuatro catálogos y consulta las mediciones de ocho pilotos. El histórico distingue los datos ausentes, los valores conservados tras un fallo y las altas editoriales.
+
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
@@ -137,7 +143,7 @@ Un agente documental propone una conclusión con referencia exacta. Un verificad
 |---|---|---|
 | Estrellas de GitHub y descargas de Hugging Face | Al abrir el panel o pulsar **Actualizar** | Navegador del visitante |
 | Estudios, conclusiones y gráficos | Al revisar las fuentes y publicar un cambio | Equipo editorial |
-| Histórico de métricas | Exportación JSON puntual | Visitante |
+| Histórico de métricas | Cortes JSON y estado de las fuentes | Observatorio 007 |
 
 Si una API falla, la ficha indica *Sin datos*. El panel no convierte un error de consulta en un cero. Las cifras de popularidad no intervienen en los resultados experimentales.
 
