@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://pedri77.github.io/study-offensive-security/"><img alt="Abrir el panel público" src="https://img.shields.io/badge/Abrir_panel-096857?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
   <a href="https://github.com/pedri77/study-offensive-security/actions"><img alt="Despliegues de GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-203552?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"></a>
-  <a href="https://github.com/pedri77/study-offensive-security/commits/main/"><img alt="Último commit" src="https://img.shields.io/github/last-commit/pedri77/study-offensive-security?style=for-the-badge&amp;label=Último%20commit&amp;color=5163a3"></a>
+  <a href="https://github.com/pedri77/study-offensive-security/commits/main/"><img alt="Historial de cambios" src="https://img.shields.io/badge/Historial-5163a3?style=for-the-badge&amp;logo=git&amp;logoColor=white"></a>
 </p>
 
 # ¿Qué puede hacer la IA en una auditoría de seguridad?
