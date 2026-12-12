@@ -1,0 +1,482 @@
+[
+  {
+    "child": "allenai/OLMo-2-1124-7B-Instruct",
+    "parent": "allenai/OLMo-2-1124-7B-DPO",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "parent": "Qwen/Qwen2.5-Coder-7B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct"
+  },
+  {
+    "child": "ehsanaghaei/SecureBERT",
+    "parent": "FacebookAI/roberta-base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/ehsanaghaei/SecureBERT"
+  },
+  {
+    "child": "Qwen/Qwen2.5-0.5B-Instruct",
+    "parent": "Qwen/Qwen2.5-0.5B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-1.5B-Instruct",
+    "parent": "Qwen/Qwen2.5-1.5B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-3B-Instruct",
+    "parent": "Qwen/Qwen2.5-3B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-7B-Instruct",
+    "parent": "Qwen/Qwen2.5-7B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-14B-Instruct",
+    "parent": "Qwen/Qwen2.5-14B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-32B-Instruct",
+    "parent": "Qwen/Qwen2.5-32B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-72B-Instruct",
+    "parent": "Qwen/Qwen2.5-72B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct"
+  },
+  {
+    "child": "Qwen/Qwen2.5-Coder-7B",
+    "parent": "Qwen/Qwen2.5-7B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B"
+  },
+  {
+    "child": "Qwen/Qwen3-0.6B",
+    "parent": "Qwen/Qwen3-0.6B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B"
+  },
+  {
+    "child": "Qwen/Qwen3-1.7B",
+    "parent": "Qwen/Qwen3-1.7B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+  },
+  {
+    "child": "Qwen/Qwen3-4B",
+    "parent": "Qwen/Qwen3-4B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B"
+  },
+  {
+    "child": "Qwen/Qwen3-8B",
+    "parent": "Qwen/Qwen3-8B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-8B"
+  },
+  {
+    "child": "Qwen/Qwen3-14B",
+    "parent": "Qwen/Qwen3-14B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B"
+  },
+  {
+    "child": "Qwen/Qwen3-Embedding-0.6B",
+    "parent": "Qwen/Qwen3-0.6B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+  },
+  {
+    "child": "Qwen/Qwen3-Embedding-4B",
+    "parent": "Qwen/Qwen3-4B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-Embedding-4B"
+  },
+  {
+    "child": "Qwen/Qwen3-Embedding-8B",
+    "parent": "Qwen/Qwen3-8B-Base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B"
+  },
+  {
+    "child": "allenai/OLMo-2-1124-13B-Instruct",
+    "parent": "allenai/OLMo-2-1124-13B-Instruct-RLVR2",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct"
+  },
+  {
+    "child": "allenai/OLMo-2-0325-32B-Instruct",
+    "parent": "allenai/OLMo-2-0325-32B-DPO",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-0325-32B-Instruct"
+  },
+  {
+    "child": "meta-llama/Llama-3.1-8B-Instruct",
+    "parent": "meta-llama/Llama-3.1-8B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+  },
+  {
+    "child": "meta-llama/Llama-3.1-70B-Instruct",
+    "parent": "meta-llama/Llama-3.1-70B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct"
+  },
+  {
+    "child": "meta-llama/Llama-Guard-3-8B",
+    "parent": "meta-llama/Llama-3.1-8B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B"
+  },
+  {
+    "child": "google/gemma-2-2b-it",
+    "parent": "google/gemma-2-2b",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-2-2b-it"
+  },
+  {
+    "child": "google/gemma-2-9b-it",
+    "parent": "google/gemma-2-9b",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-2-9b-it"
+  },
+  {
+    "child": "google/gemma-2-27b-it",
+    "parent": "google/gemma-2-27b",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-2-27b-it"
+  },
+  {
+    "child": "google/gemma-3-1b-it",
+    "parent": "google/gemma-3-1b-pt",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-3-1b-it"
+  },
+  {
+    "child": "google/gemma-3-4b-it",
+    "parent": "google/gemma-3-4b-pt",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-3-4b-it"
+  },
+  {
+    "child": "google/gemma-3-12b-it",
+    "parent": "google/gemma-3-12b-pt",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-3-12b-it"
+  },
+  {
+    "child": "google/gemma-3-27b-it",
+    "parent": "google/gemma-3-27b-pt",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/google/gemma-3-27b-it"
+  },
+  {
+    "child": "mistralai/Mistral-7B-Instruct-v0.3",
+    "parent": "mistralai/Mistral-7B-v0.3",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
+  },
+  {
+    "child": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "parent": "mistralai/Mixtral-8x7B-v0.1",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1"
+  },
+  {
+    "child": "mistralai/Mistral-Nemo-Instruct-2407",
+    "parent": "mistralai/Mistral-Nemo-Base-2407",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407"
+  },
+  {
+    "child": "sentence-transformers/all-MiniLM-L6-v2",
+    "parent": "nreimers/MiniLM-L6-H384-uncased",
+    "method": "quantized",
+    "status": "review",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+  },
+  {
+    "child": "protectai/deberta-v3-base-prompt-injection-v2",
+    "parent": "microsoft/deberta-v3-base",
+    "method": "quantized",
+    "status": "review",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2"
+  },
+  {
+    "child": "protectai/deberta-v3-base-prompt-injection",
+    "parent": "microsoft/deberta-v3-base",
+    "method": "quantized",
+    "status": "review",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection"
+  },
+  {
+    "child": "openai/gpt-oss-safeguard-20b",
+    "parent": "openai/gpt-oss-20b",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/openai/gpt-oss-safeguard-20b"
+  },
+  {
+    "child": "openai/gpt-oss-safeguard-120b",
+    "parent": "openai/gpt-oss-120b",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/openai/gpt-oss-safeguard-120b"
+  },
+  {
+    "child": "allenai/OLMo-2-1124-7B-DPO",
+    "parent": "allenai/OLMo-2-1124-7B-SFT",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-7B-DPO"
+  },
+  {
+    "child": "allenai/OLMo-2-1124-13B-Instruct-RLVR2",
+    "parent": "allenai/OLMo-2-1124-13B-Instruct-RLVR1",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct-RLVR2"
+  },
+  {
+    "child": "allenai/OLMo-2-0325-32B-DPO",
+    "parent": "allenai/OLMo-2-0325-32B-SFT",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-0325-32B-DPO"
+  },
+  {
+    "child": "allenai/OLMo-2-1124-7B-SFT",
+    "parent": "allenai/OLMo-2-1124-7B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-7B-SFT"
+  },
+  {
+    "child": "allenai/OLMo-2-1124-13B-Instruct-RLVR1",
+    "parent": "allenai/OLMo-2-1124-7B-DPO",
+    "method": "finetune",
+    "status": "review",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct-RLVR1"
+  },
+  {
+    "child": "allenai/OLMo-2-0325-32B-SFT",
+    "parent": "allenai/OLMo-2-0325-32B",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/allenai/OLMo-2-0325-32B-SFT"
+  },
+  {
+    "child": "Isotonic/deberta-v3-base_finetuned_ai4privacy_v2",
+    "parent": "microsoft/deberta-v3-base",
+    "method": "quantized",
+    "status": "review",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Isotonic/deberta-v3-base_finetuned_ai4privacy_v2"
+  },
+  {
+    "child": "iiiorg/piiranha-v1-detect-personal-information",
+    "parent": "microsoft/mdeberta-v3-base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/iiiorg/piiranha-v1-detect-personal-information"
+  },
+  {
+    "child": "cisco-ai/SecureBERT2.0-base",
+    "parent": "answerdotai/ModernBERT-base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/cisco-ai/SecureBERT2.0-base"
+  },
+  {
+    "child": "Skywork/Skywork-Reward-Llama-3.1-8B-v0.2",
+    "parent": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Skywork/Skywork-Reward-Llama-3.1-8B-v0.2"
+  },
+  {
+    "child": "cross-encoder/nli-deberta-v3-base",
+    "parent": "microsoft/deberta-v3-base",
+    "method": "quantized",
+    "status": "review",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/cross-encoder/nli-deberta-v3-base"
+  },
+  {
+    "child": "vectara/hallucination_evaluation_model",
+    "parent": "google/flan-t5-base",
+    "method": "finetune",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/vectara/hallucination_evaluation_model"
+  },
+  {
+    "child": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "parent": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "quantized",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  {
+    "child": "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4",
+    "parent": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "quantized",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4"
+  },
+  {
+    "child": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "parent": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "quantized",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF"
+  },
+  {
+    "child": "paulml/OGNO-7B",
+    "parent": "eren23/dpo-binarized-NeutrixOmnibe-7B",
+    "method": "merge",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/paulml/OGNO-7B"
+  },
+  {
+    "child": "paulml/OGNO-7B",
+    "parent": "liminerity/Omningotex-7b-slerp",
+    "method": "merge",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/paulml/OGNO-7B"
+  },
+  {
+    "child": "liminerity/Omningotex-7b-slerp",
+    "parent": "eren23/dpo-binarized-NeutrixOmnibe-7B",
+    "method": "merge",
+    "status": "declared",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/liminerity/Omningotex-7b-slerp"
+  },
+  {
+    "child": "liminerity/Omningotex-7b-slerp",
+    "parent": "liminerity/binarized-ingotrix-slerp-7b",
+    "method": "merge",
+    "status": "external",
+    "source": "hub_tag",
+    "url": "https://huggingface.co/liminerity/Omningotex-7b-slerp"
+  },
+  {
+    "child": "allenai/wildguard",
+    "parent": "mistralai/Mistral-7B-v0.3",
+    "method": "finetune",
+    "status": "declared",
+    "source": "card",
+    "url": "https://huggingface.co/allenai/wildguard"
+  },
+  {
+    "child": "distilbert/distilbert-base-uncased",
+    "parent": "google-bert/bert-base-uncased",
+    "method": "teacher",
+    "status": "declared",
+    "source": "card",
+    "url": "https://huggingface.co/distilbert/distilbert-base-uncased"
+  }
+]

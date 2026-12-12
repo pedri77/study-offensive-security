@@ -13,7 +13,7 @@ const elements=Object.fromEntries([...html.matchAll(/id="(\w+)"/g)].map(m=>[m[1]
 let fail=false
 const context=vm.createContext({
   document:{getElementById:id=>elements[id],createElement:()=>new Element()},
-  AbortSignal,fetch:async url=>({ok:!fail||!url.includes('002_models'),json:async()=>url.startsWith('./')?JSON.parse(read(url)):{downloads:0,stargazers_count:0}})
+  location:{hash:"#family"},AbortSignal,fetch:async url=>({ok:!fail||!url.includes('002_models'),json:async()=>url.startsWith('./')?JSON.parse(read(url)):{downloads:0,stargazers_count:0}})
 })
 const run=s=>vm.runInContext(s,context)
 run(html.split('<script>')[1].split('</script>')[0])
@@ -21,7 +21,20 @@ run(read('catalog.js'))
 setImmediate(async()=>{
   const total=run('sources.reduce((n,s)=>n+s[2],0)')
   assert.equal(run('all.length'),total)
-  assert.equal(total,375)
+  assert.equal(total,400)
+  assert.equal(elements.family.open,true)
+  assert.equal(run("modelsById.size"),153)
+  assert.equal(run("edges.length"),60)
+  assert.equal(elements.ancestor.children.length,58)
+  const treeText=e=>typeof e==='string'?e:String(e.textContent||'')+e.children.map(treeText).join(' ')
+  assert(treeText(elements.tree).includes('fuera del catálogo'))
+  assert(treeText(elements.tree).includes('eren23/'))
+  elements.ancestor.value='allenai/OLMo-2-1124-13B-Instruct-RLVR1'
+  elements.ancestor.onchange()
+  assert(treeText(elements.tree).includes('pendiente de revisión'))
+  elements.ancestor.value='distilbert/distilbert-base-uncased'
+  elements.ancestor.onchange()
+  assert(treeText(elements.tree).includes('Maestro de destilación'))
   assert.equal(run('all.filter(d=>d.type==="Frontera").length'),20)
   assert.equal(run('estimate(all.find(d=>d.id==="GPT-5.2").record,"100000","10000")'),.315)
   assert.equal(run('estimate(all.find(d=>d.id==="GPT-5.2").record,"100001","10000")'),null)

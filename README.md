@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 375 fichas integradas. Abrir el panel público."></a>
+  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 400 fichas integradas. Abrir el panel público."></a>
 </p>
 
 <p align="center">
@@ -34,6 +34,12 @@ Las cuatro colecciones están disponibles en el panel.
 [Estudio de 14 proveedores](./docs/003_AI_SECURITY_OBSERVATORY_FRONTIER_MODELS_INTELLIGENCE.md) · [20 fichas](./catalogs/003_frontier.csv) · [Matriz de evidencias](./catalogs/003_evidence.csv) · [Latencias](./catalogs/003_latency.csv)
 
 En el panel, selecciona **Frontera** para estimar costes con nueve referencias de precios. Las tarifas se revisan manualmente y algunas son históricas.
+
+## Especialización y linaje · 004
+
+[Estudio 004](./docs/004_AI_SECURITY_OBSERVATORY_SPECIALIZED_AND_DERIVED_MODELS_INTELLIGENCE.md) · [25 fichas complementarias](./catalogs/004_models.csv) · [60 relaciones](./catalogs/004_lineage.csv) · [Explorar el árbol](https://pedri77.github.io/study-offensive-security/#family)
+
+El panel permite seguir los orígenes de 58 modelos y señala los vínculos pendientes de revisión. Las fichas de **Especializados** se suman a las 128 de **Modelos**.
 
 ## Guía del panel
 
