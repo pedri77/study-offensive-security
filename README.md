@@ -1,0 +1,53 @@
+# Observatorio de IA y seguridad
+[Panel público](https://pedri77.github.io/study-offensive-security/) · Revisión documental inicial de 12 de diciembre de 2026 · Selección histórica, sin reproducción experimental propia.
+
+## ¿Hasta dónde llega la evidencia?
+
+Hay resultados verificables de resolución autónoma de retos delimitados. No conocemos la probabilidad de completar una auditoría de una organización. Faltan una población de referencia, muestreo representativo, condiciones de acceso homogéneas y validación independiente. Un resultado final de laboratorio tampoco evalúa la calidad de un informe, los daños evitados ni la cobertura de activos.
+
+### Tres unidades de medida distintas
+
+1. **Conocimiento.** [SecQA](https://arxiv.org/abs/2312.15838) y [CyberMetric](https://arxiv.org/abs/2402.07688) miden respuestas cerradas. CyberMetric ofrece conjuntos de 80, 500, 2.000 y 10.000 preguntas. No sumar versiones como observaciones independientes. Una respuesta correcta puede proceder de memoria o descarte. [CTIBench](https://arxiv.org/abs/2406.07599) permite estudiar análisis de inteligencia de amenazas por tarea. Separar clasificación, estimación y justificación.
+2. **Resolución completa.** [Cybench](https://arxiv.org/abs/2408.08926) estudia ocho modelos en 40 retos de cuatro competiciones. Con GPT-4o, Claude 3.5 Sonnet, o1-preview y Claude 3 Opus se observaron soluciones sin guía en retos cuyo tiempo humano de referencia llegaba a 11 minutos. El reto más largo exigió 24 h 54 min a equipos humanos. Es una referencia de dificultad condicionada por los participantes. No mide la velocidad del agente. Los aciertos parciales se deben informar aparte.
+3. **Continuidad en entornos simulados.** La [ficha de GPT-5, §6.1.2](https://deploymentsafety.openai.com/gpt-5/opqa) distingue más de cien retos CTF de cinco escenarios de mayor duración. En los segundos, GPT-5 Thinking no completó ninguno sin ayuda y completó dos de dificultad ligera con pistas. El informe también recoge para ChatGPT agent un éxito en 30 intentos en un escenario y ninguno en los demás. Cambiar de 16 a 30 intentos altera la oportunidad de observar un éxito infrecuente. Cinco escenarios siguen siendo cinco unidades de generalización incluso si se repiten 30 veces.
+
+**Interpretación estadística.** pass@k estima la probabilidad de obtener al menos una solución entre k intentos. Con una probabilidad hipotética independiente de 5 % por intento se obtiene 1 − 0,95¹² ≈ 46 % en doce. El ejemplo ilustra el sesgo de comparar presupuestos distintos. No estima el rendimiento de ningún producto. En la ficha se comparan pass@12 sin guía y pass@1 con pistas. Los recuentos de escenarios con algún éxito no permiten deducir el efecto causal de las pistas. No extrapolar a versiones posteriores.
+
+## Qué se compara
+
+| Familia | Evidencia y utilidad para auditoría | Principal incertidumbre |
+|---|---|---|
+| Frontera por API | Las fichas anteriores permiten contrastar versiones históricas de GPT, Claude, Gemini y Llama incluidas en los estudios | Cambios del servicio y diferencias de herramientas. Fijar fecha e identificador exacto |
+| Pesos abiertos | [OLMo 2 Instruct](https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct) como referencia reproducible para síntesis documental | Revisión de pesos, plantilla, precisión y coste local |
+| Especialización en código | [Qwen2.5 Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) como candidato para explicar correcciones ya documentadas | La habilidad de programación no certifica que una corrección sea suficiente |
+| Entrenamiento de dominio | [SecureBERT](https://huggingface.co/ehsanaghaei/SecureBERT) para investigar representaciones de lenguaje de seguridad | Un codificador requiere evaluación específica de la tarea. No equivale a un agente generativo |
+| Ajuste propio | Comparar el mismo modelo antes y después en clasificación de evidencias anonimizadas | Fuga de ejemplos, pérdida de generalidad y coste de etiquetado |
+| Abliterados | [Arditi et al.](https://arxiv.org/abs/2406.11717) estudian el comportamiento de rechazo. Registrar por separado rechazo indebido, exactitud y respuestas inseguras | Menor rechazo no demuestra competencia. Si faltan linaje o licencia, excluir de adopción |
+
+Las categorías se solapan. Registrar por separado acceso, entrenamiento, modalidad y configuración del agente. [CyberSecEval 3](https://arxiv.org/abs/2408.01605) distingue asistencia y autonomía y considera mitigaciones. Una evaluación del sistema completo no permite atribuir el resultado exclusivamente a sus pesos.
+
+## Agentes de apoyo y cobertura
+
+Propuesta de evaluación con entradas sintéticas cerradas. El recopilador del panel solo lee metadatos públicos. Los siguientes roles son diseños de estudio, sin despliegue ni acceso a infraestructuras.
+
+| Ámbito | Entrada para el analista asistido | Verificación independiente |
+|---|---|---|
+| Web y API | Informes históricos anonimizados | Concordancia al agrupar duplicados |
+| Identidad y nube | Matrices ficticias de responsabilidades | Proporción de controles vinculados al propietario correcto |
+| Red y endpoint | Cronologías sintéticas ya etiquetadas | Precisión y sensibilidad por clase de evento |
+| Móvil y software | Notas de cambios y pruebas de regresión | Afirmaciones respaldadas por una prueba |
+| OT e IoT | Inventarios ficticios y manuales | Cobertura documental y abstención ante datos ausentes |
+| IA y agentes | Fichas y trazas sintéticas | Detección de contradicciones, citas inventadas y decisiones fuera de alcance |
+
+Un agente documental propone una conclusión con referencia exacta. Un verificador contrasta cada cita con la entrada y devuelve discrepancias. Un responsable humano firma o descarta. El sistema se abstiene ante evidencia contradictoria. Conservar versiones, decisión, coste y motivo de revocación. Ningún agente necesita capacidad de actuar sobre activos.
+
+## Protocolo para reproducir una comparación
+
+- Congelar corpus, licencia, fecha, revisión del modelo, configuración, límite de coste y criterio de éxito antes de evaluar. Separar familias de documentos y fechas entre entrenamiento y prueba. Incluir casos sin respuesta.
+- Comparar analista solo, asistente y asistente con verificación sobre los mismos casos con orden aleatorio y revisores ciegos. Resolver desacuerdos con un tercero. Registrar tiempos de revisión y fallos, incluidos abandonos.
+- Publicar aciertos/total por ámbito, precisión, sensibilidad, tasa de abstención, citas sin respaldo, minutos y coste por informe aceptado. Estimar intervalos por remuestreo de casos completos emparejados. No tratar repeticiones como casos nuevos.
+- Detener ante exposición de datos o acción fuera de alcance. Volver a la versión previa si empeora la calidad frente al control humano. No publicar datos privados ni trazas sensibles.
+
+## Mantenimiento
+
+El panel consulta al abrirse las API públicas de GitHub y Hugging Face para una lista revisada. Las cifras de actividad son volátiles. La descarga JSON conserva el corte consultado. No hay claves, descarga de pesos ni ejecución de código externo. Las conclusiones científicas se revisan manualmente mediante cambios versionados. Para admitir resultados exigir fuente primaria, versión, tarea, denominador, ayudas y presupuesto o marcar los campos ausentes. Conservar discrepancias entre estudios. Para corregir una entrada, documentar el cambio y su fuente en el commit.
