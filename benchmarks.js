@@ -14,7 +14,17 @@
   let loaded=false
   panel.addEventListener('toggle',()=>{if(panel.open&&!loaded){loaded=true;load()}})
   function load(){
-  fetch('catalogs/005_benchmarks.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+  const get=u=>fetch(u).then(r=>{if(!r.ok)throw Error();return r.json()})
+  Promise.all([get('catalogs/005_benchmarks.json'),get('catalogs/005_models.json')]).then(([data,models])=>{
+    const names=Object.fromEntries(models.map(m=>[m.key,m])), seen={}
+    data.forEach(b=>new Set(b.results.map(r=>r.canonical).filter(Boolean)).forEach(c=>seen[c]=(seen[c]||0)+1))
+    const MATCH={exacta:'coincidencia exacta',version:'versión o fecha sin indicar en la fuente'}
+    function canon(r){
+      const extra=[r.agent&&'agente '+r.agent,r.note].filter(Boolean).join(' · ')
+      if(!r.canonical)return 'Solo familia: '+r.family+'. No se agrupa con otras pruebas'+(extra?' · '+extra:'')
+      const m=names[r.canonical]
+      return 'Modelo: '+m.name+' ('+m.vendor+') · '+MATCH[r.match]+' · en '+seen[r.canonical]+(seen[r.canonical]===1?' prueba':' pruebas')+(extra?' · '+extra:'')
+    }
     const sides=['A','B'].map((side,i)=>{
       const box=el('section',''), test=el('select',''), model=el('select',''), info=el('div','')
       test.setAttribute('aria-label','Prueba '+side)
@@ -35,7 +45,7 @@
         a.href=b.url
         info.replaceChildren(el('strong',r.value.toLocaleString('es-ES')+' '+b.unit),
           el('p',b.metric+' · '+(b.metric==='MAD'?'menor es mejor':'mayor es mejor')),
-          el('p',b.protocol+' · n '+(b.n??'sin registrar')),a,el('p',b.origin+' · '+b.level))
+          el('p',b.protocol+' · n '+(b.n??'sin registrar')),el('p',canon(r)),a,el('p',b.origin+' · '+b.level))
         return {...b,...r}
       }
     })

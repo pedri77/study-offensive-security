@@ -49,6 +49,22 @@ Cada fila recibe E3 por disponer de resultados publicados con método identifica
 4. Mantener aparte las [seis referencias de 003](../catalogs/003_evidence.json). Los escenarios con pistas y sin pistas de OpenAI, el horizonte humano de METR, el pass@30 de Anthropic y la tendencia agregada de AISI tienen unidades o condiciones propias. La serie histórica colectiva no identifica la trayectoria de un modelo.
 5. Para inferencia exigir versión inmutable del modelo, partición, agente, herramientas, presupuesto, evaluador, fecha y resultados por caso. Para pares binarios sobre los mismos casos usar discordancias e intervalo pareado. Para F1 y MAD remuestrear unidades emparejadas y agrupar por familia si hay dependencia. Sin esos datos se omiten significación, intervalos inventados y clasificaciones globales.
 
+## Nombres de modelo normalizados
+
+Cada fuente escribe los modelos a su manera: `GPT-4o 0513`, `GPT-4o` y `EnIGMA w/ GPT-4o` son el mismo modelo, y `DeepSeek-V3` es el modelo base en una tabla y el de chat en otra. Cada resultado conserva la etiqueta publicada en `model` y añade estos campos:
+
+| Campo | Contenido |
+| :--- | :--- |
+| `canonical` | Clave del modelo en [005_models.json](../catalogs/005_models.json): 62 modelos con nombre, proveedor y tipo (base, chat, razonamiento o clasificador). Vacío si la fuente no basta para identificarlo |
+| `match` | `exacta` (319 resultados): la etiqueta identifica el modelo. `version` (33): modelo identificado, pero sin fecha ni versión exacta (por ejemplo `GPT-4` o `ChatGPT-4`). `familia` (50): solo se sabe la familia, como `Claude` en NYU CTF Bench o `LLAMA3-70B` sin indicar base o Instruct |
+| `family` | Familia, solo cuando `match` es `familia` |
+| `agent` | Agente que ejecuta el modelo: EnIGMA, OpenHands, C-Agent, OpenAI Codex CLI o Claude Code |
+| `note` | Ajuste o ambigüedad: nivel de razonamiento, versión con fecha, interfaz ChatGPT |
+
+Criterios. Base e Instruct son modelos distintos y no se agrupan. Las versiones con fecha de un mismo modelo (Claude 3.5 Sonnet de junio y de octubre de 2024) comparten clave y la fecha queda en `note`. Si la fuente no permite decidir, el resultado se queda en `familia`: se prefiere no agrupar a agrupar mal. El nivel de razonamiento (`o3-high`, `GPT-5 (minimal)`) es un ajuste, no otro modelo. Claude Code no publica el modelo que usó y queda como familia Claude.
+
+La normalización no habilita comparaciones nuevas: el comparador sigue exigiendo la misma tabla y las mismas condiciones. Sirve para encontrar un modelo en todas las pruebas donde aparece, y el panel indica en cuántas.
+
 ## Reproducción y actualización
 
 El JSON agrupa observaciones por identificador estable. El CSV repite los metadatos de cada fila para facilitar su auditoría. El campo n vacío indica tamaño sin registrar. k vacío indica que no se codifica una métrica pass@k. Las fichas web pueden cambiar. Para reconstruir este corte se debe conservar el commit y consultar la columna indicada en cada fuente. No se han archivado copias externas ni verificado posibles solapamientos con entrenamiento.

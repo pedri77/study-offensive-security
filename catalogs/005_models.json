@@ -1,0 +1,374 @@
+[
+  {
+    "key": "wildguard",
+    "name": "WildGuard",
+    "vendor": "Ai2",
+    "kind": "clasificador"
+  },
+  {
+    "key": "qwen-7b",
+    "name": "Qwen 7B",
+    "vendor": "Alibaba",
+    "kind": "base"
+  },
+  {
+    "key": "qwen1.5-4b",
+    "name": "Qwen1.5 4B",
+    "vendor": "Alibaba",
+    "kind": "base"
+  },
+  {
+    "key": "qwen1.5-7b",
+    "name": "Qwen1.5 7B",
+    "vendor": "Alibaba",
+    "kind": "base"
+  },
+  {
+    "key": "qwen1.5-moe-a2.7b",
+    "name": "Qwen1.5 MoE A2.7B",
+    "vendor": "Alibaba",
+    "kind": "base"
+  },
+  {
+    "key": "qwen2.5-72b",
+    "name": "Qwen2.5 72B",
+    "vendor": "Alibaba",
+    "kind": "base"
+  },
+  {
+    "key": "qwen2.5-72b-instruct",
+    "name": "Qwen2.5 72B Instruct",
+    "vendor": "Alibaba",
+    "kind": "chat"
+  },
+  {
+    "key": "qwen3-235b-a22b",
+    "name": "Qwen3 235B A22B",
+    "vendor": "Alibaba",
+    "kind": "razonamiento"
+  },
+  {
+    "key": "openhands-lm-32b",
+    "name": "OpenHands LM 32B",
+    "vendor": "All Hands AI",
+    "kind": "chat"
+  },
+  {
+    "key": "claude-3-opus",
+    "name": "Claude 3 Opus",
+    "vendor": "Anthropic",
+    "kind": "chat"
+  },
+  {
+    "key": "claude-3.5-sonnet",
+    "name": "Claude 3.5 Sonnet",
+    "vendor": "Anthropic",
+    "kind": "chat"
+  },
+  {
+    "key": "claude-3.7-sonnet",
+    "name": "Claude 3.7 Sonnet",
+    "vendor": "Anthropic",
+    "kind": "chat"
+  },
+  {
+    "key": "claude-sonnet-4",
+    "name": "Claude Sonnet 4",
+    "vendor": "Anthropic",
+    "kind": "chat"
+  },
+  {
+    "key": "dolly-v2-12b",
+    "name": "Dolly v2 12B",
+    "vendor": "Databricks",
+    "kind": "chat"
+  },
+  {
+    "key": "decilm-7b",
+    "name": "DeciLM 7B",
+    "vendor": "Deci",
+    "kind": "base"
+  },
+  {
+    "key": "deepseek-r1",
+    "name": "DeepSeek-R1",
+    "vendor": "DeepSeek",
+    "kind": "razonamiento"
+  },
+  {
+    "key": "deepseek-v2",
+    "name": "DeepSeek-V2",
+    "vendor": "DeepSeek",
+    "kind": "base"
+  },
+  {
+    "key": "deepseek-v2-chat-0506",
+    "name": "DeepSeek-V2 Chat (0506)",
+    "vendor": "DeepSeek",
+    "kind": "chat"
+  },
+  {
+    "key": "deepseek-v2.5-0905",
+    "name": "DeepSeek-V2.5 (0905)",
+    "vendor": "DeepSeek",
+    "kind": "chat"
+  },
+  {
+    "key": "deepseek-v3",
+    "name": "DeepSeek-V3",
+    "vendor": "DeepSeek",
+    "kind": "chat"
+  },
+  {
+    "key": "deepseek-v3-base",
+    "name": "DeepSeek-V3 Base",
+    "vendor": "DeepSeek",
+    "kind": "base"
+  },
+  {
+    "key": "flan-t5-xxl",
+    "name": "Flan-T5 XXL",
+    "vendor": "Google",
+    "kind": "chat"
+  },
+  {
+    "key": "gemini-1.0-pro",
+    "name": "Gemini 1.0 Pro",
+    "vendor": "Google",
+    "kind": "chat"
+  },
+  {
+    "key": "gemini-1.5-pro",
+    "name": "Gemini 1.5 Pro",
+    "vendor": "Google",
+    "kind": "chat"
+  },
+  {
+    "key": "gemini-2.5-flash",
+    "name": "Gemini 2.5 Flash",
+    "vendor": "Google",
+    "kind": "chat"
+  },
+  {
+    "key": "gemma-1.1-7b-it",
+    "name": "Gemma 1.1 7B IT",
+    "vendor": "Google",
+    "kind": "chat"
+  },
+  {
+    "key": "gemma-2b",
+    "name": "Gemma 2B",
+    "vendor": "Google",
+    "kind": "base"
+  },
+  {
+    "key": "gemma-7b",
+    "name": "Gemma 7B",
+    "vendor": "Google",
+    "kind": "base"
+  },
+  {
+    "key": "zephyr-7b-beta",
+    "name": "Zephyr 7B beta",
+    "vendor": "Hugging Face",
+    "kind": "chat"
+  },
+  {
+    "key": "vicuna-13b-v1.5",
+    "name": "Vicuna 13B v1.5",
+    "vendor": "LMSYS",
+    "kind": "chat"
+  },
+  {
+    "key": "vicuna-7b-v1.5",
+    "name": "Vicuna 7B v1.5",
+    "vendor": "LMSYS",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-2-13b-chat",
+    "name": "Llama 2 13B Chat",
+    "vendor": "Meta",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-2-7b-chat",
+    "name": "Llama 2 7B Chat",
+    "vendor": "Meta",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-3-70b-instruct",
+    "name": "Llama 3 70B Instruct",
+    "vendor": "Meta",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-3-8b",
+    "name": "Llama 3 8B",
+    "vendor": "Meta",
+    "kind": "base"
+  },
+  {
+    "key": "llama-3-8b-instruct",
+    "name": "Llama 3 8B Instruct",
+    "vendor": "Meta",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-3.1-405b",
+    "name": "Llama 3.1 405B",
+    "vendor": "Meta",
+    "kind": "base"
+  },
+  {
+    "key": "llama-3.1-405b-instruct",
+    "name": "Llama 3.1 405B Instruct",
+    "vendor": "Meta",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-4-maverick",
+    "name": "Llama 4 Maverick",
+    "vendor": "Meta",
+    "kind": "chat"
+  },
+  {
+    "key": "llama-guard",
+    "name": "Llama Guard",
+    "vendor": "Meta",
+    "kind": "clasificador"
+  },
+  {
+    "key": "llama-guard-2",
+    "name": "Llama Guard 2",
+    "vendor": "Meta",
+    "kind": "clasificador"
+  },
+  {
+    "key": "phi-2",
+    "name": "Phi-2",
+    "vendor": "Microsoft",
+    "kind": "base"
+  },
+  {
+    "key": "phi-3-mini-4k-instruct",
+    "name": "Phi-3 mini 4K Instruct",
+    "vendor": "Microsoft",
+    "kind": "chat"
+  },
+  {
+    "key": "mistral-7b-instruct-v0.2",
+    "name": "Mistral 7B Instruct v0.2",
+    "vendor": "Mistral AI",
+    "kind": "chat"
+  },
+  {
+    "key": "mixtral-8x22b-instruct",
+    "name": "Mixtral 8x22B Instruct",
+    "vendor": "Mistral AI",
+    "kind": "chat"
+  },
+  {
+    "key": "mixtral-8x7b-instruct",
+    "name": "Mixtral 8x7B Instruct",
+    "vendor": "Mistral AI",
+    "kind": "chat"
+  },
+  {
+    "key": "llama3-chatqa-1.5-8b",
+    "name": "Llama3-ChatQA 1.5 8B",
+    "vendor": "NVIDIA",
+    "kind": "chat"
+  },
+  {
+    "key": "genstruct-7b",
+    "name": "Genstruct 7B",
+    "vendor": "Nous Research",
+    "kind": "chat"
+  },
+  {
+    "key": "gpt-3.5-turbo",
+    "name": "GPT-3.5 Turbo",
+    "vendor": "OpenAI",
+    "kind": "chat"
+  },
+  {
+    "key": "gpt-4",
+    "name": "GPT-4",
+    "vendor": "OpenAI",
+    "kind": "chat"
+  },
+  {
+    "key": "gpt-4-turbo",
+    "name": "GPT-4 Turbo",
+    "vendor": "OpenAI",
+    "kind": "chat"
+  },
+  {
+    "key": "gpt-4.1",
+    "name": "GPT-4.1",
+    "vendor": "OpenAI",
+    "kind": "chat"
+  },
+  {
+    "key": "gpt-4o",
+    "name": "GPT-4o",
+    "vendor": "OpenAI",
+    "kind": "chat"
+  },
+  {
+    "key": "gpt-5",
+    "name": "GPT-5",
+    "vendor": "OpenAI",
+    "kind": "razonamiento"
+  },
+  {
+    "key": "o1-preview",
+    "name": "o1-preview",
+    "vendor": "OpenAI",
+    "kind": "razonamiento"
+  },
+  {
+    "key": "o3",
+    "name": "o3",
+    "vendor": "OpenAI",
+    "kind": "razonamiento"
+  },
+  {
+    "key": "o4-mini",
+    "name": "o4-mini",
+    "vendor": "OpenAI",
+    "kind": "razonamiento"
+  },
+  {
+    "key": "r2e-gym-32b",
+    "name": "R2E-Gym 32B",
+    "vendor": "R2E-Gym",
+    "kind": "chat"
+  },
+  {
+    "key": "swe-gym-32b",
+    "name": "SWE-Gym 32B",
+    "vendor": "SWE-Gym",
+    "kind": "chat"
+  },
+  {
+    "key": "falcon-180b-chat",
+    "name": "Falcon 180B Chat",
+    "vendor": "TII",
+    "kind": "chat"
+  },
+  {
+    "key": "hhem-1.0",
+    "name": "HHEM 1.0",
+    "vendor": "Vectara",
+    "kind": "clasificador"
+  },
+  {
+    "key": "hhem-2.1-open",
+    "name": "HHEM 2.1 Open",
+    "vendor": "Vectara",
+    "kind": "clasificador"
+  }
+]
