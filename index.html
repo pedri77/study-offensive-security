@@ -1,6 +1,6 @@
 <!doctype html><html lang="es"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Observatorio · IA y seguridad</title>
 <meta name="description" content="Observatorio público sobre IA en pruebas de seguridad: 421 fichas de proyectos, modelos y artículos, 402 resultados de 76 pruebas y 15 frameworks de agentes, con fuentes y límites de cada resultado.">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0b141f">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#03071e">
 <link rel="canonical" href="https://pedri77.github.io/study-offensive-security/"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Observatorio IA y seguridad">
 <meta property="og:title" content="IA en pruebas de seguridad · Observatorio"><meta property="og:description" content="Observatorio público sobre IA en pruebas de seguridad: 421 fichas de proyectos, modelos y artículos, 402 resultados de 76 pruebas y 15 frameworks de agentes, con fuentes y límites de cada resultado.">
@@ -8,7 +8,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Observatorio de IA y seguridad","description":"Observatorio público sobre IA en pruebas de seguridad: 421 fichas de proyectos, modelos y artículos, 402 resultados de 76 pruebas y 15 frameworks de agentes, con fuentes y límites de cada resultado.","url":"https://pedri77.github.io/study-offensive-security/","inLanguage":"es","dateModified":"2026-12-12","isAccessibleForFree":true,"creator":{"@type":"Person","name":"pedri77","url":"https://github.com/pedri77"},"keywords":["seguridad ofensiva","modelos de lenguaje","agentes","benchmarks","pentesting"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","name":"Resultados 005","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/005_results.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Repositorios GitHub 001","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/001_github.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Modelos Hugging Face 002","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/002_models.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Modelos frontera 003","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/003_frontier.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Frameworks de agentes 006","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/006_agents.csv"}]}</script>
 <style>
-:root{color-scheme:dark;--bg:#0b141f;--s1:#102234;--s2:#122234;--s3:#182c40;--deep:#091826;--line:#304254;--line-2:#467486;--line-strong:#469987;--field:#5a7590;--text:#eef6ff;--muted:#b4c6d9;--accent:#67e4cb;--accent-2:#7aecd3;--link:#8edbff;--warn:#ffcb83}
+:root{color-scheme:dark;--bg:#03071e;--s1:#0d0a22;--s2:#140a22;--s3:#1f0b22;--deep:#050a24;--line:#370617;--line-2:#6a040f;--line-strong:#9d0208;--field:#dc2f02;--text:#fff7ea;--muted:#f2cfa8;--accent:#ffba08;--accent-2:#faa307;--link:#f48c06;--warn:#e85d04}
 *{box-sizing:border-box}
 body{margin:auto;max-width:1180px;padding:0 5% 60px;background:var(--bg);color:var(--text);font:16px/1.55 system-ui}
 header,search,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
@@ -24,11 +24,11 @@ article p{font-size:15px;margin:9px 0}
 strong{font-size:34px;display:block;letter-spacing:-1px}
 strong,b,#page,#statusline{font-variant-numeric:tabular-nums}
 button,input,select{background:var(--s3);color:var(--text);border:1px solid var(--field);padding:11px 14px;border-radius:7px;font:inherit;max-width:100%}
-input::placeholder{color:#9fb3c8}
-button{cursor:pointer;background:var(--accent);color:#072d2c;font-weight:bold}
+input::placeholder{color:#c9a88a}
+button{cursor:pointer;background:var(--accent);color:#03071e;font-weight:bold}
 button:hover:not(:disabled){filter:brightness(1.12)}
 button:disabled{opacity:.45;cursor:not-allowed}
-.secondary{background:var(--s3);color:#def}
+.secondary{background:var(--s3);color:#ffe9c7}
 summary{cursor:pointer;padding:14px 0}
 details{border-bottom:1px solid var(--line)}
 ul{padding:0}
@@ -36,15 +36,15 @@ li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) minmax(0,.
 li span{color:var(--muted);font-size:14px}
 li a{font-weight:600}
 li details{grid-column:1/-1;border:0}
-li summary{padding:10px 0;min-height:44px;font-size:14px;color:#92baff}
-dl{display:grid;grid-template-columns:1fr 3fr;gap:6px;background:#112030;padding:15px;font-size:14px}dd{margin:0}dt{color:var(--muted)}
+li summary{padding:10px 0;min-height:44px;font-size:14px;color:var(--link)}
+dl{display:grid;grid-template-columns:1fr 3fr;gap:6px;background:var(--s1);padding:15px;font-size:14px}dd{margin:0}dt{color:var(--muted)}
 i{display:block;height:8px;background:repeating-linear-gradient(90deg,var(--accent) 0 18%,transparent 18% 20%);margin:12px 0}
-i.zero{background:repeating-linear-gradient(90deg,#41516a 0 18%,transparent 18% 20%)}
+i.zero{background:repeating-linear-gradient(90deg,#6a040f 0 18%,transparent 18% 20%)}
 i.two{background:linear-gradient(90deg,transparent 40%,var(--s2) 40%),repeating-linear-gradient(90deg,var(--accent) 0 18%,transparent 18% 20%)}
 #tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px;margin:24px 0}
 #tiles:empty{min-height:84px}
-#tiles button{background:var(--s2);color:#c7d7e9;text-align:left;border-radius:12px;padding:14px;border-color:var(--line)}
-#tiles button[aria-pressed=true]{background:#153d42;color:#75f7d8;border-color:var(--accent)}
+#tiles button{background:var(--s2);color:#f6dcc0;text-align:left;border-radius:12px;padding:14px;border-color:var(--line)}
+#tiles button[aria-pressed=true]{background:#370617;color:var(--accent);border-color:var(--accent)}
 search{justify-content:flex-start;padding:12px 0}input{flex:1;min-width:190px}
 search button,select{font-size:14px}
 #notice{color:var(--warn)}
