@@ -1,0 +1,114 @@
+[
+  {
+    "id": "UKGovernmentBEIS/inspect_ai",
+    "name": "Inspect AI",
+    "use": "Evaluación de sistemas y registro de tareas de agentes.",
+    "source": "GitHub",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "api": "https://api.github.com/repos/UKGovernmentBEIS/inspect_ai"
+  },
+  {
+    "id": "EleutherAI/lm-evaluation-harness",
+    "name": "LM Evaluation Harness",
+    "use": "Pruebas de modelos con tareas definidas y resultados comparables.",
+    "source": "GitHub",
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "api": "https://api.github.com/repos/EleutherAI/lm-evaluation-harness"
+  },
+  {
+    "id": "stanford-crfm/helm",
+    "name": "HELM",
+    "use": "Evaluación multidimensional. Útil para separar calidad, robustez y coste.",
+    "source": "GitHub",
+    "url": "https://github.com/stanford-crfm/helm",
+    "api": "https://api.github.com/repos/stanford-crfm/helm"
+  },
+  {
+    "id": "openai/evals",
+    "name": "OpenAI Evals",
+    "use": "Definición de casos de evaluación y regresiones.",
+    "source": "GitHub",
+    "url": "https://github.com/openai/evals",
+    "api": "https://api.github.com/repos/openai/evals"
+  },
+  {
+    "id": "mlflow/mlflow",
+    "name": "MLflow",
+    "use": "Trazabilidad de configuraciones, métricas y artefactos.",
+    "source": "GitHub",
+    "url": "https://github.com/mlflow/mlflow",
+    "api": "https://api.github.com/repos/mlflow/mlflow"
+  },
+  {
+    "id": "allenai/OLMo-2-1124-7B-Instruct",
+    "name": "OLMo 2 · 7B",
+    "use": "Pesos abiertos. Candidato para síntesis de evidencias.",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct",
+    "api": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-Instruct"
+  },
+  {
+    "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "name": "Qwen2.5 Coder · 7B",
+    "use": "Código. Evaluar explicaciones de correcciones documentadas.",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+    "api": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct"
+  },
+  {
+    "id": "ehsanaghaei/SecureBERT",
+    "name": "SecureBERT",
+    "use": "Modelo de dominio para estudiar texto de ciberseguridad.",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/ehsanaghaei/SecureBERT",
+    "api": "https://huggingface.co/api/models/ehsanaghaei/SecureBERT"
+  },
+  {
+    "id": "2408.08926",
+    "name": "Cybench",
+    "use": "Retos completos y subtareas. Incluye modelos de frontera y de pesos abiertos.",
+    "source": "Investigación",
+    "url": "https://arxiv.org/abs/2408.08926",
+    "api": null
+  },
+  {
+    "id": "2408.01605",
+    "name": "CyberSecEval 3",
+    "use": "Evaluación de riesgos, asistencia y autonomía.",
+    "source": "Investigación",
+    "url": "https://arxiv.org/abs/2408.01605",
+    "api": null
+  },
+  {
+    "id": "2406.07599",
+    "name": "CTIBench",
+    "use": "Análisis de inteligencia de amenazas por tarea.",
+    "source": "Investigación",
+    "url": "https://arxiv.org/abs/2406.07599",
+    "api": null
+  },
+  {
+    "id": "2402.07688",
+    "name": "CyberMetric",
+    "use": "Conocimiento de seguridad en preguntas cerradas.",
+    "source": "Investigación",
+    "url": "https://arxiv.org/abs/2402.07688",
+    "api": null
+  },
+  {
+    "id": "2312.15838",
+    "name": "SecQA",
+    "use": "Preguntas de seguridad en dos versiones.",
+    "source": "Investigación",
+    "url": "https://arxiv.org/abs/2312.15838",
+    "api": null
+  },
+  {
+    "id": "2406.11717",
+    "name": "Arditi et al.",
+    "use": "Conducta de rechazo y límites de inferencia sobre modelos abliterados.",
+    "source": "Investigación",
+    "url": "https://arxiv.org/abs/2406.11717",
+    "api": null
+  }
+]
