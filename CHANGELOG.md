@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-12 · Nombres de modelo normalizados
+
+- 005: nuevo catálogo `005_models` con 62 modelos. Cada resultado añade `canonical`, `match` (exacta, versión o familia), `family`, `agent` y `note` sin tocar la etiqueta publicada. El comparador muestra el modelo normalizado y en cuántas pruebas aparece.
+
 ## 2026-12-12 · Transposición española de NIS2
 
 - 009: comprobado en el BOE que no hay ley española de transposición; sigue vigente el RDL 12/2018. El anteproyecto de enero de 2025 no consta como proyecto de ley en el Congreso.

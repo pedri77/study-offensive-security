@@ -47,7 +47,7 @@ El panel permite seguir los orígenes de 58 modelos y señala los vínculos pend
 
 **¿Qué cambia al pasar de un cuestionario a una tarea de laboratorio?** El comparador distingue 20 pruebas de ciberseguridad, 9 de moderación, 3 de fidelidad y 44 controles generales. Las observaciones complementan las 421 fichas del inventario y se cuentan por separado.
 
-[Metodología y límites](docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md) · [CSV](catalogs/005_results.csv) · [JSON](catalogs/005_benchmarks.json)
+[Metodología y límites](docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md) · [CSV](catalogs/005_results.csv) · [JSON](catalogs/005_benchmarks.json) · [Modelos normalizados](catalogs/005_models.csv)
 
 ## Agentes y supervisión · 006
 
