@@ -45,7 +45,13 @@ El texto original del art. 113 fijaba el 2 de agosto de 2026 para el régimen ge
 | Apdo. 2 e). Adquisición, desarrollo y gestión de vulnerabilidades | Referencia externa: BountyBench (B074 a B076) separa detectar, explotar y parchear vulnerabilidades reales con agentes | Ninguna gestión de vulnerabilidades de la entidad. Muestra de 40 casos |
 | Apdo. 2 f). Evaluar la eficacia de las medidas | Criterios de 005 para diseñar pruebas propias comparables | La eficacia de ninguna medida |
 
-La Directiva obliga a través de la norma nacional de transposición. Este corte no ha verificado una ley española de transposición publicada en el BOE. Antes de citar obligaciones concretas en España, comprobar su estado.
+La Directiva obliga a través de la norma nacional de transposición. **En España no hay ley de transposición publicada a 12-12-2026**, casi dos años después del plazo del 17-10-2024. Comprobado en la [API de legislación consolidada del BOE](https://www.boe.es/datosabiertos/), con índice actualizado hasta el 05-12-2026:
+
+- Ninguna norma con rango de ley transpone la Directiva (UE) 2022/2555.
+- Sigue vigente, sin derogar, el [Real Decreto-ley 12/2018](https://www.boe.es/eli/es/rdl/2018/09/07/12), de seguridad de las redes y sistemas de información, que transpuso la NIS1. Lo desarrolla el [Real Decreto 43/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-1192).
+- El Consejo de Ministros aprobó el [anteproyecto de Ley de Coordinación y Gobernanza de la Ciberseguridad](https://www.interior.gob.es/opencms/es/detalle/articulo/El-Consejo-de-Ministros-aprueba-el-anteproyecto-de-Ley-de-Coordinacion-y-Gobernanza-de-la-Ciberseguridad/) el 14-01-2025 y lo notificó a la Comisión (TRIS 2025/0104/ES). No se ha localizado como proyecto de ley en el Congreso.
+
+Hasta que haya ley, las obligaciones exigibles en España son las del RDL 12/2018 y, para el sector público, las del ENS. Las de la tabla son las de la Directiva y sirven como referencia de lo que vendrá.
 
 ## DORA
 

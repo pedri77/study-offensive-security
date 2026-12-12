@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-12 · Transposición española de NIS2
+
+- 009: comprobado en el BOE que no hay ley española de transposición; sigue vigente el RDL 12/2018. El anteproyecto de enero de 2025 no consta como proyecto de ley en el Congreso.
+
 ## 2026-12-12 · Ómnibus contrastado con el DO
 
 - 009: fechas del Reglamento (UE) 2026/1744 comprobadas en el texto del Diario Oficial. Se añaden la entrada en vigor (27-07-2026) y la presunción del nuevo art. 42.3 para el art. 15. Los arts. 9, 15 y 55 no se modifican.
