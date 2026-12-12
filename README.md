@@ -49,6 +49,14 @@ El panel permite seguir los orígenes de 58 modelos y señala los vínculos pend
 
 [Metodología y límites](docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md) · [CSV](catalogs/005_results.csv) · [JSON](catalogs/005_benchmarks.json)
 
+## Agentes y supervisión · 006
+
+[![15 frameworks](https://img.shields.io/badge/15_frameworks-Simulador_de_revisi%C3%B3n-176477?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/#agents)
+
+Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando faltan fuentes, se agota el presupuesto o el autor revisa su propio informe. El simulador aplica reglas locales y mantiene sus resultados separados de las evaluaciones de modelos.
+
+[Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
+
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
