@@ -1,9 +1,9 @@
 const assert=require('node:assert/strict'),fs=require('node:fs')
 const check=require('../../benchmarks.js'),data=require('../../catalogs/005_benchmarks.json')
-assert.equal(new Set(data.map(b=>b.id)).size,64)
+assert.equal(new Set(data.map(b=>b.id)).size,76)
 const lines=fs.readFileSync('catalogs/005_results.csv','utf8').trimEnd().split('\n')
 const keys=lines.shift().split(',')
-assert.equal(lines.length,304)
+assert.equal(lines.length,402)
 for(const b of data){
   assert.equal(b.level,'E3')
   assert.ok(b.url.startsWith('https://') && b.results.length>=2)
@@ -21,4 +21,4 @@ for(const key of ['k','unit','source','protocol','metric','id','url','name'])ass
 assert.ok(check(data[6],data[7]))
 assert.equal(data[7].results[1].value,12.5)
 assert.equal(data[2].results[2].value,1.09)
-console.log('PASS 64 tests, 304 observations, CSV parity and comparison gates')
+console.log('PASS 76 tests, 402 observations, CSV parity and comparison gates')

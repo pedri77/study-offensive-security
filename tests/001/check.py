@@ -32,9 +32,9 @@ def reconcile(last, incoming):
 
 def validate(rows):
     ids = {x["github_id"] for x in rows}
-    check(len(ids) == len(rows) == 103, "duplicate or missing ID")
+    check(len(ids) == len(rows) == 124, "duplicate or missing ID")
     check(len({x["repository"].lower() for x in rows}) == len(ids), "duplicate slug")
-    check(len({x["owner"] for x in rows}) == 83, "owners")
+    check(len({x["owner"] for x in rows}) == 100, "owners")
     tax = load("000B.json")
     terms = {x["id"] for x in tax["terms"]}
     tags = {x["id"]: set(x["tags"]) for x in tax["entities"]}
@@ -89,4 +89,4 @@ path = root / "001_github.csv"
 if sys.argv[1:] == ["--export"]:
     path.write_bytes(buf.getvalue().encode())
 check(path.read_text(encoding="utf-8") == buf.getvalue(), "CSV mismatch")
-print("PASS 001 | 103 IDs | 5 seeds x 6 checks | 161 declarations | CSV OK")
+print("PASS 001 | 124 IDs | 5 seeds x 6 checks | 161 declarations | CSV OK")

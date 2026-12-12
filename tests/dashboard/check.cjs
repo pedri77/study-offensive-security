@@ -21,7 +21,7 @@ run(read('catalog.js'))
 setImmediate(async()=>{
   const total=run('sources.reduce((n,s)=>n+s[2],0)')
   assert.equal(run('all.length'),total)
-  assert.equal(total,400)
+  assert.equal(total,421)
   assert.equal(elements.family.open,true)
   assert.equal(run("modelsById.size"),153)
   assert.equal(run("edges.length"),60)
