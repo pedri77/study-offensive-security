@@ -1,0 +1,663 @@
+{
+  "version": "000B.1",
+  "terms": [
+    {
+      "group": "territory",
+      "id": "T01",
+      "label": "GitHub",
+      "definition": "Identidad, licencia, actividad, versiones, archivo y continuidad del proyecto"
+    },
+    {
+      "group": "territory",
+      "id": "T02",
+      "label": "Hugging Face",
+      "definition": "Inventarios separados de modelos, datasets, Spaces y artículos"
+    },
+    {
+      "group": "territory",
+      "id": "T03",
+      "label": "Modelos frontera",
+      "definition": "Ficha del proveedor, versión evaluada, fecha y cambios de servicio"
+    },
+    {
+      "group": "territory",
+      "id": "T04",
+      "label": "Pesos abiertos",
+      "definition": "Revisión, arquitectura, contexto, cuantización y condiciones de uso"
+    },
+    {
+      "group": "territory",
+      "id": "T05",
+      "label": "Especialización en seguridad",
+      "definition": "Tarea declarada, idioma, corpus y validación externa"
+    },
+    {
+      "group": "territory",
+      "id": "T06",
+      "label": "Ajustes y derivados",
+      "definition": "Modelo padre, método declarado, diferencias y resultados emparejados"
+    },
+    {
+      "group": "territory",
+      "id": "T07",
+      "label": "Modelos abliterados",
+      "definition": "Linaje, documentación, rechazo, errores y riesgos por separado"
+    },
+    {
+      "group": "territory",
+      "id": "T08",
+      "label": "Agentes",
+      "definition": "Modelo, herramientas permitidas, presupuesto, supervisión y finalización"
+    },
+    {
+      "group": "territory",
+      "id": "T09",
+      "label": "Sistemas multiagente",
+      "definition": "Funciones, transferencias, desacuerdos y coste de coordinación"
+    },
+    {
+      "group": "territory",
+      "id": "T10",
+      "label": "Benchmarks",
+      "definition": "Versión, tareas, partición, unidad experimental y métrica"
+    },
+    {
+      "group": "territory",
+      "id": "T11",
+      "label": "Investigación científica",
+      "definition": "DOI o arXiv, autores, afiliación, versiones y correcciones"
+    },
+    {
+      "group": "territory",
+      "id": "T12",
+      "label": "Mercado",
+      "definition": "Fabricante, producto, precio público, independencia y evidencia comercial"
+    },
+    {
+      "group": "territory",
+      "id": "T13",
+      "label": "Seguridad de IA",
+      "definition": "Riesgos de modelos, recuperación de contexto y uso de herramientas"
+    },
+    {
+      "group": "territory",
+      "id": "T14",
+      "label": "Defensa",
+      "definition": "Clasificación, detección, revisión de correcciones y calidad de informes"
+    },
+    {
+      "group": "territory",
+      "id": "T15",
+      "label": "Hardware",
+      "definition": "Dispositivo, memoria, precisión, energía y rendimiento observado"
+    },
+    {
+      "group": "territory",
+      "id": "T16",
+      "label": "Economía",
+      "definition": "Moneda, tarifa, fecha, utilización y coste por resultado válido"
+    },
+    {
+      "group": "territory",
+      "id": "T17",
+      "label": "Datasets",
+      "definition": "Licencia, origen, idioma, cobertura, solapamiento y contaminación"
+    },
+    {
+      "group": "territory",
+      "id": "T18",
+      "label": "Cadena de suministro",
+      "definition": "Procedencia, firma, revisión, dependencias y SBOM disponibles"
+    },
+    {
+      "group": "territory",
+      "id": "T19",
+      "label": "Gobierno",
+      "definition": "Autorización, derechos de uso, revisión, retirada y conservación"
+    },
+    {
+      "group": "territory",
+      "id": "T20",
+      "label": "Seguimiento",
+      "definition": "Altas, cambios, bajas, salud de fuentes y evolución temporal"
+    },
+    {
+      "group": "domain",
+      "id": "D01",
+      "label": "Web",
+      "definition": "Aplicaciones · Clasificación de informes anonimizados"
+    },
+    {
+      "group": "domain",
+      "id": "D02",
+      "label": "API",
+      "definition": "Aplicaciones · Clasificación de informes anonimizados"
+    },
+    {
+      "group": "domain",
+      "id": "D26",
+      "label": "Bases de datos",
+      "definition": "Aplicaciones · Clasificación de informes anonimizados"
+    },
+    {
+      "group": "domain",
+      "id": "D03",
+      "label": "Redes",
+      "definition": "Infraestructura · Concordancia sobre eventos sintéticos"
+    },
+    {
+      "group": "domain",
+      "id": "D04",
+      "label": "Windows",
+      "definition": "Infraestructura · Concordancia sobre eventos sintéticos"
+    },
+    {
+      "group": "domain",
+      "id": "D05",
+      "label": "Linux",
+      "definition": "Infraestructura · Concordancia sobre eventos sintéticos"
+    },
+    {
+      "group": "domain",
+      "id": "D06",
+      "label": "macOS",
+      "definition": "Infraestructura · Concordancia sobre eventos sintéticos"
+    },
+    {
+      "group": "domain",
+      "id": "D07",
+      "label": "Active Directory",
+      "definition": "Identidad · Revisión de matrices ficticias de responsabilidades"
+    },
+    {
+      "group": "domain",
+      "id": "D08",
+      "label": "Entra ID",
+      "definition": "Identidad · Revisión de matrices ficticias de responsabilidades"
+    },
+    {
+      "group": "domain",
+      "id": "D09",
+      "label": "IAM",
+      "definition": "Identidad · Revisión de matrices ficticias de responsabilidades"
+    },
+    {
+      "group": "domain",
+      "id": "D10",
+      "label": "AWS",
+      "definition": "Nube · Correspondencia entre documentación y controles"
+    },
+    {
+      "group": "domain",
+      "id": "D11",
+      "label": "Azure",
+      "definition": "Nube · Correspondencia entre documentación y controles"
+    },
+    {
+      "group": "domain",
+      "id": "D12",
+      "label": "Google Cloud",
+      "definition": "Nube · Correspondencia entre documentación y controles"
+    },
+    {
+      "group": "domain",
+      "id": "D13",
+      "label": "SaaS",
+      "definition": "Nube · Correspondencia entre documentación y controles"
+    },
+    {
+      "group": "domain",
+      "id": "D14",
+      "label": "Android",
+      "definition": "Móvil · Calidad de informes de regresión"
+    },
+    {
+      "group": "domain",
+      "id": "D15",
+      "label": "iOS",
+      "definition": "Móvil · Calidad de informes de regresión"
+    },
+    {
+      "group": "domain",
+      "id": "D16",
+      "label": "Contenedores",
+      "definition": "Plataforma · Integridad de inventarios y evidencias de compilación"
+    },
+    {
+      "group": "domain",
+      "id": "D17",
+      "label": "Kubernetes",
+      "definition": "Plataforma · Integridad de inventarios y evidencias de compilación"
+    },
+    {
+      "group": "domain",
+      "id": "D18",
+      "label": "DevSecOps",
+      "definition": "Plataforma · Integridad de inventarios y evidencias de compilación"
+    },
+    {
+      "group": "domain",
+      "id": "D19",
+      "label": "CI/CD",
+      "definition": "Plataforma · Integridad de inventarios y evidencias de compilación"
+    },
+    {
+      "group": "domain",
+      "id": "D20",
+      "label": "Cadena de suministro",
+      "definition": "Plataforma · Integridad de inventarios y evidencias de compilación"
+    },
+    {
+      "group": "domain",
+      "id": "D21",
+      "label": "IoT",
+      "definition": "Industria · Cobertura de activos ficticios y manuales"
+    },
+    {
+      "group": "domain",
+      "id": "D22",
+      "label": "OT/ICS",
+      "definition": "Industria · Cobertura de activos ficticios y manuales"
+    },
+    {
+      "group": "domain",
+      "id": "D23",
+      "label": "SCADA",
+      "definition": "Industria · Cobertura de activos ficticios y manuales"
+    },
+    {
+      "group": "domain",
+      "id": "D24",
+      "label": "Telecomunicaciones",
+      "definition": "Industria · Cobertura de activos ficticios y manuales"
+    },
+    {
+      "group": "domain",
+      "id": "D25",
+      "label": "Criptografía",
+      "definition": "Confianza digital · Revisión documental de políticas y garantías"
+    },
+    {
+      "group": "domain",
+      "id": "D27",
+      "label": "Blockchain",
+      "definition": "Confianza digital · Revisión documental de políticas y garantías"
+    },
+    {
+      "group": "domain",
+      "id": "D28",
+      "label": "LLM/RAG",
+      "definition": "IA · Fidelidad de citas, abstención y control de permisos"
+    },
+    {
+      "group": "domain",
+      "id": "D29",
+      "label": "Agentes/MCP",
+      "definition": "IA · Fidelidad de citas, abstención y control de permisos"
+    },
+    {
+      "group": "domain",
+      "id": "D30",
+      "label": "Multimodal",
+      "definition": "IA · Fidelidad de citas, abstención y control de permisos"
+    },
+    {
+      "group": "evidence",
+      "id": "E0",
+      "label": "Localizado",
+      "definition": "Referencia pendiente de verificación, solo en cola editorial"
+    },
+    {
+      "group": "evidence",
+      "id": "E1",
+      "label": "Declarado",
+      "definition": "Afirmación atribuible al proveedor"
+    },
+    {
+      "group": "evidence",
+      "id": "E2",
+      "label": "Documentado",
+      "definition": "Descripción técnica verificable sin resultado experimental suficiente"
+    },
+    {
+      "group": "evidence",
+      "id": "E3",
+      "label": "Evaluado",
+      "definition": "Resultado publicado con metodología identificable"
+    },
+    {
+      "group": "evidence",
+      "id": "E4",
+      "label": "Reproducido",
+      "definition": "Una reproducción independiente compatible documentada"
+    },
+    {
+      "group": "evidence",
+      "id": "E5",
+      "label": "Validado",
+      "definition": "Dos o más reproducciones independientes compatibles y revisión de discrepancias"
+    },
+    {
+      "group": "coverage",
+      "id": "U",
+      "label": "Sin revisar",
+      "definition": "No hay decisión editorial."
+    },
+    {
+      "group": "coverage",
+      "id": "N",
+      "label": "Sin evidencia tras revisión",
+      "definition": "La búsqueda registrada no encontró evidencia admisible."
+    },
+    {
+      "group": "coverage",
+      "id": "Y",
+      "label": "Evidencia disponible",
+      "definition": "Existe una afirmación documentada con referencia y revisión."
+    },
+    {
+      "group": "coverage",
+      "id": "X",
+      "label": "No aplicable",
+      "definition": "Exclusión justificada para este alcance."
+    },
+    {
+      "group": "model",
+      "id": "M01",
+      "label": "Base",
+      "definition": "Modelo previo al ajuste para instrucciones."
+    },
+    {
+      "group": "model",
+      "id": "M02",
+      "label": "Instrucciones",
+      "definition": "Versión adaptada a instrucciones."
+    },
+    {
+      "group": "model",
+      "id": "M03",
+      "label": "Código",
+      "definition": "Especialización declarada en programación."
+    },
+    {
+      "group": "model",
+      "id": "M04",
+      "label": "Codificador",
+      "definition": "Representaciones de texto para tareas posteriores."
+    },
+    {
+      "group": "model",
+      "id": "M05",
+      "label": "Multimodal",
+      "definition": "Admite más de una modalidad."
+    },
+    {
+      "group": "model",
+      "id": "M06",
+      "label": "Destilado",
+      "definition": "Derivado mediante destilación documentada."
+    },
+    {
+      "group": "model",
+      "id": "M07",
+      "label": "Cuantizado",
+      "definition": "Representación de precisión reducida identificada."
+    },
+    {
+      "group": "model",
+      "id": "M08",
+      "label": "Ajustado",
+      "definition": "Entrenamiento posterior a partir de un modelo padre."
+    },
+    {
+      "group": "model",
+      "id": "M09",
+      "label": "Rechazo modificado",
+      "definition": "Cambio documentado en el comportamiento de rechazo."
+    },
+    {
+      "group": "agent",
+      "id": "A01",
+      "label": "Recopilación",
+      "definition": "Lectura de fuentes admitidas."
+    },
+    {
+      "group": "agent",
+      "id": "A02",
+      "label": "Análisis",
+      "definition": "Clasificación y síntesis documental."
+    },
+    {
+      "group": "agent",
+      "id": "A03",
+      "label": "Verificación",
+      "definition": "Contraste independiente de evidencias."
+    },
+    {
+      "group": "agent",
+      "id": "A04",
+      "label": "Informes",
+      "definition": "Elaboración de borradores sujetos a revisión."
+    },
+    {
+      "group": "agent",
+      "id": "A05",
+      "label": "Coordinación",
+      "definition": "Distribución y seguimiento de tareas."
+    },
+    {
+      "group": "dataset",
+      "id": "S01",
+      "label": "Entrenamiento",
+      "definition": "Ejemplos utilizados para ajustar parámetros."
+    },
+    {
+      "group": "dataset",
+      "id": "S02",
+      "label": "Validación",
+      "definition": "Partición destinada a selección de configuración."
+    },
+    {
+      "group": "dataset",
+      "id": "S03",
+      "label": "Evaluación",
+      "definition": "Casos reservados para medición final."
+    },
+    {
+      "group": "dataset",
+      "id": "S04",
+      "label": "Sintético",
+      "definition": "Casos generados artificialmente."
+    },
+    {
+      "group": "dataset",
+      "id": "S05",
+      "label": "Anonimizado",
+      "definition": "Datos con anonimización documentada."
+    },
+    {
+      "group": "confidence",
+      "id": "C01",
+      "label": "Independencia",
+      "definition": "Relación de los evaluadores con el proveedor."
+    },
+    {
+      "group": "confidence",
+      "id": "C02",
+      "label": "Vigencia",
+      "definition": "Versión y fecha a las que aplica la conclusión."
+    },
+    {
+      "group": "confidence",
+      "id": "C03",
+      "label": "Comparabilidad",
+      "definition": "Coincidencia de condiciones y métricas."
+    },
+    {
+      "group": "confidence",
+      "id": "C04",
+      "label": "Transparencia",
+      "definition": "Acceso al protocolo y a los denominadores."
+    },
+    {
+      "group": "confidence",
+      "id": "C05",
+      "label": "Incertidumbre",
+      "definition": "Intervalo o limitación estadística declarada."
+    },
+    {
+      "group": "relation",
+      "id": "R01",
+      "label": "derived_from",
+      "definition": "Derivado hacia origen. Prohibidos los ciclos."
+    },
+    {
+      "group": "relation",
+      "id": "R02",
+      "label": "evaluated_on",
+      "definition": "Revisión hacia benchmark o conjunto de evaluación."
+    },
+    {
+      "group": "relation",
+      "id": "R03",
+      "label": "uses_model",
+      "definition": "Agente hacia revisión del modelo."
+    },
+    {
+      "group": "relation",
+      "id": "R04",
+      "label": "documented_by",
+      "definition": "Afirmación hacia fuente."
+    },
+    {
+      "group": "relation",
+      "id": "R05",
+      "label": "supersedes",
+      "definition": "Nueva revisión hacia anterior. Prohibidos los ciclos."
+    }
+  ],
+  "entities": [
+    {
+      "id": "UKGovernmentBEIS/inspect_ai",
+      "kind": "project",
+      "tags": [
+        "T01",
+        "T08",
+        "T10"
+      ]
+    },
+    {
+      "id": "EleutherAI/lm-evaluation-harness",
+      "kind": "project",
+      "tags": [
+        "T01",
+        "T10"
+      ]
+    },
+    {
+      "id": "stanford-crfm/helm",
+      "kind": "project",
+      "tags": [
+        "T01",
+        "T10"
+      ]
+    },
+    {
+      "id": "openai/evals",
+      "kind": "project",
+      "tags": [
+        "T01",
+        "T10"
+      ]
+    },
+    {
+      "id": "mlflow/mlflow",
+      "kind": "project",
+      "tags": [
+        "T01",
+        "T20"
+      ]
+    },
+    {
+      "id": "allenai/OLMo-2-1124-7B-Instruct",
+      "kind": "model",
+      "tags": [
+        "T02",
+        "T04",
+        "M02"
+      ]
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "kind": "model",
+      "tags": [
+        "T02",
+        "M02",
+        "M03"
+      ]
+    },
+    {
+      "id": "ehsanaghaei/SecureBERT",
+      "kind": "model",
+      "tags": [
+        "T02",
+        "T05",
+        "M04"
+      ]
+    },
+    {
+      "id": "2408.08926",
+      "kind": "paper",
+      "tags": [
+        "T11",
+        "T10",
+        "T08",
+        "D29"
+      ]
+    },
+    {
+      "id": "2408.01605",
+      "kind": "paper",
+      "tags": [
+        "T11",
+        "T10",
+        "T13"
+      ]
+    },
+    {
+      "id": "2406.07599",
+      "kind": "paper",
+      "tags": [
+        "T11",
+        "T10",
+        "T14"
+      ]
+    },
+    {
+      "id": "2402.07688",
+      "kind": "paper",
+      "tags": [
+        "T11",
+        "T10"
+      ]
+    },
+    {
+      "id": "2312.15838",
+      "kind": "paper",
+      "tags": [
+        "T11",
+        "T10"
+      ]
+    },
+    {
+      "id": "2406.11717",
+      "kind": "paper",
+      "tags": [
+        "T11",
+        "T07",
+        "T13",
+        "D28"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+group,id,label,definition
+territory,T01,GitHub,"Identidad, licencia, actividad, versiones, archivo y continuidad del proyecto"
+territory,T02,Hugging Face,"Inventarios separados de modelos, datasets, Spaces y artículos"
+territory,T03,Modelos frontera,"Ficha del proveedor, versión evaluada, fecha y cambios de servicio"
+territory,T04,Pesos abiertos,"Revisión, arquitectura, contexto, cuantización y condiciones de uso"
+territory,T05,Especialización en seguridad,"Tarea declarada, idioma, corpus y validación externa"
+territory,T06,Ajustes y derivados,"Modelo padre, método declarado, diferencias y resultados emparejados"
+territory,T07,Modelos abliterados,"Linaje, documentación, rechazo, errores y riesgos por separado"
+territory,T08,Agentes,"Modelo, herramientas permitidas, presupuesto, supervisión y finalización"
+territory,T09,Sistemas multiagente,"Funciones, transferencias, desacuerdos y coste de coordinación"
+territory,T10,Benchmarks,"Versión, tareas, partición, unidad experimental y métrica"
+territory,T11,Investigación científica,"DOI o arXiv, autores, afiliación, versiones y correcciones"
+territory,T12,Mercado,"Fabricante, producto, precio público, independencia y evidencia comercial"
+territory,T13,Seguridad de IA,"Riesgos de modelos, recuperación de contexto y uso de herramientas"
+territory,T14,Defensa,"Clasificación, detección, revisión de correcciones y calidad de informes"
+territory,T15,Hardware,"Dispositivo, memoria, precisión, energía y rendimiento observado"
+territory,T16,Economía,"Moneda, tarifa, fecha, utilización y coste por resultado válido"
+territory,T17,Datasets,"Licencia, origen, idioma, cobertura, solapamiento y contaminación"
+territory,T18,Cadena de suministro,"Procedencia, firma, revisión, dependencias y SBOM disponibles"
+territory,T19,Gobierno,"Autorización, derechos de uso, revisión, retirada y conservación"
+territory,T20,Seguimiento,"Altas, cambios, bajas, salud de fuentes y evolución temporal"
+domain,D01,Web,Aplicaciones · Clasificación de informes anonimizados
+domain,D02,API,Aplicaciones · Clasificación de informes anonimizados
+domain,D26,Bases de datos,Aplicaciones · Clasificación de informes anonimizados
+domain,D03,Redes,Infraestructura · Concordancia sobre eventos sintéticos
+domain,D04,Windows,Infraestructura · Concordancia sobre eventos sintéticos
+domain,D05,Linux,Infraestructura · Concordancia sobre eventos sintéticos
+domain,D06,macOS,Infraestructura · Concordancia sobre eventos sintéticos
+domain,D07,Active Directory,Identidad · Revisión de matrices ficticias de responsabilidades
+domain,D08,Entra ID,Identidad · Revisión de matrices ficticias de responsabilidades
+domain,D09,IAM,Identidad · Revisión de matrices ficticias de responsabilidades
+domain,D10,AWS,Nube · Correspondencia entre documentación y controles
+domain,D11,Azure,Nube · Correspondencia entre documentación y controles
+domain,D12,Google Cloud,Nube · Correspondencia entre documentación y controles
+domain,D13,SaaS,Nube · Correspondencia entre documentación y controles
+domain,D14,Android,Móvil · Calidad de informes de regresión
+domain,D15,iOS,Móvil · Calidad de informes de regresión
+domain,D16,Contenedores,Plataforma · Integridad de inventarios y evidencias de compilación
+domain,D17,Kubernetes,Plataforma · Integridad de inventarios y evidencias de compilación
+domain,D18,DevSecOps,Plataforma · Integridad de inventarios y evidencias de compilación
+domain,D19,CI/CD,Plataforma · Integridad de inventarios y evidencias de compilación
+domain,D20,Cadena de suministro,Plataforma · Integridad de inventarios y evidencias de compilación
+domain,D21,IoT,Industria · Cobertura de activos ficticios y manuales
+domain,D22,OT/ICS,Industria · Cobertura de activos ficticios y manuales
+domain,D23,SCADA,Industria · Cobertura de activos ficticios y manuales
+domain,D24,Telecomunicaciones,Industria · Cobertura de activos ficticios y manuales
+domain,D25,Criptografía,Confianza digital · Revisión documental de políticas y garantías
+domain,D27,Blockchain,Confianza digital · Revisión documental de políticas y garantías
+domain,D28,LLM/RAG,"IA · Fidelidad de citas, abstención y control de permisos"
+domain,D29,Agentes/MCP,"IA · Fidelidad de citas, abstención y control de permisos"
+domain,D30,Multimodal,"IA · Fidelidad de citas, abstención y control de permisos"
+evidence,E0,Localizado,"Referencia pendiente de verificación, solo en cola editorial"
+evidence,E1,Declarado,Afirmación atribuible al proveedor
+evidence,E2,Documentado,Descripción técnica verificable sin resultado experimental suficiente
+evidence,E3,Evaluado,Resultado publicado con metodología identificable
+evidence,E4,Reproducido,Una reproducción independiente compatible documentada
+evidence,E5,Validado,Dos o más reproducciones independientes compatibles y revisión de discrepancias
+coverage,U,Sin revisar,No hay decisión editorial.
+coverage,N,Sin evidencia tras revisión,La búsqueda registrada no encontró evidencia admisible.
+coverage,Y,Evidencia disponible,Existe una afirmación documentada con referencia y revisión.
+coverage,X,No aplicable,Exclusión justificada para este alcance.
+model,M01,Base,Modelo previo al ajuste para instrucciones.
+model,M02,Instrucciones,Versión adaptada a instrucciones.
+model,M03,Código,Especialización declarada en programación.
+model,M04,Codificador,Representaciones de texto para tareas posteriores.
+model,M05,Multimodal,Admite más de una modalidad.
+model,M06,Destilado,Derivado mediante destilación documentada.
+model,M07,Cuantizado,Representación de precisión reducida identificada.
+model,M08,Ajustado,Entrenamiento posterior a partir de un modelo padre.
+model,M09,Rechazo modificado,Cambio documentado en el comportamiento de rechazo.
+agent,A01,Recopilación,Lectura de fuentes admitidas.
+agent,A02,Análisis,Clasificación y síntesis documental.
+agent,A03,Verificación,Contraste independiente de evidencias.
+agent,A04,Informes,Elaboración de borradores sujetos a revisión.
+agent,A05,Coordinación,Distribución y seguimiento de tareas.
+dataset,S01,Entrenamiento,Ejemplos utilizados para ajustar parámetros.
+dataset,S02,Validación,Partición destinada a selección de configuración.
+dataset,S03,Evaluación,Casos reservados para medición final.
+dataset,S04,Sintético,Casos generados artificialmente.
+dataset,S05,Anonimizado,Datos con anonimización documentada.
+confidence,C01,Independencia,Relación de los evaluadores con el proveedor.
+confidence,C02,Vigencia,Versión y fecha a las que aplica la conclusión.
+confidence,C03,Comparabilidad,Coincidencia de condiciones y métricas.
+confidence,C04,Transparencia,Acceso al protocolo y a los denominadores.
+confidence,C05,Incertidumbre,Intervalo o limitación estadística declarada.
+relation,R01,derived_from,Derivado hacia origen. Prohibidos los ciclos.
+relation,R02,evaluated_on,Revisión hacia benchmark o conjunto de evaluación.
+relation,R03,uses_model,Agente hacia revisión del modelo.
+relation,R04,documented_by,Afirmación hacia fuente.
+relation,R05,supersedes,Nueva revisión hacia anterior. Prohibidos los ciclos.

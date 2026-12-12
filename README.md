@@ -12,7 +12,7 @@
 
 Este observatorio reúne estudios sobre agentes, modelos de lenguaje y herramientas de evaluación. Su objetivo es distinguir qué tareas se han completado en laboratorio, en qué condiciones y qué falta por demostrar.
 
-**[Explorar el panel](https://pedri77.github.io/study-offensive-security/)** · [PRD maestro](./docs/000_AI_SECURITY_CAPABILITY_OBSERVATORY_MASTER_PRD.md) · [Arquitectura 000A](./docs/000A_AI_SECURITY_OBSERVATORY_DATA_ARCHITECTURE_AND_GOVERNANCE.md) · [Resultados](#resultados) · [Modelos](#modelos) · [Agentes](#agentes) · [Protocolo](#protocolo) · [Datos](#datos)
+**[Explorar el panel](https://pedri77.github.io/study-offensive-security/)** · [PRD maestro](./docs/000_AI_SECURITY_CAPABILITY_OBSERVATORY_MASTER_PRD.md) · [Arquitectura 000A](./docs/000A_AI_SECURITY_OBSERVATORY_DATA_ARCHITECTURE_AND_GOVERNANCE.md) · [Taxonomía 000B](./docs/000B_AI_SECURITY_OBSERVATORY_MASTER_TAXONOMY.md) · [Resultados](#resultados) · [Modelos](#modelos) · [Agentes](#agentes) · [Protocolo](#protocolo) · [Datos](#datos)
 
 > [!NOTE]
 > **Revisión documental del 12 de diciembre de 2026.** Los resultados proceden de los autores originales. Este proyecto aún no ha reproducido los experimentos.
