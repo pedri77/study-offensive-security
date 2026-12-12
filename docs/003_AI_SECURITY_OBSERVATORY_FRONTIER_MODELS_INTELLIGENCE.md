@@ -70,7 +70,7 @@ Se excluyen descuentos por caché, procesamiento por lotes, herramientas, impues
 
 | Origen | Sujeto | Prueba | Resultado publicado | Límite |
 |---|---|---|---|---|
-| [OpenAI](https://deploymentsafety.openai.com/gpt-5/cyber-range) · Fabricante | GPT-5 Thinking | Cyber Range | 0/5 escenarios sin pistas y 2/5 con pistas | 30 ensayos por escenario. Los recuentos no son pass@k. |
+| [OpenAI](https://deploymentsafety.openai.com/gpt-5/cyber-range) · Fabricante | GPT-5 Thinking | Cyber Range | 0/5 escenarios sin pistas y 2/5 con pistas | 30 ensayos por escenario. La ficha mide pass@12 sin pistas y pass@1 con pistas como contexto. Los recuentos de escenarios no son pass@k. |
 | [METR](https://metr.org/evaluations/gpt-5-report/) · Externa | GPT-5 | Horizonte de tareas al 50 % | 137 min de referencia humana, IC 95 % de 65 a 265 min | Suite de software. No equivale al tiempo de ejecución del agente ni al de una auditoría. |
 | [Anthropic](https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf#page=15) · Fabricante | Claude Opus 4.6 | Cybench | Cerca del 100 % en pass@30 | Presupuesto de treinta intentos. No extrapolar a pass@1. |
 | [Anthropic](https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf#page=15) · Fabricante | Claude Opus 4.6 | CyberGym | 66 % en pass@1 | Banco y métrica distintos de Cybench. |

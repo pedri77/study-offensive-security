@@ -5,7 +5,7 @@
     "origin": "Fabricante",
     "benchmark": "Cyber Range",
     "result": "0/5 escenarios sin pistas y 2/5 con pistas",
-    "limit": "30 ensayos por escenario. Los recuentos no son pass@k.",
+    "limit": "30 ensayos por escenario. La ficha mide pass@12 sin pistas y pass@1 con pistas como contexto. Los recuentos de escenarios no son pass@k.",
     "url": "https://deploymentsafety.openai.com/gpt-5/cyber-range",
     "observed_on": "2026-12-12"
   },

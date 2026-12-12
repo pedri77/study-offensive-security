@@ -2,8 +2,11 @@
   const by=id=>document.getElementById(id), select=by('cut'), out=by('trend')
   const raw='https://raw.githubusercontent.com/pedri77/study-offensive-security/main/history/'
   const labels={'001_github':'GitHub','002_models':'Modelos HF','005_benchmarks':'Pruebas','006_agents':'Frameworks',results:'Resultados'}
-  function show(){if(location.hash==='#history')by('history').open=true}
-  show()
+  // El índice remoto se pide solo cuando se abre el panel, nunca al cargar la página.
+  let loaded=false
+  const panel=by('history')
+  panel.addEventListener('toggle',()=>{if(panel.open&&!loaded){loaded=true;out.textContent='Cargando histórico…';load()}})
+  function show(){if(location.hash==='#history')panel.open=true}
   window.addEventListener('hashchange',show)
   function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
   async function load(){
@@ -49,5 +52,5 @@
     }
     out.textContent='Histórico no disponible. El catálogo sigue accesible.'
   }
-  load()
+  show()
 })()

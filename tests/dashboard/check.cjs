@@ -13,7 +13,7 @@ const elements=Object.fromEntries([...html.matchAll(/id="(\w+)"/g)].map(m=>[m[1]
 let fail=false
 const context=vm.createContext({
   document:{getElementById:id=>elements[id],createElement:()=>new Element()},
-  location:{hash:"#family"},AbortSignal,fetch:async url=>({ok:!fail||!url.includes('002_models'),json:async()=>url.startsWith('./')?JSON.parse(read(url)):{downloads:0,stargazers_count:0}})
+  location:{hash:"#family"},AbortSignal,setImmediate,fetch:async url=>({ok:!fail||!url.includes('002_models'),json:async()=>url.startsWith('./')?JSON.parse(read(url)):{downloads:0,stargazers_count:0}})
 })
 const run=s=>vm.runInContext(s,context)
 run(html.split('<script>')[1].split('</script>')[0])
@@ -40,6 +40,10 @@ setImmediate(async()=>{
   assert.equal(run('estimate(all.find(d=>d.id==="GPT-5.2").record,"100001","10000")'),null)
   assert.equal(run('estimate(all.find(d=>d.id==="Nova Pro v1").record,"100","100")'),null)
   assert.equal(run('all.filter(x=>x.pilot).length'),14)
+  assert.equal(run('all.filter(x=>x.pilot?.observation).length'),0,'no third-party calls before the activity panel opens')
+  elements.activity.open=true
+  elements.activity.ontoggle()
+  await run('new Promise(r=>setImmediate(r))')
   assert.equal(run('all.filter(x=>x.pilot?.observation).length'),8)
   assert.equal(elements.list.children.length,12)
   elements.next.onclick()

@@ -43,7 +43,7 @@ El panel permite seguir los orígenes de 58 modelos y señala los vínculos pend
 
 ## Evidencia científica · 005
 
-[![Comparar resultados](https://img.shields.io/badge/303_resultados-64_pruebas_y_variantes-096857?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/#benchmarks)
+[![Comparar resultados](https://img.shields.io/badge/304_resultados-64_pruebas_y_variantes-096857?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/#benchmarks)
 
 **¿Qué cambia al pasar de un cuestionario a una tarea de laboratorio?** El comparador distingue 8 pruebas de ciberseguridad, 9 de moderación, 3 de fidelidad y 44 controles generales. Las observaciones complementan las 400 fichas del inventario y se cuentan por separado.
 
