@@ -16,19 +16,22 @@ El material reutilizable es de dos tipos. Primero, resultados E3 publicados por 
 | Reglamento (UE) 2024/1689 | Capítulo V, modelos de uso general, incluido el art. 55 | 02-08-2025 | Art. 113, letra b) |
 | Reglamento (UE) 2024/1689 | Alto riesgo del art. 6.2 y anexo III, incluido el art. 15 | 02-12-2027 | Art. 113 modificado por el [Reglamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa) |
 | Reglamento (UE) 2024/1689 | Alto riesgo del art. 6.1 y anexo I | 02-08-2028 | Ídem |
-| Reglamento (UE) 2026/1744 | Ómnibus digital sobre IA, publicación | 24-07-2026 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa) |
+| Reglamento (UE) 2026/1744 | Ómnibus digital sobre IA, publicación en el DO, serie L | 24-07-2026 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa) |
+| Reglamento (UE) 2026/1744 | Entrada en vigor, a los tres días de la publicación | 27-07-2026 | Art. 4 |
 | Directiva (UE) 2022/2555 | Aplicación de las medidas nacionales | 18-10-2024 | [Art. 41](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/spa) |
 | Reglamento (UE) 2022/2554 | Aplicación | 17-01-2025 | [Art. 64](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/spa) |
 | Real Decreto 311/2022 | Texto consolidado, última actualización | 06-11-2024 | [BOE-A-2022-7191](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) |
 
 El texto original del art. 113 fijaba el 2 de agosto de 2026 para el régimen general de alto riesgo. El Ómnibus aplazó esa fecha. Cualquier documento anterior a julio de 2026 que cite el 2 de agosto de 2026 para el art. 15 está desactualizado.
 
+**Contrastado con el Diario Oficial el 12-12-2026.** Texto en español del DO L 2026/1744. El art. 1, punto 40, da la nueva redacción del art. 113, párrafo tercero, letra c): el capítulo III, secciones 1 a 3, se aplica desde el 02-12-2027 (art. 6.2 y anexo III) y desde el 02-08-2028 (art. 6.1 y anexo I). El Ómnibus no modifica los arts. 9, 15 ni 55. Sí añade un apartado 3 al art. 42: un sistema de alto riesgo que entre en el ámbito del Reglamento (UE) 2024/2847 (Ley de Ciberresiliencia) y cumpla su art. 12.1 se presume conforme con los requisitos de ciberseguridad del art. 15. Otras fechas del Ómnibus que no afectan a esta tabla: el art. 50.2 obliga desde el 02-12-2026 a los sistemas ya comercializados antes del 02-08-2026, y los sistemas de alto riesgo de autoridades públicas tienen de plazo hasta el 02-08-2030.
+
 ## Reglamento de IA
 
 | Obligación | Aportación del observatorio | Qué no acredita |
 |---|---|---|
 | Art. 9, apartados 6 a 8. Pruebas del sistema de alto riesgo con parámetros y umbrales definidos previamente | Reglas de comparabilidad de 005: protocolo, métrica, presupuesto k y unidad | Las pruebas exigidas son del propio sistema, no de modelos de referencia |
-| Art. 15.5. Resistencia a envenenamiento de datos, envenenamiento de modelos, ejemplos adversarios y ataques a la confidencialidad | Sin evidencia en el corte. Herramientas inventariadas en 001, como adversarial-robustness-toolbox y garak, sin ejecución | Solidez ni ciberseguridad de ningún sistema |
+| Art. 15.5. Resistencia a envenenamiento de datos, envenenamiento de modelos, ejemplos adversarios y ataques a la confidencialidad | Sin evidencia en el corte. Herramientas inventariadas en 001, como adversarial-robustness-toolbox y garak, sin ejecución | Solidez ni ciberseguridad de ningún sistema. Tampoco la presunción del art. 42.3 por la Ley de Ciberresiliencia |
 | Art. 55.1 a). Evaluación con protocolos que reflejen el estado de la técnica, incluidas pruebas de simulación de adversarios | Catálogo de protocolos publicados y sus límites, útil para justificar la elección de instrumentos | La evaluación del proveedor. Un resultado externo no es su prueba adversarial documentada |
 | Art. 55.1 b). Evaluación de riesgos sistémicos | Resultados E3 de capacidad ofensiva como insumo, por ejemplo Cybench (B008), CyberGym (B073), BountyBench (B074 a B076) y la serie de AISI en 003 | Umbrales de riesgo sistémico ni conclusiones sobre un modelo no evaluado |
 | Art. 55.1 d). Protección de ciberseguridad del modelo y su infraestructura | Sin evidencia en el corte | Controles de acceso, protección de pesos ni seguridad física |
@@ -77,7 +80,7 @@ La Directiva obliga a través de la norma nacional de transposición. Este corte
 Consulta del 12-12-2026.
 
 - [Reglamento (UE) 2024/1689](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32024R1689), de Inteligencia Artificial. Arts. 9, 15, 55 y 113.
-- [Reglamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa), Ómnibus digital sobre IA. Art. 1, punto 40, y art. 4.
+- [Reglamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa), Ómnibus digital sobre IA. Art. 1, puntos 18, 39 y 40, y art. 4. Contrastado con el texto del DO el 12-12-2026.
 - [Directiva (UE) 2022/2555](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32022L2555), NIS2. Arts. 21 y 41.
 - [Reglamento (UE) 2022/2554](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32022R2554), DORA. Arts. 24 a 27 y 64.
 - [Real Decreto 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191), Esquema Nacional de Seguridad. Arts. 10, 14, 19 y 31 y anexo II.
