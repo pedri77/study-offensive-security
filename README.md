@@ -23,6 +23,12 @@ Este observatorio reúne estudios sobre agentes, modelos de lenguaje y herramien
 
 Corte del 12 de diciembre de 2026. El inventario ampliado se consulta por separado. El panel mantiene las 14 fichas iniciales.
 
+## Inventario Hugging Face · 002
+
+[Informe y 54 publicaciones](./docs/02_AI_SECURITY_OBSERVATORY_HUGGINGFACE_INTELLIGENCE.md) · [128 modelos](./catalogs/002_models.csv) · [33 datasets](./catalogs/002_datasets.csv) · [37 Spaces](./catalogs/002_spaces.csv)
+
+Corte documental del 12 de diciembre de 2026. Las fichas ampliadas se consultan por separado del panel.
+
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
