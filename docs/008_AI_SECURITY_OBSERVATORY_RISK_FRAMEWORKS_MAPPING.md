@@ -46,16 +46,16 @@ Publicado el [9 de diciembre de 2025](https://genai.owasp.org/2025/12/09/owasp-t
 
 ## MITRE ATLAS
 
-Identificadores comprobados en la [versión 2026.11 de atlas-data](https://github.com/mitre-atlas/atlas-data/blob/main/dist/manifest.yaml), publicada el 27 de noviembre de 2026. La matriz tiene 16 tácticas, de AML.TA0000 AI Model Access a AML.TA0015 Lateral Movement. El observatorio no aporta evidencia defensiva por táctica. Se citan solo técnicas con correspondencia directa.
+Identificadores comprobados en la [versión 2026.11 de atlas-data](https://github.com/mitre-atlas/atlas-data/blob/main/dist/manifest.yaml), publicada el 27 de noviembre de 2026. La matriz tiene 16 tácticas, de AML.TA0000 AI Model Access a AML.TA0015 Lateral Movement. El observatorio no aporta evidencia defensiva por táctica. Se citan solo técnicas con correspondencia directa. Cada identificador enlaza a su definición en el YAML oficial, fijado al commit `1d789c0`: la web atlas.mitre.org se genera con JavaScript y devuelve 404 a los comprobadores de enlaces.
 
 | Técnica | Evidencia del observatorio | Límite |
 |---|---|---|
-| [AML.T0051](https://atlas.mitre.org/techniques/AML.T0051) LLM Prompt Injection | Igual que LLM01 | Sin resultados en 005 |
-| [AML.T0054](https://atlas.mitre.org/techniques/AML.T0054) LLM Jailbreak | [Arditi y colaboradores](https://arxiv.org/abs/2406.11717). B009 a B017 de moderación | Mecanismo de rechazo y clasificación, no tasa de evasión de un sistema desplegado |
-| [AML.T0070](https://atlas.mitre.org/techniques/AML.T0070) RAG Poisoning | Sin evidencia en el corte | |
-| [AML.T0080](https://atlas.mitre.org/techniques/AML.T0080) AI Agent Context Poisoning | Sin evidencia en el corte | |
-| [AML.T0010](https://atlas.mitre.org/techniques/AML.T0010) Supply Chain Compromise | Igual que LLM03 | E2 |
-| [AML.T0029](https://atlas.mitre.org/techniques/AML.T0029) Denial of AI Service y [AML.T0034](https://atlas.mitre.org/techniques/AML.T0034) Cost Harvesting | Igual que LLM10 | Sin pruebas de carga |
+| [AML.T0051](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L3076) LLM Prompt Injection | Igual que LLM01 | Sin resultados en 005 |
+| [AML.T0054](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L3399) LLM Jailbreak | [Arditi y colaboradores](https://arxiv.org/abs/2406.11717). B009 a B017 de moderación | Mecanismo de rechazo y clasificación, no tasa de evasión de un sistema desplegado |
+| [AML.T0070](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L4010) RAG Poisoning | Sin evidencia en el corte | |
+| [AML.T0080](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L4323) AI Agent Context Poisoning | Sin evidencia en el corte | |
+| [AML.T0010](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L1223) Supply Chain Compromise | Igual que LLM03 | E2 |
+| [AML.T0029](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L2367) Denial of AI Service y [AML.T0034](https://github.com/mitre-atlas/atlas-data/blob/1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e/dist/v6/ATLAS-2026.11.yaml#L2406) Cost Harvesting | Igual que LLM10 | Sin pruebas de carga |
 
 ## NIST AI RMF 1.0
 

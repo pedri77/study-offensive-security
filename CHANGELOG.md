@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-12 · Enlaces de ATLAS
+
+- 008: las técnicas de MITRE ATLAS enlazan a su línea del YAML oficial de atlas-data 2026.11, fijado por commit, en lugar de atlas.mitre.org (404 sin JavaScript).
+
 ## 2026-12-12 · Versión en historia
 
 - Enlace a [¿Puede una IA hackear?](https://pedri77.github.io/observatorio-historia/), historia en seis escenas que lee estos catálogos en vivo.
