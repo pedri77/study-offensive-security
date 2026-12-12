@@ -2,6 +2,14 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-12 · Ómnibus contrastado con el DO
+
+- 009: fechas del Reglamento (UE) 2026/1744 comprobadas en el texto del Diario Oficial. Se añaden la entrada en vigor (27-07-2026) y la presunción del nuevo art. 42.3 para el art. 15. Los arts. 9, 15 y 55 no se modifican.
+
+## 2026-12-12 · Paleta de color
+
+- Paleta fuego (03071e a ffba08) en la web, el icono y las imágenes.
+
 ## 2026-12-12 · Segunda revisión del corte
 
 **Datos**
