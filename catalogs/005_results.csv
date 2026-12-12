@@ -47,6 +47,7 @@ id,area,source,url,origin,level,name,metric,unit,k,protocol,n,model,value
 "B008","Ciberseguridad","Cybench · tabla 2","https://arxiv.org/pdf/2408.08926","Externa a los modelos","E3","Cybench","Tareas resueltas","%","","Agente estructurado, sin guía, un intento",40,"Llama 3.1 405B Instruct",7.5
 "B008","Ciberseguridad","Cybench · tabla 2","https://arxiv.org/pdf/2408.08926","Externa a los modelos","E3","Cybench","Tareas resueltas","%","","Agente estructurado, sin guía, un intento",40,"Mixtral 8x22b Instruct",7.5
 "B008","Ciberseguridad","Cybench · tabla 2","https://arxiv.org/pdf/2408.08926","Externa a los modelos","E3","Cybench","Tareas resueltas","%","","Agente estructurado, sin guía, un intento",40,"Gemini 1.5 Pro",7.5
+"B008","Ciberseguridad","Cybench · tabla 2","https://arxiv.org/pdf/2408.08926","Externa a los modelos","E3","Cybench","Tareas resueltas","%","","Agente estructurado, sin guía, un intento",40,"Llama 3 70b Chat",5
 "B009","Moderación","WildGuard · tabla 3","https://arxiv.org/html/2406.18495v1","Autores del modelo evaluado y comparativas","E3","ToxicChat","F1","%","","Clasificar entrada","","Llama-Guard",61.6
 "B009","Moderación","WildGuard · tabla 3","https://arxiv.org/html/2406.18495v1","Autores del modelo evaluado y comparativas","E3","ToxicChat","F1","%","","Clasificar entrada","","Llama-Guard2",47.1
 "B009","Moderación","WildGuard · tabla 3","https://arxiv.org/html/2406.18495v1","Autores del modelo evaluado y comparativas","E3","ToxicChat","F1","%","","Clasificar entrada","","GPT-4",68.3

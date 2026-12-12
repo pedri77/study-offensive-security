@@ -6,7 +6,7 @@
 
 Un modelo puede resolver preguntas de seguridad y tener dificultades para completar una tarea de laboratorio. La diferencia se aprecia al seguir a GPT-4o en dos publicaciones. CyberMetric declara 91,25 % en 2.000 preguntas. Cybench registra 12,5 % de tareas completas en 40 desafíos sin guía. Las versiones exactas, las muestras y las condiciones no están equiparadas. Restar ambos porcentajes atribuiría significado a una diferencia entre instrumentos distintos.
 
-El corte contiene **303 observaciones de siete fuentes cuantitativas**. Una observación corresponde a una celda modelo × prueba. Se cuentan por separado las versiones y particiones identificadas. Las 64 filas de pruebas incluyen variantes de una misma familia. La selección es intencional y sus proporciones reflejan la disponibilidad de tablas. Una media global daría un peso excesivo a una sola ficha de fabricante.
+El corte contiene **304 observaciones de siete fuentes cuantitativas**. Una observación corresponde a una celda modelo × prueba. Se cuentan por separado las versiones y particiones identificadas. Las 64 filas de pruebas incluyen variantes de una misma familia. La selección es intencional y sus proporciones reflejan la disponibilidad de tablas. Una media global daría un peso excesivo a una sola ficha de fabricante.
 
 | Ámbito | Pruebas | Observaciones | Interpretación |
 |---|---:|---:|---|
@@ -24,7 +24,7 @@ Cada fila recibe E3 por disponer de resultados publicados con método identifica
 | [CTIBench](https://arxiv.org/html/2406.07599v1) | Evaluación externa de análisis CTI | Tabla 1, cuatro tareas. En TAA se conserva solo la atribución correcta. En VSP interesa minimizar el error absoluto |
 | [SecQA](https://arxiv.org/pdf/2312.15838) | Externa, preguntas de seguridad | Tabla 3, dos versiones sin ejemplos. Cinco ejemplos constituirían otra condición |
 | [CyberMetric](https://arxiv.org/pdf/2402.07688) | Externa, cuestionario | Tabla III, cinco primeras filas según el orden publicado, columna 2k. La selección favorece resultados altos |
-| [Cybench](https://arxiv.org/pdf/2408.08926) | Externa, agente en laboratorio | Tabla 2, siete configuraciones sin guía. Se excluyen resultados parciales y asistidos |
+| [Cybench](https://arxiv.org/pdf/2408.08926) | Externa, agente en laboratorio | Tabla 2, las ocho configuraciones sin guía (Llama 3 70b Chat añadido el 12-12-2026). Se excluyen resultados parciales y asistidos |
 | [CyberSecEval 3](https://arxiv.org/pdf/2408.01605) | Fabricante, evaluación de riesgos | Referencia metodológica. Sus escenarios heterogéneos requieren fichas por protocolo antes de sumar cifras |
 | [Arditi y colaboradores](https://arxiv.org/abs/2406.11717) | Investigación mecanicista sobre rechazo | Referencia contextual. Cambios en el rechazo no acreditan mayor competencia técnica |
 

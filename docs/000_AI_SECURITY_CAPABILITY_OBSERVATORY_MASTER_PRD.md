@@ -24,7 +24,9 @@ Construir un catálogo público e histórico que permita explorar la investigaci
 
 En la revisión de [main a044f51](https://github.com/pedri77/study-offensive-security/tree/a044f517f35e1e1ae72b0dfa2912d3f348ef3636), index.html contiene 5 proyectos, 3 modelos y 6 artículos. El navegador consulta ocho recursos al abrir la página o actualizarla. El buscador, el filtro y la descarga JSON funcionan sobre ese catálogo. El README y las dos ilustraciones se mantienen por separado.
 
-**Pendiente de implementar**: recopilación sin visitantes, histórico persistente, revisión estructurada de resultados, comparador, alertas, API estática y laboratorio. Las cifras objetivo y los umbrales de este PRD son propuestas de diseño. Publicar este documento no activa tareas, compras ni servicios.
+> **Estado a 12-12-2026.** Ya implementado: histórico persistente con captura semanal sin visitantes (007), comparador de resultados (005), linaje (004) y simulador de revisión de agentes (006). El panel ya no consulta APIs de terceros al abrirse: solo lo hace si se abre el panel de actividad.
+
+**Pendiente de implementar** (redacción original): alertas, API estática y laboratorio. Las cifras objetivo y los umbrales de este PRD son propuestas de diseño. Publicar este documento no activa tareas, compras ni servicios.
 
 ### Alcance y límites
 

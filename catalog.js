@@ -12,6 +12,8 @@ const node = (tag, value='') => {
   return el
 }
 const perPage=12
+const labels={id:'Identificador',alias:'Alias',repository:'Repositorio',title:'Título',url:'Enlace',owner:'Propietario',owner_type:'Tipo de propietario',publisher:'Publicador',area:'Área',domain_candidate:'Dominio candidato',architecture:'Arquitectura',parameters:'Parámetros',size:'Tamaño',fp16_weights_gib:'Pesos FP16 (GiB)',safetensors_tag:'Safetensors',task:'Tarea',sdk:'SDK',format:'Formato',license:'Licencia',license_hint:'Licencia indicada',license_url:'Texto de la licencia',archived:'Archivado',gated_signal:'Acceso condicionado',base_model:'Modelo base',lineage_status:'Estado del linaje',lineage_tags:'Etiquetas de linaje',related_models:'Modelos relacionados',leaderboard_tag:'Tabla de resultados',eval_tag:'Etiqueta de evaluación',dataset_tags:'Datasets declarados',arxiv:'arXiv',arxiv_ids:'Artículos arXiv',github_id:'ID de GitHub',branch:'Rama',commit:'Commit',commit_at:'Fecha del commit',revision_short:'Revisión',revision_url:'Enlace a la revisión',readme_url:'README',vendor:'Proveedor',context:'Contexto',territories:'Territorios',latency_reference:'Referencia de latencia',usd_input_m:'USD por M tokens de entrada',usd_output_m:'USD por M tokens de salida',usd_example:'Ejemplo en USD',downloads_display:'Descargas (corte)',summary:'Resumen',updated:'Actualizado',observed_on:'Observado el',pilot:'Piloto',seed:'Semilla del inventario'}
+const label=key=>labels[key]||key.replaceAll('_',' ')
 let all=[], filtered=[], type='', page=0
 function adapt(type, r, pilots){
   const id=r.repository||r.id
@@ -44,9 +46,11 @@ function item(d){
     const dd=node('dd')
     if(typeof value==='string' && value.startsWith('https://'))dd.append(link(value,value))
     else dd.textContent=value==null?'N/D':typeof value==='boolean'?(value?'Sí':'No'):value
-    dl.append(node('dt',key.replaceAll('_',' ')),dd)
+    dl.append(node('dt',label(key)),dd)
   }
-  detail.append(node('summary','Datos y fuentes'),dl)
+  const sum=node('summary','Datos y fuentes')
+  sum.setAttribute('aria-label','Datos y fuentes de '+d.name)
+  detail.append(sum,dl)
   li.append(detail)
   return li
 }
@@ -58,7 +62,8 @@ function render(){
   const pages=Math.max(1,Math.ceil(filtered.length/perPage))
   page=Math.min(Math.max(0,page),pages-1)
   $('list').replaceChildren(...filtered.slice(page*perPage,(page+1)*perPage).map(item))
-  $('statusline').textContent=filtered.length?filtered.length+' de '+all.length+' fichas · '+(type||'Todas')+' · Se exporta la selección completa':'Sin coincidencias. Prueba otra búsqueda o restablece los filtros.'
+  $('statusline').textContent=filtered.length?filtered.length+' de '+all.length+' fichas · '+(type||'Todas')+' · Página '+(page+1)+' de '+pages+' · Se exporta la selección completa':'Sin coincidencias. Prueba otra búsqueda o restablece los filtros.'
+  $('pager').hidden=!filtered.length
   $('page').textContent=(page+1)+' / '+pages
   $('prev').disabled=!page
   $('next').disabled=page===pages-1
@@ -76,7 +81,9 @@ function resetPage(){page=0;render()}
 function tile(name){
   const b=node('button')
   b.value=name
-  b.append(node('strong',all.filter(d=>!name||d.type===name).length),name||'Todas')
+  const count=all.filter(d=>!name||d.type===name).length
+  b.append(node('strong',count),name||'Todas')
+  b.setAttribute('aria-label',count+' '+(name||'Todas'))
   b.onclick=()=>{type=name;resetPage()}
   return b
 }
@@ -116,7 +123,7 @@ async function refresh(){
 }
 $('q').oninput=$('sort').onchange=resetPage
 $('clear').onclick=()=>{type='';$('tin').value='100000';$('tout').value='10000';$('q').value='';$('sort').value='';resetPage()}
-for(const [id,n] of [['prev',-1],['next',1]])$(id).onclick=()=>{page+=n;render();$('statusline').scrollIntoView()}
+for(const [id,n] of [['prev',-1],['next',1]])$(id).onclick=()=>{page+=n;render();$('statusline').scrollIntoView();$('list').focus?.({preventScroll:true})}
 $('save').onclick=()=>{
   const records=filtered.map(d=>({type:d.type,...d.record,...(d.record.vendor?{scenario:{input:$('tin').value,output:$('tout').value,usd:estimate(d.record,$('tin').value,$('tout').value)}}:{}),annotation:d.pilot?.use,live:d.pilot?.observation||null}))
   const a=node('a')
@@ -127,7 +134,10 @@ $('save').onclick=()=>{
 }
 $('save').disabled=true
 loadCatalog()
-refresh()
+// Las consultas a GitHub y Hugging Face solo salen cuando la persona abre el panel de actividad.
+let polled=false
+$('activity').ontoggle=()=>{if($('activity').open&&!polled){polled=true;refresh()}}
+$('refresh').onclick=refresh
 
 const methods={finetune:'Ajuste',quantized:'Cuantización',merge:'Fusión',teacher:'Maestro de destilación'}
 let edges=[], modelsById=new Map()
