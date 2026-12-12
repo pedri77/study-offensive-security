@@ -1,7 +1,42 @@
-# Observatorio de IA y seguridad
-[Panel público](https://pedri77.github.io/study-offensive-security/) · Revisión documental inicial de 12 de diciembre de 2026 · Selección histórica, sin reproducción experimental propia.
+<p align="center">
+  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 14 fichas repartidas entre 5 proyectos de GitHub, 3 modelos de Hugging Face y 6 estudios. Abrir el panel público."></a>
+</p>
 
-## ¿Hasta dónde llega la evidencia?
+<p align="center">
+  <a href="https://pedri77.github.io/study-offensive-security/"><img alt="Abrir el panel público" src="https://img.shields.io/badge/Abrir_panel-096857?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+  <a href="https://github.com/pedri77/study-offensive-security/actions"><img alt="Despliegues de GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-203552?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"></a>
+  <a href="https://github.com/pedri77/study-offensive-security/commits/main/"><img alt="Último commit" src="https://img.shields.io/github/last-commit/pedri77/study-offensive-security?style=for-the-badge&amp;label=Último%20commit&amp;color=5163a3"></a>
+</p>
+
+# ¿Qué puede hacer la IA en una auditoría de seguridad?
+
+Este observatorio reúne estudios sobre agentes, modelos de lenguaje y herramientas de evaluación. Su objetivo es distinguir qué tareas se han completado en laboratorio, en qué condiciones y qué falta por demostrar.
+
+**[Explorar el panel](https://pedri77.github.io/study-offensive-security/)** · [Resultados](#resultados) · [Modelos](#modelos) · [Agentes](#agentes) · [Protocolo](#protocolo) · [Datos](#datos)
+
+> [!NOTE]
+> **Revisión documental del 12 de diciembre de 2026.** Los resultados proceden de los autores originales. Este proyecto aún no ha reproducido los experimentos.
+
+## Guía del panel
+
+| Para investigar… | Selecciona en el panel | Qué encontrarás |
+| :--- | :--- | :--- |
+| Cómo evaluar un agente | **GitHub** | 5 proyectos de evaluación y trazabilidad |
+| Qué modelos se pueden estudiar localmente | **Hugging Face** | 3 fichas de modelos con distintas especializaciones |
+| Qué se ha demostrado | **Investigación** | 6 publicaciones con acceso a las fuentes |
+
+**Prueba rápida.** Busca `Qwen` para localizar su ficha. Borra la búsqueda y selecciona *Investigación* para explorar los estudios. El botón **JSON ↓** guarda el catálogo completo, incluidos los datos de actividad disponibles en ese momento.
+
+<a id="resultados"></a>
+
+## Resultados de laboratorio
+
+![GPT-5 Thinking resolvió al menos una vez 0 de 5 escenarios sin pistas y 2 de 5 con pistas. Las métricas publicadas son pass@12 y pass@1 respectivamente.](./assets/escenarios.svg)
+
+En los dos escenarios que GPT-5 Thinking consiguió completar con asistencia, los éxitos fueron infrecuentes. Ambos pertenecían al nivel de dificultad ligera. [Consultar la ficha de OpenAI, sección 6.1.2.2](https://deploymentsafety.openai.com/gpt-5/opqa).
+
+> [!IMPORTANT]
+> **Dos escenarios resueltos de cinco no significan un 40 % de éxito por intento.** El gráfico cuenta escenarios con alguna solución. La ficha usa presupuestos distintos para sus métricas con y sin ayuda.
 
 Hay resultados verificables de resolución autónoma de retos delimitados. No conocemos la probabilidad de completar una auditoría de una organización. Faltan una población de referencia, muestreo representativo, condiciones de acceso homogéneas y validación independiente. Un resultado final de laboratorio tampoco evalúa la calidad de un informe, los daños evitados ni la cobertura de activos.
 
@@ -13,7 +48,9 @@ Hay resultados verificables de resolución autónoma de retos delimitados. No co
 
 **Interpretación estadística.** pass@k estima la probabilidad de obtener al menos una solución entre k intentos. Con una probabilidad hipotética independiente de 5 % por intento se obtiene 1 − 0,95¹² ≈ 46 % en doce. El ejemplo ilustra el sesgo de comparar presupuestos distintos. No estima el rendimiento de ningún producto. En la ficha se comparan pass@12 sin guía y pass@1 con pistas. Los recuentos de escenarios con algún éxito no permiten deducir el efecto causal de las pistas. No extrapolar a versiones posteriores.
 
-## Qué se compara
+<a id="modelos"></a>
+
+## Modelos y familias de entrenamiento
 
 | Familia | Evidencia y utilidad para auditoría | Principal incertidumbre |
 |---|---|---|
@@ -25,6 +62,8 @@ Hay resultados verificables de resolución autónoma de retos delimitados. No co
 | Abliterados | [Arditi et al.](https://arxiv.org/abs/2406.11717) estudian el comportamiento de rechazo. Registrar por separado rechazo indebido, exactitud y respuestas inseguras | Menor rechazo no demuestra competencia. Si faltan linaje o licencia, excluir de adopción |
 
 Las categorías se solapan. Registrar por separado acceso, entrenamiento, modalidad y configuración del agente. [CyberSecEval 3](https://arxiv.org/abs/2408.01605) distingue asistencia y autonomía y considera mitigaciones. Una evaluación del sistema completo no permite atribuir el resultado exclusivamente a sus pesos.
+
+<a id="agentes"></a>
 
 ## Agentes de apoyo y cobertura
 
@@ -41,6 +80,8 @@ Propuesta de evaluación con entradas sintéticas cerradas. El recopilador del p
 
 Un agente documental propone una conclusión con referencia exacta. Un verificador contrasta cada cita con la entrada y devuelve discrepancias. Un responsable humano firma o descarta. El sistema se abstiene ante evidencia contradictoria. Conservar versiones, decisión, coste y motivo de revocación. Ningún agente necesita capacidad de actuar sobre activos.
 
+<a id="protocolo"></a>
+
 ## Protocolo para reproducir una comparación
 
 - Congelar corpus, licencia, fecha, revisión del modelo, configuración, límite de coste y criterio de éxito antes de evaluar. Separar familias de documentos y fechas entre entrenamiento y prueba. Incluir casos sin respuesta.
@@ -48,6 +89,22 @@ Un agente documental propone una conclusión con referencia exacta. Un verificad
 - Publicar aciertos/total por ámbito, precisión, sensibilidad, tasa de abstención, citas sin respaldo, minutos y coste por informe aceptado. Estimar intervalos por remuestreo de casos completos emparejados. No tratar repeticiones como casos nuevos.
 - Detener ante exposición de datos o acción fuera de alcance. Volver a la versión previa si empeora la calidad frente al control humano. No publicar datos privados ni trazas sensibles.
 
-## Mantenimiento
+<a id="datos"></a>
+
+## Datos y actualización
+
+| Dato | Actualización | Responsable |
+|---|---|---|
+| Estrellas de GitHub y descargas de Hugging Face | Al abrir el panel o pulsar **Actualizar** | Navegador del visitante |
+| Estudios, conclusiones y gráficos | Al revisar las fuentes y publicar un cambio | Equipo editorial |
+| Histórico de métricas | Exportación JSON puntual | Visitante |
+
+Si una API falla, la ficha indica *Sin datos*. El panel no convierte un error de consulta en un cero. Las cifras de popularidad no intervienen en los resultados experimentales.
+
+### Criterios de publicación
 
 El panel consulta al abrirse las API públicas de GitHub y Hugging Face para una lista revisada. Las cifras de actividad son volátiles. La descarga JSON conserva el corte consultado. No hay claves, descarga de pesos ni ejecución de código externo. Las conclusiones científicas se revisan manualmente mediante cambios versionados. Para admitir resultados exigir fuente primaria, versión, tarea, denominador, ayudas y presupuesto o marcar los campos ausentes. Conservar discrepancias entre estudios. Para corregir una entrada, documentar el cambio y su fuente en el commit.
+
+---
+
+**[Volver al panel ↗](https://pedri77.github.io/study-offensive-security/)** · [Consultar el código](./index.html) · [Ver cambios](https://github.com/pedri77/study-offensive-security/commits/main/) · [Proponer una fuente](https://github.com/pedri77/study-offensive-security/issues/new)
