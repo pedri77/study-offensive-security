@@ -17,6 +17,12 @@ Este observatorio reúne estudios sobre agentes, modelos de lenguaje y herramien
 > [!NOTE]
 > **Revisión documental del 12 de diciembre de 2026.** Los resultados proceden de los autores originales. Este proyecto aún no ha reproducido los experimentos.
 
+## Inventario GitHub · 001
+
+[103 repositorios verificados](./docs/001_AI_SECURITY_OBSERVATORY_GITHUB_INTELLIGENCE.md) · [CSV](./catalogs/001_github.csv) · [JSON](./catalogs/001_github.json)
+
+Corte del 12 de diciembre de 2026. El inventario ampliado se consulta por separado. El panel mantiene las 14 fichas iniciales.
+
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
