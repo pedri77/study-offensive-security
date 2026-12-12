@@ -91,7 +91,7 @@
     "usd_output_m": null,
     "usd_example": null,
     "summary": "Contexto anunciado. Evaluar recuperación de citas a distintas profundidades.",
-    "url": "https://ai.meta.com/resources/models-and-libraries/llama-downloads/",
+    "url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
     "observed_on": "2026-12-12",
     "latency_reference": null
   },

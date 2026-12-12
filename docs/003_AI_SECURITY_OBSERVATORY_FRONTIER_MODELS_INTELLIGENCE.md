@@ -23,7 +23,7 @@ Enlaces a documentos originales. Contexto en tokens con la notación de cada fue
 | Google | [Gemini 3 Pro Preview](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/) | N/D | 2 | 12 | 0.32 |
 | Google | [Gemini 3.1 Pro Preview](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview) | 1048576 entrada | N/D | N/D | N/D |
 | xAI | [Grok 4.6](https://docs.x.ai/developers/pricing) | 500K | 2 | 6 | 0.26 |
-| Meta | [Llama 4 Scout](https://ai.meta.com/resources/models-and-libraries/llama-downloads/) | 10M | N/D | N/D | N/D |
+| Meta | [Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) | 10M | N/D | N/D | N/D |
 | Mistral AI | [Mistral Large 3](https://docs.mistral.ai/models/mistral-large-3-25-12) | 256K | 0.5 | 1.5 | 0.065 |
 | DeepSeek | [DeepSeek-V4.1-Flash-1017](https://api-docs.deepseek.com/quick_start/pricing/) | 1M | 0.3 | 1.2 | 0.042 |
 | DeepSeek | [DeepSeek-V4-Pro-0813](https://api-docs.deepseek.com/quick_start/pricing/) | 1M | 1.32 | 3.96 | 0.1716 |

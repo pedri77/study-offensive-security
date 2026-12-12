@@ -6,7 +6,7 @@ Claude Opus 4.6,Anthropic,1M beta,5,25,0.75,Tarifa base del anuncio. Contexto am
 Gemini 3 Pro Preview,Google,,2,12,0.32,Anuncio histórico para prompts de hasta 200K. No usar como tarifa de 3.1.,https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/,2026-12-12,
 Gemini 3.1 Pro Preview,Google,1048576 entrada,,,,"Máximo de salida de 65.536 tokens. Límite de entrada, no ventana combinada.",https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview,2026-12-12,
 Grok 4.6,xAI,500K,2,6,0.26,"Menos de 200K. Desde 200K, 4 y 12 USD por millón.",https://docs.x.ai/developers/pricing,2026-12-12,
-Llama 4 Scout,Meta,10M,,,,Contexto anunciado. Evaluar recuperación de citas a distintas profundidades.,https://ai.meta.com/resources/models-and-libraries/llama-downloads/,2026-12-12,
+Llama 4 Scout,Meta,10M,,,,Contexto anunciado. Evaluar recuperación de citas a distintas profundidades.,https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct,2026-12-12,
 Mistral Large 3,Mistral AI,256K,0.5,1.5,0.065,"MoE de 675B parámetros, 41B activos. Tarifa de API distinta del coste local.",https://docs.mistral.ai/models/mistral-large-3-25-12,2026-12-12,
 DeepSeek-V4.1-Flash-1017,DeepSeek,1M,0.3,1.2,0.042,"Hora punta sin caché. Fuera de punta 0,15 y 0,60. Registrar la versión resuelta.",https://api-docs.deepseek.com/quick_start/pricing/,2026-12-12,
 DeepSeek-V4-Pro-0813,DeepSeek,1M,1.32,3.96,0.1716,"Hora punta sin caché. Fuera de punta 0,66 y 1,98.",https://api-docs.deepseek.com/quick_start/pricing/,2026-12-12,
