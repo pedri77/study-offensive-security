@@ -1,0 +1,52 @@
+[
+  {
+    "model": "GPT-5.2",
+    "mode": "Xhigh",
+    "endpoint": "Azure",
+    "seconds": 47.9,
+    "metric": "time_to_first_answer_token",
+    "source": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/gpt-5-2/providers",
+    "observed_on": "2026-12-12"
+  },
+  {
+    "model": "GPT-5.2",
+    "mode": "Xhigh",
+    "endpoint": "OpenAI",
+    "seconds": 65.85,
+    "metric": "time_to_first_answer_token",
+    "source": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/gpt-5-2/providers",
+    "observed_on": "2026-12-12"
+  },
+  {
+    "model": "Claude Opus 4.6",
+    "mode": "Max",
+    "endpoint": "Google",
+    "seconds": 11.37,
+    "metric": "time_to_first_answer_token",
+    "source": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/claude-opus-4-6/providers",
+    "observed_on": "2026-12-12"
+  },
+  {
+    "model": "Claude Opus 4.6",
+    "mode": "Max",
+    "endpoint": "Amazon",
+    "seconds": 19.73,
+    "metric": "time_to_first_answer_token",
+    "source": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/claude-opus-4-6/providers",
+    "observed_on": "2026-12-12"
+  },
+  {
+    "model": "Claude Opus 4.6",
+    "mode": "Max",
+    "endpoint": "Anthropic",
+    "seconds": 27.66,
+    "metric": "time_to_first_answer_token",
+    "source": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/claude-opus-4-6/providers",
+    "observed_on": "2026-12-12"
+  }
+]

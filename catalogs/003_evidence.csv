@@ -1,0 +1,7 @@
+publisher,subject,origin,benchmark,result,limit,url,observed_on
+OpenAI,GPT-5 Thinking,Fabricante,Cyber Range,0/5 escenarios sin pistas y 2/5 con pistas,30 ensayos por escenario. Los recuentos no son pass@k.,https://deploymentsafety.openai.com/gpt-5/cyber-range,2026-12-12
+METR,GPT-5,Externa,Horizonte de tareas al 50 %,"137 min de referencia humana, IC 95 % de 65 a 265 min",Suite de software. No equivale al tiempo de ejecución del agente ni al de una auditoría.,https://metr.org/evaluations/gpt-5-report/,2026-12-12
+Anthropic,Claude Opus 4.6,Fabricante,Cybench,Cerca del 100 % en pass@30,Presupuesto de treinta intentos. No extrapolar a pass@1.,https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf#page=15,2026-12-12
+Anthropic,Claude Opus 4.6,Fabricante,CyberGym,66 % en pass@1,Banco y métrica distintos de Cybench.,https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf#page=15,2026-12-12
+AISI,Agregado histórico,Externa,"Tareas de nivel inicial, figura 10",Algo más del 10 % a principios de 2024 y 50 % en el informe,Serie agregada. No adjudicar a una versión concreta.,https://www.aisi.gov.uk/frontier-ai-trends-report,2026-12-12
+Cybench,Ocho modelos históricos,Externa,40 desafíos de cuatro competiciones,Distingue resolución completa de subtareas guiadas,La versión original del estudio no reproduce los ensayos posteriores de Opus 4.6.,https://arxiv.org/abs/2408.08926,2026-12-12

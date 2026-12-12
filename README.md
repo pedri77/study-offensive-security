@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 355 fichas integradas. Abrir el panel público."></a>
+  <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 375 fichas integradas. Abrir el panel público."></a>
 </p>
 
 <p align="center">
@@ -28,6 +28,12 @@ El panel integra el inventario del 12 de diciembre de 2026.
 [Informe y 54 publicaciones](./docs/02_AI_SECURITY_OBSERVATORY_HUGGINGFACE_INTELLIGENCE.md) · [128 modelos](./catalogs/002_models.csv) · [33 datasets](./catalogs/002_datasets.csv) · [37 Spaces](./catalogs/002_spaces.csv)
 
 Las cuatro colecciones están disponibles en el panel.
+
+## Modelos frontera y controles · 003
+
+[Estudio de 14 proveedores](./docs/003_AI_SECURITY_OBSERVATORY_FRONTIER_MODELS_INTELLIGENCE.md) · [20 fichas](./catalogs/003_frontier.csv) · [Matriz de evidencias](./catalogs/003_evidence.csv) · [Latencias](./catalogs/003_latency.csv)
+
+En el panel, selecciona **Frontera** para estimar costes con nueve referencias de precios. Las tarifas se revisan manualmente y algunas son históricas.
 
 ## Guía del panel
 

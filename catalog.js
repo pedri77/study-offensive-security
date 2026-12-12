@@ -2,7 +2,7 @@
 const sources = [
   ['GitHub','001_github',103],['Modelos','002_models',128],
   ['Datasets','002_datasets',33],['Spaces','002_spaces',37],
-  ['Artículos','002_papers',54]
+  ['Artículos','002_papers',54],['Frontera','003_frontier',20]
 ]
 const clean = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 const join = (...xs) => xs.filter(Boolean).join(' · ')
@@ -20,8 +20,8 @@ function adapt(type, r, pilots){
   const info=join(p?.use,r.area,r.architecture,r.task,r.sdk,r.format,
     r.archived?'Archivado':'',r.gated_signal?'Acceso condicionado':'',
     r.lineage_status==='review_size_mismatch'?'Linaje en revisión':'',
-    r.leaderboard_tag?'Tabla de resultados':'',r.arxiv?'arXiv '+id:'',r.summary)
-  const badge=r.license_hint||r.license||r.updated||r.observed_on
+    r.leaderboard_tag?'Tabla de resultados':'',r.arxiv?'arXiv '+id:'',r.vendor,r.context&&'Contexto '+r.context,r.summary)
+  const badge=r.vendor?(r.usd_input_m==null?'Tarifa N/D':r.usd_input_m+' / '+r.usd_output_m+' USD por M'):r.license_hint||r.license||r.updated||r.observed_on
   return {type,id,name,info,badge,record:r,pilot:p,search:clean([name,info,p?.name,...Object.values(r)].join(' '))}
 }
 function link(text,url){
@@ -34,7 +34,12 @@ function item(d){
   left.append(node('small',d.type.toUpperCase()),node('br'),link(d.name+' ↗',d.record.url))
   const live=d.pilot?.observation
   const badge=live?live.value.toLocaleString('es-ES')+' '+live.metric+' · API':d.badge
-  li.append(left,node('span',d.info||d.id),node('b',badge))
+  const price=node('b',badge)
+  if(d.record.vendor && d.record.usd_input_m!=null){
+    const value=estimate(d.record,$('tin').value,$('tout').value)
+    price.append(node('br'),node('span',value===null?'Fuera del escenario':value.toLocaleString('es-ES',{maximumFractionDigits:6})+' USD estimados'))
+  }
+  li.append(left,node('span',d.info||d.id),price)
   for(const [key,value] of Object.entries(d.record)){
     const dd=node('dd')
     if(typeof value==='string' && value.startsWith('https://'))dd.append(link(value,value))
@@ -46,6 +51,7 @@ function item(d){
   return li
 }
 function render(){
+  $('cost').hidden=type!=='Frontera'
   const words=clean($('q').value.trim()).split(/\s+/)
   filtered=all.filter(d=>(!type||d.type===type)&&words.every(w=>d.search.includes(w)))
   if($('sort').value)filtered.sort((a,b)=>a.name.localeCompare(b.name,'es')*($('sort').value==='az'?1:-1))
@@ -59,6 +65,13 @@ function render(){
   $('save').disabled=!filtered.length
   for(const b of $('tiles').children)b.setAttribute('aria-pressed',String(b.value===type))
 }
+function estimate(r,input,output){
+  if(!/^\d+$/.test(input)||!/^\d+$/.test(output)||r.usd_input_m==null)return null
+  const i=Number(input),o=Number(output)
+  if(i>100000||o>10000)return null
+  return (i*r.usd_input_m+o*r.usd_output_m)/1e6
+}
+$('tin').oninput=$('tout').oninput=render
 function resetPage(){page=0;render()}
 function tile(name){
   const b=node('button')
@@ -101,10 +114,10 @@ async function refresh(){
   if(all.length)render()
 }
 $('q').oninput=$('sort').onchange=resetPage
-$('clear').onclick=()=>{type='';$('q').value='';$('sort').value='';resetPage()}
+$('clear').onclick=()=>{type='';$('tin').value='100000';$('tout').value='10000';$('q').value='';$('sort').value='';resetPage()}
 for(const [id,n] of [['prev',-1],['next',1]])$(id).onclick=()=>{page+=n;render();$('statusline').scrollIntoView()}
 $('save').onclick=()=>{
-  const records=filtered.map(d=>({type:d.type,...d.record,annotation:d.pilot?.use,live:d.pilot?.observation||null}))
+  const records=filtered.map(d=>({type:d.type,...d.record,...(d.record.vendor?{scenario:{input:$('tin').value,output:$('tout').value,usd:estimate(d.record,$('tin').value,$('tout').value)}}:{}),annotation:d.pilot?.use,live:d.pilot?.observation||null}))
   const a=node('a')
   a.href=URL.createObjectURL(new Blob([JSON.stringify(records,null,2)],{type:'application/json'}))
   a.download='observatorio-'+records.length+'.json'

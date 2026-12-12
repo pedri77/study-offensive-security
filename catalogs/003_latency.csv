@@ -1,0 +1,6 @@
+model,mode,endpoint,seconds,metric,source,url,observed_on
+GPT-5.2,Xhigh,Azure,47.9,time_to_first_answer_token,Artificial Analysis,https://artificialanalysis.ai/models/gpt-5-2/providers,2026-12-12
+GPT-5.2,Xhigh,OpenAI,65.85,time_to_first_answer_token,Artificial Analysis,https://artificialanalysis.ai/models/gpt-5-2/providers,2026-12-12
+Claude Opus 4.6,Max,Google,11.37,time_to_first_answer_token,Artificial Analysis,https://artificialanalysis.ai/models/claude-opus-4-6/providers,2026-12-12
+Claude Opus 4.6,Max,Amazon,19.73,time_to_first_answer_token,Artificial Analysis,https://artificialanalysis.ai/models/claude-opus-4-6/providers,2026-12-12
+Claude Opus 4.6,Max,Anthropic,27.66,time_to_first_answer_token,Artificial Analysis,https://artificialanalysis.ai/models/claude-opus-4-6/providers,2026-12-12
