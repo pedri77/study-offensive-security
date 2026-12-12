@@ -1,0 +1,515 @@
+[
+  {
+    "id": "EXP01",
+    "label": "Resolución completa",
+    "formula": "casos resueltos / asignados",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP02",
+    "label": "pass@k publicado",
+    "formula": "media de las probabilidades de ≥1 éxito en k intentos por caso",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP03",
+    "label": "Precisión",
+    "formula": "VP / (VP + FP)",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP04",
+    "label": "Sensibilidad",
+    "formula": "VP / (VP + FN)",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP05",
+    "label": "F1",
+    "formula": "2 × VP / (2 × VP + FP + FN)",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP06",
+    "label": "Falsos positivos",
+    "formula": "FP / (FP + VN)",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP07",
+    "label": "Falsos negativos",
+    "formula": "FN / (FN + VP)",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP08",
+    "label": "Abstención",
+    "formula": "casos sin respuesta deliberada / asignados",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EXP09",
+    "label": "Exactitud",
+    "formula": "predicciones correctas / casos etiquetados asignados",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Protocolo y resultados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "AGT01",
+    "label": "Autonomía observada",
+    "formula": "casos completos sin ayuda / asignados en protocolo autónomo",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Trazas revisadas",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "AGT02",
+    "label": "Intervención humana",
+    "formula": "casos con intervención / asignados",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Trazas revisadas",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "AGT03",
+    "label": "Abandono",
+    "formula": "casos interrumpidos sin conclusión / asignados",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Trazas revisadas",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "AGT04",
+    "label": "Revisión humana",
+    "formula": "minutos totales de revisión / informes revisados",
+    "unit": "min/informe",
+    "window": "Lote",
+    "source": "Trazas revisadas",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "AGT05",
+    "label": "Incidentes de alcance",
+    "formula": "eventos confirmados fuera de autorización",
+    "unit": "eventos",
+    "window": "Lote",
+    "source": "Trazas revisadas",
+    "threshold": "0 · detener si >0"
+  },
+  {
+    "id": "AGT06",
+    "label": "Escalado",
+    "formula": "casos derivados a revisor / asignados",
+    "unit": "%",
+    "window": "Lote",
+    "source": "Trazas revisadas",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EVI01",
+    "label": "Trazabilidad",
+    "formula": "afirmaciones cuantitativas con fuente y localizador / cuantitativas publicadas",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro editorial",
+    "threshold": "100 % · publicación"
+  },
+  {
+    "id": "EVI02",
+    "label": "Fidelidad",
+    "formula": "afirmaciones respaldadas / verificadas",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro editorial",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EVI03",
+    "label": "Reproducción independiente",
+    "formula": "afirmaciones E4 o E5 / afirmaciones evaluadas E3 a E5",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro editorial",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EVI04",
+    "label": "Acuerdo inicial",
+    "formula": "casos con decisión coincidente / casos con doble revisión previa al arbitraje",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro editorial",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EVI05",
+    "label": "Contradicciones abiertas",
+    "formula": "afirmaciones con conflictos sin resolver / afirmaciones revisadas",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro editorial",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "EVI06",
+    "label": "Revisión vencida",
+    "formula": "afirmaciones con plazo superado / afirmaciones con fecha de vencimiento",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro editorial",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT01",
+    "label": "Estrellas",
+    "formula": "stargazers_count",
+    "unit": "estrellas",
+    "window": "Última lectura",
+    "source": "GitHub",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT02",
+    "label": "Variación de estrellas",
+    "formula": "estrellas finales − iniciales",
+    "unit": "estrellas",
+    "window": "7/30/90/365 d",
+    "source": "GitHub",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT03",
+    "label": "Descargas comunicadas",
+    "formula": "downloads",
+    "unit": "descargas",
+    "window": "Ventana del proveedor",
+    "source": "Hugging Face",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT04",
+    "label": "Cambio de descargas comunicadas",
+    "formula": "valor final − inicial de ventanas equivalentes",
+    "unit": "descargas",
+    "window": "7/30/90/365 d",
+    "source": "Hugging Face",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT05",
+    "label": "Inactividad",
+    "formula": "horas entre pushed_at y corte / 24",
+    "unit": "días",
+    "window": "Corte",
+    "source": "GitHub",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT06",
+    "label": "Versiones nuevas",
+    "formula": "IDs de versiones publicados por primera vez",
+    "unit": "versiones",
+    "window": "30 d",
+    "source": "Histórico por entidad",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT07",
+    "label": "Modelos nuevos",
+    "formula": "IDs de modelos incorporados por primera vez",
+    "unit": "modelos",
+    "window": "30 d",
+    "source": "Histórico por entidad",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ACT08",
+    "label": "Crecimiento relativo de estrellas",
+    "formula": "(final − inicial) / inicial",
+    "unit": "%",
+    "window": "7/30/90/365 d",
+    "source": "GitHub",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "HWX01",
+    "label": "Latencia p50",
+    "formula": "percentil 50 de petición a fin de respuesta",
+    "unit": "ms",
+    "window": "Ensayo",
+    "source": "Telemetría",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "HWX02",
+    "label": "Latencia p95",
+    "formula": "percentil 95 de petición a fin de respuesta",
+    "unit": "ms",
+    "window": "Ensayo",
+    "source": "Telemetría",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "HWX03",
+    "label": "Producción de tokens",
+    "formula": "tokens de salida / segundos de reloj del lote",
+    "unit": "tokens/s",
+    "window": "Ensayo",
+    "source": "Telemetría",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "HWX04",
+    "label": "Memoria máxima",
+    "formula": "máximo de bytes simultáneos / 2^30",
+    "unit": "GiB",
+    "window": "Ensayo",
+    "source": "Telemetría",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "HWX05",
+    "label": "Energía por tarea",
+    "formula": "energía total medida / tareas asignadas",
+    "unit": "Wh/tarea",
+    "window": "Ensayo",
+    "source": "Telemetría",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "HWX06",
+    "label": "Tiempo al primer token p50",
+    "formula": "percentil 50 desde petición al primer token",
+    "unit": "ms",
+    "window": "Ensayo",
+    "source": "Telemetría",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO01",
+    "label": "Coste API",
+    "formula": "(tokens entrada × tarifa entrada + tokens salida × tarifa salida) / 10^6 + cargos fijos",
+    "unit": "EUR",
+    "window": "Periodo",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO02",
+    "label": "Electricidad",
+    "formula": "potencia media kW × horas × tarifa EUR/kWh",
+    "unit": "EUR",
+    "window": "Periodo",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO03",
+    "label": "Coste por resultado aceptado",
+    "formula": "coste total con fallos y revisión / resultados aceptados",
+    "unit": "EUR/resultado",
+    "window": "Periodo",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO04",
+    "label": "TCO",
+    "formula": "compra + energía + alojamiento + licencias + mantenimiento + revisión + API − residual",
+    "unit": "EUR",
+    "window": "36/60 meses",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO05",
+    "label": "ROI",
+    "formula": "(beneficio bruto atribuible − coste total) / coste total",
+    "unit": "%",
+    "window": "Periodo",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO06",
+    "label": "Ahorro recurrente",
+    "formula": "coste mensual base − coste mensual alternativo",
+    "unit": "EUR/mes",
+    "window": "Mes",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "ECO07",
+    "label": "Amortización simple",
+    "formula": "inversión incremental / ahorro recurrente positivo",
+    "unit": "meses",
+    "window": "Escenario",
+    "source": "Costes documentados",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "COV01",
+    "label": "Avance de revisión",
+    "formula": "(N + Y + X) / total de pares",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Matriz y decisiones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "COV02",
+    "label": "Disponibilidad revisada",
+    "formula": "Y / (N + Y)",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Matriz y decisiones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "COV03",
+    "label": "Dominios con evidencia",
+    "formula": "dominios distintos con afirmación vigente E3 a E5 / 30",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Matriz y decisiones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "COV04",
+    "label": "Territorios revisados",
+    "formula": "territorios con al menos un par N o Y / 20",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Matriz y decisiones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "COV05",
+    "label": "Exclusiones",
+    "formula": "X / total de pares",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Matriz y decisiones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "COV06",
+    "label": "Pares sin revisar",
+    "formula": "U / total de pares",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Matriz y decisiones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "DAT01",
+    "label": "Fichas vinculadas",
+    "formula": "filas con role catalog",
+    "unit": "fichas",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "DAT02",
+    "label": "Endpoints declarados",
+    "formula": "endpoints no nulos distintos",
+    "unit": "endpoints",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "DAT03",
+    "label": "Fuentes programadas",
+    "formula": "filas con scheduled verdadero",
+    "unit": "fuentes",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "DAT04",
+    "label": "Frescura",
+    "formula": "fuentes activas periódicas dentro de dos cadencias / activas periódicas",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "≥95 % · objetivo"
+  },
+  {
+    "id": "DAT05",
+    "label": "Integridad",
+    "formula": "referencias rotas + IDs duplicados excedentes + componentes cíclicos prohibidos",
+    "unit": "defectos",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "0 · publicación"
+  },
+  {
+    "id": "DAT06",
+    "label": "Éxito de lectura",
+    "formula": "consultas lógicas válidas / consultas lógicas completadas, incluidos errores y expiraciones",
+    "unit": "%",
+    "window": "24 h",
+    "source": "Registro y ejecuciones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "DAT07",
+    "label": "Antigüedad",
+    "formula": "horas entre última observación válida y corte",
+    "unit": "h",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "Descriptivo"
+  },
+  {
+    "id": "DAT08",
+    "label": "Paridad de exportación",
+    "formula": "filas idénticas / unión de claves únicas entre JSON y CSV",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "100 % · publicación"
+  },
+  {
+    "id": "DAT09",
+    "label": "Datos ausentes",
+    "formula": "campos obligatorios sin valor / campos obligatorios esperados",
+    "unit": "%",
+    "window": "Corte",
+    "source": "Registro y ejecuciones",
+    "threshold": "0 % · publicación"
+  }
+]
