@@ -1,0 +1,24 @@
+const assert=require('node:assert/strict'),fs=require('node:fs')
+const check=require('../../benchmarks.js'),data=require('../../catalogs/005_benchmarks.json')
+assert.equal(new Set(data.map(b=>b.id)).size,64)
+const lines=fs.readFileSync('catalogs/005_results.csv','utf8').trimEnd().split('\n')
+const keys=lines.shift().split(',')
+assert.equal(lines.length,303)
+for(const b of data){
+  assert.equal(b.level,'E3')
+  assert.ok(b.url.startsWith('https://') && b.results.length>=2)
+  assert.equal(new Set(b.results.map(r=>r.model)).size,b.results.length)
+  assert.equal(check(b,b),'')
+  for(const r of b.results){
+    assert.ok(Number.isFinite(r.value)&&r.value>=0&&r.value<=(b.unit==='%'?100:10))
+    assert.equal(lines.shift(),keys.map(k=>JSON.stringify(({...b,...r})[k]??'')).join(','))
+  }
+}
+assert.equal(lines.length,0)
+const a=data.find(b=>b.metric==='Pass@1')
+assert.ok(check(a,{...a,k:12,metric:'Pass@12'}))
+for(const key of ['k','unit','source','protocol','metric','id','url','name'])assert.ok(check(a,{...a,[key]:null}))
+assert.ok(check(data[6],data[7]))
+assert.equal(data[7].results[1].value,12.5)
+assert.equal(data[2].results[2].value,1.09)
+console.log('PASS 64 tests, 303 observations, CSV parity and comparison gates')

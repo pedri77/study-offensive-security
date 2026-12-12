@@ -41,6 +41,14 @@ En el panel, selecciona **Frontera** para estimar costes con nueve referencias d
 
 El panel permite seguir los orígenes de 58 modelos y señala los vínculos pendientes de revisión. Las fichas de **Especializados** se suman a las 128 de **Modelos**.
 
+## Evidencia científica · 005
+
+[![Comparar resultados](https://img.shields.io/badge/303_resultados-64_pruebas_y_variantes-096857?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/#benchmarks)
+
+**¿Qué cambia al pasar de un cuestionario a una tarea de laboratorio?** El comparador distingue 8 pruebas de ciberseguridad, 9 de moderación, 3 de fidelidad y 44 controles generales. Las observaciones complementan las 400 fichas del inventario y se cuentan por separado.
+
+[Metodología y límites](docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md) · [CSV](catalogs/005_results.csv) · [JSON](catalogs/005_benchmarks.json)
+
 ## Guía del panel
 
 | Para investigar… | Selecciona en el panel | Qué encontrarás |
