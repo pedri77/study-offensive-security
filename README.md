@@ -57,6 +57,12 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 [Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
 
+## API pública de datos · F014
+
+[Explorar 12 recursos](https://pedri77.github.io/study-offensive-security/#api) · [Manifiesto v1](https://pedri77.github.io/study-offensive-security/data/v1/latest.json) · [Contrato y ejemplos](docs/F014_AI_SECURITY_OBSERVATORY_STATIC_DATA_API.md)
+
+Descarga JSON o CSV por colección y verifica su SHA-256. Para reproducir un análisis conserva la edición y la revisión fuente. El catálogo científico excluye las simulaciones.
+
 ## Informe trimestral · F013
 
 [Leer el avance de 2026 T4](docs/F013_AI_SECURITY_OBSERVATORY_QUARTERLY_INTELLIGENCE_REPORT.md) · [Panel ejecutivo](https://pedri77.github.io/study-offensive-security/#quarter) · [Indicadores CSV](reports/F013.csv) · [JSON con huellas](reports/F013.json)

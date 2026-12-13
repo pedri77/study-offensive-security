@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-13 · API estática
+
+- [F014](./docs/F014_AI_SECURITY_OBSERVATORY_STATIC_DATA_API.md) publica la edición 2026-12-13.1 con 12 colecciones, manifiesto, enlaces de descarga y verificación de integridad en el navegador.
+
 ## 2026-12-13 · Informe trimestral
 
 - [F013](./docs/F013_AI_SECURITY_OBSERVATORY_QUARTERLY_INTELLIGENCE_REPORT.md) incorpora el avance de 2026 T4, datos con huellas, generación programada de cierres y verificación de reproducibilidad.
