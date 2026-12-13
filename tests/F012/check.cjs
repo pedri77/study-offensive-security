@@ -26,3 +26,33 @@ const base={scope:true,exposure:false,author:'a',reviewer:'b',approved:true,synt
 for(const [change,status] of [[{},'MANUAL_REVIEW_REQUIRED'],[{reviewer:' A '},'BLOCKED'],[{approved:false},'BLOCKED'],[{synthetic:true},'SYNTHETIC_ONLY'],[{scope:false},'STOP'],[{synthetic:true,exposure:true},'STOP']])
   assert.equal(guard({...base,...change}),status)
 console.log('PASS F012 · 60 cases, 360 runs, 8 aggregates, CSV/JSON, document and review controls')
+
+const vm=require('node:vm')
+function element(){
+  return {value:'total',children:[],append(...x){this.children.push(...x)},replaceChildren(...x){this.children=x},addEventListener(){}}
+}
+async function checkPanel(invalid){
+  const data=JSON.parse(read('catalogs/F012_lab.json'))
+  if(invalid)data.synthetic=false
+  const ui={lab:element(),labGroup:element(),labReport:element()}
+  for(const id of Object.keys(ui))assert.equal(read('index.html').split('id="'+id+'"').length,2)
+  vm.runInNewContext(read('lab.js'),{
+    location:{hash:'#lab'},document:{getElementById:k=>ui[k],createElement:element},
+    window:element(),AbortSignal,fetch:async url=>{
+      assert.equal(url,'catalogs/F012_lab.json')
+      return {ok:true,json:async()=>data}
+    }
+  })
+  await new Promise(setImmediate)
+  assert(ui.lab.open)
+  if(invalid)return assert.match(ui.labReport.textContent,/sin etiqueta/)
+  for(const group of ['total','completo','incompleto','contradictorio']){
+    ui.labGroup.value=group
+    ui.labGroup.onchange()
+    const table=ui.labReport.children[0]
+    assert.equal(table.children[2].children[1].textContent,group==='total'?'180':'60')
+    const row=table.children.find(x=>x.children[0]?.textContent==='Decisiones sin respaldo')
+    assert.deepEqual(row.children.slice(1).map(x=>Number(x.textContent)),data.rows.filter(x=>x.group===group).map(x=>x.unsupported))
+  }
+}
+Promise.all([checkPanel(false),checkPanel(true)]).then(()=>console.log('PASS F012 UI · filters and synthetic labels'))
