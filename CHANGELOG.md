@@ -2,6 +2,11 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-13 · Mercado de IA para SOC
+
+- [F011](./docs/F011_AI_SECURITY_OBSERVATORY_MARKET_AND_VENDOR_INTELLIGENCE.md) incorpora tres fichas con fuentes, condiciones de licencia, límites de la evidencia y preguntas para el piloto.
+- El [panel de mercado](https://pedri77.github.io/study-offensive-security/#market) permite filtrar por nivel de evidencia y descargar el CSV. Las fichas comerciales se cuentan aparte del inventario de investigación.
+
 ## 2026-12-13 · Unidad didáctica para FP
 
 - 010: borrador de la unidad «Desmonta un titular» para el curso de especialización en ciberseguridad, con resultados de aprendizaje del RD 479/2020 copiados del BOE.
