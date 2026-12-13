@@ -13,5 +13,5 @@ jobs:
           persist-credentials: false
       - run: python3 -B scripts/static_api.py check
       - run: python3 -B tests/F014/check.py
-      - run: node --check static-api.js
+      - run: node tests/F014/ui.cjs
       - run: node tests/dashboard/check.cjs
