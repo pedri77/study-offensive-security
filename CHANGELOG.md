@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-13 · Laboratorio sintético
+
+- [F012](./docs/F012_AI_SECURITY_OBSERVATORY_EVALUATION_LAB.md) añade un ensayo reproducible, validación de agregados y un panel de revisión. Cero llamadas a modelos. Los 360 registros simulados se contabilizan aparte.
+
 ## 2026-12-13 · Mercado de IA para SOC
 
 - [F011](./docs/F011_AI_SECURITY_OBSERVATORY_MARKET_AND_VENDOR_INTELLIGENCE.md) incorpora tres fichas con fuentes, condiciones de licencia, límites de la evidencia y preguntas para el piloto.

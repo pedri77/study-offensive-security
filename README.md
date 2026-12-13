@@ -57,6 +57,12 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 [Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
 
+## Laboratorio de evaluación · F012
+
+[Comparar reglas de revisión](https://pedri77.github.io/study-offensive-security/#lab) · [Protocolo](docs/F012_AI_SECURITY_OBSERVATORY_EVALUATION_LAB.md) · [CSV](catalogs/F012_lab.csv) · [JSON](catalogs/F012_lab.json)
+
+**Simulación sintética.** 60 expedientes, dos reglas y tres repeticiones por regla. Explora qué ocurre con las decisiones sin respaldo, las abstenciones y el coste supuesto de la revisión. Los resultados se mantienen fuera del catálogo científico.
+
 ## Mercado y proveedores de IA para SOC · F011
 
 [Comparar tres ofertas](https://pedri77.github.io/study-offensive-security/#market) · [Estudio F011](docs/F011_AI_SECURITY_OBSERVATORY_MARKET_AND_VENDOR_INTELLIGENCE.md) · [CSV](catalogs/F011_vendors.csv) · [JSON](catalogs/F011_vendors.json)

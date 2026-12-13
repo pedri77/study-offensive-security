@@ -75,6 +75,10 @@ search button,select{font-size:14px}
 #vendorCards section{border:1px solid var(--line-2);border-radius:12px;padding:15px;overflow-wrap:anywhere}
 #vendorCards h3{margin:6px 0}#vendorCards strong{color:var(--accent-2)}
 #market select{max-width:100%;margin:6px 0}
+#lab select{max-width:100%;margin:8px 0}
+#labReport{overflow:auto}#labReport table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#labReport th,#labReport td{text-align:right;padding:8px;border-bottom:1px solid var(--line-2)}
+#labReport th:first-child{text-align:left}#labReport caption{text-align:left;padding:10px 0;font-weight:bold;color:var(--accent-2)}
 </style>
 <header>◈ &nbsp; OBSERVATORIO / 07 <a href="https://github.com/pedri77/study-offensive-security#readme">Estudio y metodología ↗</a></header>
 <main>
@@ -89,7 +93,13 @@ search button,select{font-size:14px}
 <details id="activity"><summary>Actividad de los ocho recursos piloto</summary><p>Al abrir este panel se consultan en GitHub y Hugging Face cinco proyectos y tres modelos. Antes no se hace ninguna petición a terceros. El resto son datos del corte. Las descargas y estrellas indican interés, sin medir eficacia.</p><p id="live"></p><button class="secondary" id="refresh">Actualizar</button></details>
 <ul id="list" tabindex="-1" aria-label="Fichas del catálogo"></ul><div id="pager"><button class="secondary" id="prev">Anterior</button><span id="page"></span><button class="secondary" id="next">Siguiente</button></div>
 <h2 id="tools">Herramientas de análisis</h2>
-<p><a href="#market">Mercado de IA para SOC</a> · <a href="#tco">Costes de equipo local y API</a>, comparador de pruebas, simulador de revisión de agentes, linaje de modelos, histórico de cambios y glosario. Correspondencia con marcos de riesgo en el <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/008_AI_SECURITY_OBSERVATORY_RISK_FRAMEWORKS_MAPPING.md">estudio 008 ↗</a> y con obligaciones regulatorias en el <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/009_AI_SECURITY_OBSERVATORY_REGULATORY_EVIDENCE.md">009 ↗</a>.</p>
+<p><a href="#lab">Laboratorio sintético</a> · <a href="#market">Mercado de IA para SOC</a> · <a href="#tco">Costes de equipo local y API</a>, comparador de pruebas, simulador de revisión de agentes, linaje de modelos, histórico de cambios y glosario. Correspondencia con marcos de riesgo en el <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/008_AI_SECURITY_OBSERVATORY_RISK_FRAMEWORKS_MAPPING.md">estudio 008 ↗</a> y con obligaciones regulatorias en el <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/009_AI_SECURITY_OBSERVATORY_REGULATORY_EVIDENCE.md">009 ↗</a>.</p>
+<details id="lab" class="panel"><summary>Laboratorio · 60 casos sintéticos y 360 simulaciones</summary>
+<p><strong>Solo simulación.</strong> Dos reglas deterministas, sin modelos ni revisores humanos. A usa la primera lectura. B exige dos lecturas coincidentes. Cada expediente se repite tres veces por regla.</p>
+<label>Tipo de expediente <select id="labGroup"><option value="total">Todos</option><option value="completo">Completo</option><option value="incompleto">Incompleto</option><option value="contradictorio">Contradictorio</option></select></label>
+<div id="labReport" aria-live="polite">Abre la sección para consultar los resultados.</div>
+<p>La precisión excluye decisiones sin referencia binaria. El coste incluye 0,20 € ficticios por derivación. N/D indica que falta denominador.</p>
+<a href="catalogs/F012_lab.csv" download>CSV sintético</a> · <a href="catalogs/F012_lab.json" download>JSON y huellas</a> · <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/F012_AI_SECURITY_OBSERVATORY_EVALUATION_LAB.md">Protocolo y límites ↗</a></details>
 <details id="market" class="panel"><summary>Mercado de IA para SOC · 3 proveedores</summary>
 <p>13 dic 2026 · La escala E1–E5 se aplica a la afirmación de eficacia. Las tarifas cubren conceptos distintos.</p>
 <label>Mostrar <select id="vendorFilter"><option value="">Todas las fichas</option><option value="E3">E3 · Evaluación publicada</option><option value="E1">E1 · Declaración comercial</option></select></label>
@@ -163,4 +173,4 @@ const data=[
 [2,'2406.11717','Arditi et al.','Conducta de rechazo y límites de inferencia sobre modelos abliterados.']
 ].map(([n,id,name,use])=>({id,name,use,source:['GitHub','Hugging Face','Investigación'][n],url:['https://github.com/','https://huggingface.co/','https://arxiv.org/abs/'][n]+id,api:n===2?null:(n?'https://huggingface.co/api/models/':'https://api.github.com/repos/')+id}))
 </script>
-<script src="catalog.js?v=5"></script><script src="benchmarks.js?v=3"></script><script src="agents.js?v=2"></script><script src="history.js?v=2"></script><script src="glossary.js?v=1"></script><script src="tco.js"></script><script src="vendors.js"></script></html>
+<script src="catalog.js?v=5"></script><script src="benchmarks.js?v=3"></script><script src="agents.js?v=2"></script><script src="history.js?v=2"></script><script src="glossary.js?v=1"></script><script src="tco.js"></script><script src="vendors.js"></script><script src="lab.js"></script></html>
