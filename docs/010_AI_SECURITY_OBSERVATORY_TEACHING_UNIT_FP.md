@@ -112,7 +112,7 @@ Estas fechas cambian. Antes de usar la sesión, comprobad el 009 o el BOE.
 
 ## Ficha del alumnado
 
-Una por pareja y titular.
+Una por pareja y titular. Versión para imprimir, con el cartel de las cuatro preguntas y la rúbrica: [010_material_aula.pdf](./didactica/010_material_aula.pdf) (A4, tres páginas; fuente en [HTML](./didactica/010_material_aula.html)).
 
 1. Titular que analizamos:
 2. Prueba o pruebas que lo respaldan, con enlace:

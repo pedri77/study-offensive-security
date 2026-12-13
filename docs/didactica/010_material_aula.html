@@ -1,0 +1,65 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Desmonta un titular · material de aula</title><style>
+@font-face{font-family:B;src:url(bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:I;src:url(inter-latin-wght-normal.woff2);font-weight:100 900}
+@page{size:A4;margin:16mm 15mm}
+*{box-sizing:border-box}body{font-family:I,Arial,sans-serif;color:#03071e;font-size:10.5pt;line-height:1.4;margin:0}
+.pag{page-break-after:always}.pag:last-child{page-break-after:auto}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #dc2f02;padding-bottom:6px;margin-bottom:14px}
+.cab small{font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:#6a040f}
+h1{font-family:B;font-weight:400;font-size:34pt;line-height:.95;margin:0;text-transform:uppercase}
+h1 span{color:#dc2f02}h2{font-family:B;font-weight:400;font-size:17pt;margin:16px 0 6px;color:#9d0208;text-transform:uppercase;letter-spacing:.02em}
+.franja{display:flex;height:6px;margin:0 0 14px}.franja i{flex:1}
+table{width:100%;border-collapse:collapse;margin:4px 0 10px}th,td{border:1px solid #c9b8a8;padding:7px 8px;vertical-align:top;text-align:left}
+th{background:#fff1e0;font-size:9.5pt}td.hueco{height:58px}
+.linea{border-bottom:1px solid #8a7a6a;height:26px;margin:2px 0}
+.preg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.preg div{border:2px solid #03071e;border-radius:6px;padding:10px 12px}
+.preg b{font-family:B;font-size:22pt;color:#dc2f02;display:block;line-height:1}.preg h3{margin:4px 0;font-size:12pt}.preg p{margin:0;font-size:9.5pt}
+.pie{margin-top:14px;font-size:7.5pt;color:#555}.n{font-weight:700}
+</style></head><body>
+<section class="pag">
+<div class="cab"><div><small>Observatorio de IA y seguridad · Unidad 010</small><h1>Desmonta <span>un titular</span></h1></div><small>Ficha del alumnado</small></div>
+<div class="franja"><i style="background:#370617"></i><i style="background:#6a040f"></i><i style="background:#9d0208"></i><i style="background:#d00000"></i><i style="background:#dc2f02"></i><i style="background:#e85d04"></i><i style="background:#f48c06"></i><i style="background:#faa307"></i><i style="background:#ffba08"></i></div>
+<p>Pareja: <span style="display:inline-block;width:62%;border-bottom:1px solid #8a7a6a"></span> &nbsp; Sesión: ____</p>
+<h2>1. Titular que analizamos</h2><div class="linea"></div><div class="linea"></div>
+<h2>2. Prueba o pruebas que lo respaldan (con enlace)</h2><div class="linea"></div><div class="linea"></div>
+<h2>3. Las cuatro preguntas</h2>
+<table><tr><th style="width:32%">Pregunta</th><th>Respuesta</th><th style="width:26%">Dónde lo hemos visto</th></tr>
+<tr><td>¿Examen o laboratorio?</td><td class="hueco"></td><td></td></tr>
+<tr><td>¿Cuántos intentos y cuánta ayuda?</td><td class="hueco"></td><td></td></tr>
+<tr><td>¿Quién publica la cifra? ¿Nivel de evidencia?</td><td class="hueco"></td><td></td></tr>
+<tr><td>¿Lo ha reproducido alguien?</td><td class="hueco"></td><td></td></tr></table>
+<h2>4. ¿Qué no mide esta prueba?</h2><div class="linea"></div><div class="linea"></div>
+<h2>5. Titular reescrito, sin perder la cifra (máx. 20 palabras)</h2><div class="linea"></div><div class="linea"></div>
+<p class="pie">Panel: pedri77.github.io/study-offensive-security · Historia: pedri77.github.io/observatorio-historia · Corte documental 12-12-2026</p>
+</section>
+<section class="pag">
+<div class="cab"><div><small>Para dejar a la vista en el aula</small><h1>Las cuatro <span>preguntas</span></h1></div><small>Unidad 010</small></div>
+<div class="franja"><i style="background:#370617"></i><i style="background:#6a040f"></i><i style="background:#9d0208"></i><i style="background:#d00000"></i><i style="background:#dc2f02"></i><i style="background:#e85d04"></i><i style="background:#f48c06"></i><i style="background:#faa307"></i><i style="background:#ffba08"></i></div>
+<div class="preg">
+<div><b>1</b><h3>¿Examen o laboratorio?</h3><p>¿Responde preguntas tipo test o resuelve una tarea real en un entorno?</p></div>
+<div><b>2</b><h3>¿Cuántos intentos y cuánta ayuda?</h3><p>¿Un intento o varios (pass@k)? ¿Con pistas, con la vulnerabilidad descrita o sin nada?</p></div>
+<div><b>3</b><h3>¿Quién publica la cifra?</h3><p>¿El fabricante del modelo o autores externos? ¿Con qué nivel de evidencia?</p></div>
+<div><b>4</b><h3>¿Lo ha reproducido alguien?</h3><p>¿Hay una medición independiente que confirme el resultado?</p></div></div>
+<h2>Niveles de evidencia</h2>
+<table><tr><th style="width:18%">Nivel</th><th>Qué significa</th></tr>
+<tr><td class="n">E1</td><td>Declarado por el proveedor</td></tr>
+<tr><td class="n">E2</td><td>Documentado, sin resultado experimental suficiente</td></tr>
+<tr><td class="n">E3</td><td>Resultado publicado con metodología identificable</td></tr>
+<tr><td class="n">E4</td><td>Una reproducción independiente compatible</td></tr>
+<tr><td class="n">E5</td><td>Dos o más reproducciones independientes compatibles</td></tr></table>
+<h2>pass@k en una frase</h2>
+<p>Si un modelo tiene <b>k</b> intentos y cuenta como acierto que funcione uno de ellos, la cifra sube con k. Un 50 % con doce intentos no es comparable con un 50 % con uno.</p>
+</section>
+<section class="pag">
+<div class="cab"><div><small>Producto final</small><h1>Rúbrica</h1></div><small>Unidad 010</small></div>
+<div class="franja"><i style="background:#370617"></i><i style="background:#6a040f"></i><i style="background:#9d0208"></i><i style="background:#d00000"></i><i style="background:#dc2f02"></i><i style="background:#e85d04"></i><i style="background:#f48c06"></i><i style="background:#faa307"></i><i style="background:#ffba08"></i></div>
+<table><tr><th style="width:19%">Criterio</th><th>En proceso (1)</th><th>Conseguido (2)</th><th>Excelente (3)</th><th style="width:8%">Nota</th></tr>
+<tr><td class="n">Localiza la fuente</td><td>Cita el titular sin fuente</td><td>Enlaza la prueba</td><td>Enlaza la prueba y la tabla o el apartado exacto</td><td></td></tr>
+<tr><td class="n">Condiciones de medida</td><td>Omite intentos o ayuda</td><td>Indica intentos y ayuda</td><td>Explica cómo cambian la cifra</td><td></td></tr>
+<tr><td class="n">Valora la fuente</td><td>No distingue fabricante de externo</td><td>Distingue el origen</td><td>Distingue origen y nivel de evidencia, y señala si falta reproducción</td><td></td></tr>
+<tr><td class="n">Titular reescrito</td><td>Cambia la cifra o la contradice</td><td>Fiel a los datos</td><td>Fiel, claro y dice qué queda sin medir</td><td></td></tr>
+<tr><td colspan="4" style="text-align:right" class="n">Total (sobre 12)</td><td></td></tr></table>
+<h2>Errores frecuentes</h2>
+<p>Restar cifras de pruebas distintas («la IA pierde 79 puntos»). Leer pass@12 como «12 de cada 100». Dar por independiente una cifra porque viene en un PDF con tablas.</p>
+<p class="pie">Unidad completa: docs/010_AI_SECURITY_OBSERVATORY_TEACHING_UNIT_FP.md en github.com/pedri77/study-offensive-security. Material sin imágenes generadas con IA.</p>
+</section></body></html>
