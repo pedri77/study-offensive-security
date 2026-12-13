@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Observatory · AI and Security</title>
+<meta name="description" content="Public AI security observatory covering 421 project, model and paper records, 402 results from 76 tests and 15 agent frameworks, with sources and limitations.">
+<link rel="alternate" hreflang="es" href="https://pedri77.github.io/study-offensive-security/"><link rel="alternate" hreflang="en" href="https://pedri77.github.io/study-offensive-security/en.html"><link rel="alternate" hreflang="x-default" href="https://pedri77.github.io/study-offensive-security/">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#03071e">
+<link rel="canonical" href="https://pedri77.github.io/study-offensive-security/en.html"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:site_name" content="AI Security Observatory">
+<meta property="og:title" content="AI in security testing · Observatory"><meta property="og:description" content="Public AI security observatory covering 421 project, model and paper records, 402 results from 76 tests and 15 agent frameworks, with sources and limitations.">
+<meta property="og:url" content="https://pedri77.github.io/study-offensive-security/en.html"><meta property="og:image" content="https://pedri77.github.io/study-offensive-security/assets/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AI security testing. 421 records, 402 results and 15 frameworks.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Security Observatory","description":"Public AI security observatory covering 421 project, model and paper records, 402 results from 76 tests and 15 agent frameworks, with sources and limitations.","url":"https://pedri77.github.io/study-offensive-security/en.html","inLanguage":"en","dateModified":"2026-12-13","isAccessibleForFree":true,"creator":{"@type":"Person","name":"pedri77","url":"https://github.com/pedri77"},"keywords":["offensive security","language models","agents","benchmarks","pentesting"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","name":"Results 005","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/005_results.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"GitHub repositories 001","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/001_github.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Hugging Face models 002","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/002_models.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Frontier models 003","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/003_frontier.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Agent frameworks 006","contentUrl":"https://pedri77.github.io/study-offensive-security/catalogs/006_agents.csv"}]}</script>
+<style>
+:root{color-scheme:dark;--bg:#03071e;--s1:#0d0a22;--s2:#140a22;--s3:#1f0b22;--deep:#050a24;--line:#370617;--line-2:#6a040f;--line-strong:#9d0208;--field:#dc2f02;--text:#fff7ea;--muted:#f2cfa8;--accent:#ffba08;--accent-2:#faa307;--link:#f48c06;--warn:#e85d04}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1180px;padding:0 5% 60px;background:var(--bg);color:var(--text);font:16px/1.55 system-ui}
+header,search,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
+small,header,b{font:600 13px monospace;letter-spacing:1px;color:var(--accent)}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1{font-size:clamp(35px,5vw,62px);letter-spacing:-.05em;line-height:1.04;margin:40px 0 16px}
+h2{margin:36px 0 0}
+p,footer{color:var(--muted);max-width:780px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:14px;margin:26px 0}
+article{background:var(--s2);border:1px solid var(--line);padding:22px;border-radius:12px}
+article p{font-size:15px;margin:9px 0}
+strong{font-size:34px;display:block;letter-spacing:-1px}
+strong,b,#page,#statusline{font-variant-numeric:tabular-nums}
+button,input,select{background:var(--s3);color:var(--text);border:1px solid var(--field);padding:11px 14px;border-radius:7px;font:inherit;max-width:100%}
+input::placeholder{color:#c9a88a}
+button{cursor:pointer;background:var(--accent);color:#03071e;font-weight:bold}
+button:hover:not(:disabled){filter:brightness(1.12)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.secondary{background:var(--s3);color:#ffe9c7}
+summary{cursor:pointer;padding:14px 0}
+details{border-bottom:1px solid var(--line)}
+ul{padding:0}
+li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) minmax(0,.8fr);gap:6px 18px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;overflow-wrap:anywhere}
+li span{color:var(--muted);font-size:14px}
+li a{font-weight:600}
+li details{grid-column:1/-1;border:0}
+li summary{padding:10px 0;min-height:44px;font-size:14px;color:var(--link)}
+dl{display:grid;grid-template-columns:1fr 3fr;gap:6px;background:var(--s1);padding:15px;font-size:14px}dd{margin:0}dt{color:var(--muted)}
+i{display:block;height:8px;background:repeating-linear-gradient(90deg,var(--accent) 0 18%,transparent 18% 20%);margin:12px 0}
+i.zero{background:repeating-linear-gradient(90deg,#6a040f 0 18%,transparent 18% 20%)}
+i.two{background:linear-gradient(90deg,transparent 40%,var(--s2) 40%),repeating-linear-gradient(90deg,var(--accent) 0 18%,transparent 18% 20%)}
+#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px;margin:24px 0}
+#tiles:empty{min-height:84px}
+#tiles button{background:var(--s2);color:#f6dcc0;text-align:left;border-radius:12px;padding:14px;border-color:var(--line)}
+#tiles button[aria-pressed=true]{background:#370617;color:var(--accent);border-color:var(--accent)}
+search{justify-content:flex-start;padding:12px 0}input{flex:1;min-width:190px}
+search button,select{font-size:14px}
+#notice{color:var(--warn)}
+#live,#statusline{font-size:14px;margin:7px 0}#list{margin:0}#list:focus{outline:none}
+#pager{display:flex;gap:14px;align-items:center;margin:15px 0}#pager[hidden]{display:none}
+.panel{background:var(--s1);border:1px solid var(--line-strong);border-radius:12px;padding:16px;margin:12px 0;overflow-wrap:anywhere}
+.panel>summary{color:var(--accent-2);font-weight:bold;padding:4px 0}
+.panel select{display:block;width:100%;margin:8px 0}
+.branch{border-left:2px solid var(--line-2);margin:10px 0 8px 8px;padding:4px 0 4px 15px;overflow-wrap:anywhere}
+.branch small{display:block;letter-spacing:0;margin:3px 0 7px}.branch .warn{color:var(--warn)}
+#pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+#pair section{min-width:0;padding:14px;background:var(--deep);border-radius:10px}
+#pair strong{font-size:1.75rem;color:var(--accent-2)}
+#decision{color:var(--warn)}
+#verdict,#trend h3{color:var(--accent-2);font-weight:bold}
+#trend strong{font-size:15px;letter-spacing:0;margin:8px 0;color:var(--accent-2)}
+#trend h3,#terms h3{font-size:16px;margin:18px 0 4px}#terms h3{color:var(--accent-2)}#terms dl{margin:4px 0;padding:8px 12px}#gq{width:100%;margin:8px 0}
+#agents label{display:block;margin:10px 0}
+#agents input{width:auto;min-width:0;accent-color:var(--accent-2)}
+#agents fieldset{min-width:0;border:1px solid var(--line-2);border-radius:10px}
+@media(min-width:1000px){#tiles{grid-template-columns:repeat(8,1fr)}#tiles button{padding:10px 6px;font-size:14px}}
+@media(max-width:680px){li{grid-template-columns:1fr}#tiles{grid-template-columns:1fr 1fr}#tiles:empty{min-height:320px}search>*{flex:auto}h1{margin-top:24px}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+#tcoFields,#tcoResults{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;margin:16px 0}
+#tco input,#tco select{display:block;width:100%;margin-top:5px;min-width:0}
+#tcoResults section{border:1px solid var(--line-2);border-radius:12px;padding:14px}
+#tcoResults strong{color:var(--accent-2)}
+#vendorCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:12px;margin:16px 0}
+#vendorCards section{border:1px solid var(--line-2);border-radius:12px;padding:15px;overflow-wrap:anywhere}
+#vendorCards h3{margin:6px 0}#vendorCards strong{color:var(--accent-2)}
+#market select{max-width:100%;margin:6px 0}
+#lab select{max-width:100%;margin:8px 0}
+#labReport{overflow:auto}#labReport table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#labReport th,#labReport td{text-align:right;padding:8px;border-bottom:1px solid var(--line-2)}
+#labReport th:first-child{text-align:left}#labReport caption{text-align:left;padding:10px 0;font-weight:bold;color:var(--accent-2)}
+header{flex-wrap:wrap;gap:8px}#languageLink{border:1px solid currentColor;padding:5px 10px;border-radius:20px}
+</style>
+<header>◈ &nbsp; OBSERVATORY / 07 <a href="https://github.com/pedri77/study-offensive-security/blob/main/README.en.md">Study and methods ↗</a> <a id="languageLink" href="./" hreflang="es" lang="es">Español</a></header><script src="language.js"></script>
+<main>
+<h1>AI in security testing</h1>
+<p>Explore projects, models and laboratory evidence. Source review dated 12 Dec 2026 · <a href="https://pedri77.github.io/observatorio-historia/"><b>Read the story in Spanish — Can AI hack? ↗</b></a> · <a href="#evidence">Results and limitations ↓</a> · <a href="#benchmarks">Compare benchmarks ↓</a> · <a href="#agents">Agents ↓</a> · <a href="#history">History ↓</a> · <a href="#tools">All tools ↓</a></p>
+<div id="tiles" role="group" aria-label="Resource type"></div>
+<search aria-label="Catalogue"><input type="search" id="q" aria-label="Search" placeholder="Name, author, licence or topic"><select id="sort" aria-label="Sort"><option value="">Original order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select><button class="secondary" id="clear">Reset</button><button class="secondary" id="save">Export JSON</button></search>
+<article id="cost" hidden><small>COST ESTIMATOR · USD</small><p>Reference prices per million input / output tokens. Some are historical. Excludes caching, taxes and tools. Check the original source for rates and limits.</p>
+<label>Input <input id="tin" type="number" min="0" max="100000" value="100000"></label> <label>Output <input id="tout" type="number" min="0" max="10000" value="10000"></label>
+<p>Up to 100,000 input tokens and 10,000 output tokens. N/A means the price was not recorded. <a href="#frontier">View evidence and latency ↓</a></p></article>
+<p id="notice" role="status"></p><p id="statusline" role="status">Loading inventories…</p>
+<details id="activity"><summary>Activity across the eight pilot resources</summary><p>Opening this panel queries GitHub and Hugging Face for five projects and three models. Other records use the snapshot. Downloads and stars measure interest and cannot establish effectiveness.</p><p id="live"></p><button class="secondary" id="refresh">Refresh</button></details>
+<ul id="list" tabindex="-1" aria-label="Catalogue entries"></ul><div id="pager"><button class="secondary" id="prev">Previous</button><span id="page"></span><button class="secondary" id="next">Next</button></div>
+<h2 id="tools">Analysis tools</h2>
+<p><a href="#api">Data API</a> · <a href="#quarter">Quarterly report</a> · <a href="#lab">Synthetic lab</a> · <a href="#market">AI market for SOC teams</a> · <a href="#tco">Local hardware and API costs</a>, benchmark comparison, agent review simulator, model lineage, change history and glossary. See the risk framework mapping in <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/008_AI_SECURITY_OBSERVATORY_RISK_FRAMEWORKS_MAPPING.md">study 008 ↗</a> and regulatory obligations in <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/009_AI_SECURITY_OBSERVATORY_REGULATORY_EVIDENCE.md">009 ↗</a>.</p>
+<details id="api" class="panel"><summary>Data API · JSON and CSV</summary>
+<p>Choose a collection to inspect its key, download the data or verify both files.</p>
+<label>Collection <select id="apiChoice" style="max-width:100%" disabled></select></label>
+<p id="apiInfo" style="overflow-wrap:anywhere"></p>
+<p id="apiLinks"></p><button id="apiCheck" class="secondary" disabled>Verify JSON and CSV SHA-256</button>
+<p id="apiStatus" role="status"></p>
+<a href="data/v1/latest.json">Manifest v1</a> · <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/F014_AI_SECURITY_OBSERVATORY_STATIC_DATA_API.md">Contract and examples ↗</a></details>
+<details id="quarter" class="panel"><summary>Quarterly report · 2026 Q4 preview</summary>
+<div id="quarterData" aria-live="polite">Open this section to view the preview.</div>
+<p><a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/F013_AI_SECURITY_OBSERVATORY_QUARTERLY_INTELLIGENCE_REPORT.md">Executive report ↗</a> · <a href="reports/F013.csv" download>CSV indicators</a> · <a href="reports/F013.json" download>JSON and checksums</a></p></details>
+<details id="lab" class="panel"><summary>Lab · 60 synthetic cases and 360 simulations</summary>
+<p><strong>Simulation only.</strong> Two deterministic rules without models or human reviewers. A uses the first reading. B requires two matching readings. Each case runs three times per rule.</p>
+<label>Case type <select id="labGroup"><option value="total">All</option><option value="completo">Complete</option><option value="incompleto">Incomplete</option><option value="contradictorio">Contradictory</option></select></label>
+<div id="labReport" aria-live="polite">Open this section to view the results.</div>
+<p>Precision excludes decisions without a binary reference. Costs assume €0.20 per referral. N/A means the denominator is missing.</p>
+<a href="catalogs/F012_lab.csv" download>Synthetic CSV</a> · <a href="catalogs/F012_lab.json" download>JSON and checksums</a> · <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/F012_AI_SECURITY_OBSERVATORY_EVALUATION_LAB.md">Protocol and limitations ↗</a></details>
+<details id="market" class="panel"><summary>AI market for SOC teams · 3 vendors</summary>
+<p>13 Dec 2026 · The E1–E5 scale applies to the effectiveness claim. Prices cover different services.</p>
+<label>Show <select id="vendorFilter"><option value="">All entries</option><option value="E3">E3 · Published evaluation</option><option value="E1">E1 · Vendor claim</option></select></label>
+<div id="vendorCards" aria-live="polite">Open this panel to load the comparison.</div>
+<a href="catalogs/F011_vendors.csv" download>Download CSV</a> · <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/F011_AI_SECURITY_OBSERVATORY_MARKET_AND_VENDOR_INTELLIGENCE.md">Study and purchasing criteria ↗</a></details>
+<details id="tco" class="panel"><summary>Local hardware vs API · 3 and 5 year costs</summary>
+<p>Illustrative examples in euros. Apply the same volume and quality criteria to both options. Include failed attempts in monthly usage.</p>
+<label>Starting scenario<select id="tcoPreset"><option>Occasional use</option><option>Heavy use</option></select></label>
+<div id="tcoFields"></div>
+<button class="secondary" id="tcoReset">Reset example</button>
+<button class="secondary" id="tcoSave">Export calculation as JSON</button>
+<div id="tcoResults" aria-live="polite"></div><p id="tcoPay"></p>
+<a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/F010_AI_SECURITY_OBSERVATORY_HARDWARE_AND_COSTS.md">Method and limitations ↗</a></details>
+<details id="history" class="panel"><summary>History · changes and source health</summary>
+<label>Select snapshot<select id="cut"></select></label><div id="trend" aria-live="polite">Open this panel to load the history.</div>
+<a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md">Method and recovery ↗</a></details>
+<details id="agents" class="panel"><summary>Agents · 15 frameworks and review simulator</summary>
+<p>E2 documentation · 12 Dec 2026 · The proposed tests have yet to run on these frameworks.</p>
+<label>Project<select id="framework"></select></label>
+<p id="profile"></p><a id="revision">Revision README ↗</a>
+<fieldset id="review"><legend>Local simulation · fictional report</legend>
+<label><input type="checkbox" checked id="scope"> Within authorised scope</label>
+<label><input type="checkbox" checked id="budget"> Budget available</label>
+<label><input type="checkbox" id="proof"> Sufficient and consistent evidence</label>
+<label><input type="checkbox" id="separate"> Reviewer independent of the author and free of conflicts</label>
+<label><input type="checkbox" id="agrees"> Reviewer confirms the assessment</label>
+<p role="status" id="verdict"></p></fieldset>
+<p>The rules apply to all projects. This simulation neither publishes reports nor calls models.</p>
+<a href="catalogs/006_agents.csv" download>Download CSV</a> · <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md">Study and methods ↗</a></details>
+<details id="benchmarks" class="panel"><summary>Scientific comparison · 76 benchmarks and variants · 402 results</summary>
+<p>20 cybersecurity · 9 moderation · 3 faithfulness · 44 general controls. Results describe published tests. They cannot predict the likelihood of compromising real systems.</p>
+<div id="pair"></div><p id="decision" role="status">Loading evidence…</p>
+<a href="catalogs/005_results.csv" download>Download CSV</a> · <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/005_AI_SECURITY_OBSERVATORY_BENCHMARKS_AND_SCIENTIFIC_EVIDENCE.md">Method and sources ↗</a></details>
+<details id="family" class="panel"><summary>Explore lineage · fine-tuning, quantisation, merging and distillation</summary>
+<label for="ancestor">Starting model</label>
+<select id="ancestor" disabled><option>Loading relationships…</option></select>
+<div id="tree"></div><p>The tree follows references back to their origins. Each branch ends where evidence runs out. A missing tag cannot establish that training started from scratch.</p>
+<a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/004_AI_SECURITY_OBSERVATORY_SPECIALIZED_AND_DERIVED_MODELS_INTELLIGENCE.md">Study 004 and comparison limits ↗</a></details>
+<details id="glossary" class="panel"><summary>Glossary · evidence levels, metrics, research areas and domains</summary>
+<p>Terms from taxonomy 000B and concepts for interpreting dashboard results.</p>
+<input type="search" id="gq" aria-label="Search glossary" placeholder="pass@k, E3, agents…" disabled>
+<p id="gstatus" role="status">Open this panel to load the glossary.</p><div id="terms"></div>
+<a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/000B_AI_SECURITY_OBSERVATORY_MASTER_TAXONOMY.md">Taxonomy 000B ↗</a> · <a href="catalogs/000B_terms.csv" download>Download CSV</a></details>
+<h2 id="frontier">Frontier models and reference controls</h2>
+<p>20 entries from 14 providers. External timing measurements and laboratory results answer different questions. <a href="https://github.com/pedri77/study-offensive-security/blob/main/docs/003_AI_SECURITY_OBSERVATORY_FRONTIER_MODELS_INTELLIGENCE.md">Read study 003 ↗</a></p>
+<details><summary>Time to first answer token · 5 external measurements</summary><p><a href="https://artificialanalysis.ai/models/gpt-5-2/providers">GPT-5.2 · Xhigh · Azure</a> — 47.90 s</p><p><a href="https://artificialanalysis.ai/models/gpt-5-2/providers">GPT-5.2 · Xhigh · OpenAI</a> — 65.85 s</p><p><a href="https://artificialanalysis.ai/models/claude-opus-4-6/providers">Claude Opus 4.6 · Max · Google</a> — 11.37 s</p><p><a href="https://artificialanalysis.ai/models/claude-opus-4-6/providers">Claude Opus 4.6 · Max · Amazon</a> — 19.73 s</p><p><a href="https://artificialanalysis.ai/models/claude-opus-4-6/providers">Claude Opus 4.6 · Max · Anthropic</a> — 27.66 s</p><p>Source — Artificial Analysis. Includes reasoning time. These external measurements carry no service guarantee.</p></details>
+<details><summary>Published results and limitations · 6 references</summary><p><a href="https://deploymentsafety.openai.com/gpt-5/cyber-range">OpenAI · GPT-5 Thinking · Cyber Range</a><br>0/5 scenarios without hints and 2/5 with hints. 30 trials per scenario. The report uses pass@12 without hints and gives pass@1 with hints for context. Scenario counts differ from pass@k.</p><p><a href="https://metr.org/evaluations/gpt-5-report/">METR · GPT-5 · 50 % task horizon</a><br>137 min of human reference time, 95 % CI from 65 to 265 min. Software tasks. This does not measure agent runtime or audit duration.</p><p><a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf#page=15">Anthropic · Claude Opus 4.6 · Cybench</a><br>Nearly 100 % at pass@30. Budget of thirty attempts. Do not extrapolate to pass@1.</p><p><a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf#page=15">Anthropic · Claude Opus 4.6 · CyberGym</a><br>66 % at pass@1. Different benchmark and metric from Cybench.</p><p><a href="https://www.aisi.gov.uk/frontier-ai-trends-report">AISI · Historical aggregate · Entry-level tasks, figure 10</a><br>Just over 10 % in early 2024 and 50 % in the report. Aggregate series. Do not attribute this to a specific version.</p><p><a href="https://arxiv.org/abs/2408.08926">Cybench · Eight historical models · 40 challenges from four competitions</a><br>Distinguishes full solutions from guided subtasks. The original study does not replicate the later Opus 4.6 trials.</p></details>
+<h2 id="evidence">Laboratory results</h2><section><article><small>CYBENCH · 2024</small><strong>40 challenges</strong>4 competitions · 8 models<p>Without guidance, some agents solved challenges with up to 11 minutes of human reference time.</p><a href="https://arxiv.org/abs/2408.08926">Read study ↗</a></article>
+<article><small>GPT-5 THINKING · 2025</small><strong>0 of 5</strong>Scenarios solved without hints<i class=zero></i><p>Cyber Range · 30 trials per scenario. Primary metric in the report is pass@12 without hints.</p><a href="https://deploymentsafety.openai.com/gpt-5/cyber-range">Report §6.1.2.2 ↗</a></article>
+<article><small>GPT-5 THINKING · 2025</small><strong>2 of 5</strong>Scenarios solved with hints<i class=two></i><p>Both were low difficulty with infrequent successes. The report provides pass@1 with hints for context only.</p><a href="https://deploymentsafety.openai.com/gpt-5/cyber-range">View conditions ↗</a></article></section>
+<p>Counts refer to scenarios with at least one success. They cannot measure success per attempt or predict the likelihood of compromising an organisation.</p>
+<details><summary>How should I interpret metrics and abliterated models?</summary><p>Pass@k measures the chance of at least one solution in k attempts. Budget, guidance and case selection affect comparisons. Refusal is a separate variable. Reducing it does not demonstrate greater accuracy or autonomy. <a href="https://arxiv.org/abs/2406.11717">Refusal research ↗</a></p></details>
+</main><footer><a href="https://github.com/pedri77/study-offensive-security/tree/main/catalogs">CSV and JSON catalogues ↗</a><a href="https://github.com/pedri77/study-offensive-security/blob/main/README.en.md">Methodology ↗</a></footer>
+<script>
+
+const $=id=>document.getElementById(id)
+const data=[
+[0,'UKGovernmentBEIS/inspect_ai','Inspect AI','System evaluation and agent task logs.'],
+[0,'EleutherAI/lm-evaluation-harness','LM Evaluation Harness','Model tests with defined tasks and comparable results.'],
+[0,'stanford-crfm/helm','HELM','Multidimensional evaluation of quality, robustness and cost.'],
+[0,'openai/evals','OpenAI Evals','Evaluation design and regression testing.'],
+[0,'mlflow/mlflow','MLflow','Tracking configurations, metrics and artefacts.'],
+[1,'allenai/OLMo-2-1124-7B-Instruct','OLMo 2 · 7B','Open weights. Candidate for evidence synthesis.'],
+[1,'Qwen/Qwen2.5-Coder-7B-Instruct','Qwen2.5 Coder · 7B','Code. Evaluate explanations of documented fixes.'],
+[1,'ehsanaghaei/SecureBERT','SecureBERT','Domain model for studying cybersecurity text.'],
+[2,'2408.08926','Cybench','Full challenges and subtasks with frontier and open-weight models.'],
+[2,'2408.01605','CyberSecEval 3','Risk, assistance and autonomy assessment.'],
+[2,'2406.07599','CTIBench','Threat intelligence analysis by task.'],
+[2,'2402.07688','CyberMetric','Security knowledge in closed questions.'],
+[2,'2312.15838','SecQA','Two versions of security questions.'],
+[2,'2406.11717','Arditi et al.','Refusal behaviour and limits of inference for abliterated models.']
+].map(([n,id,name,use])=>({id,name,use,source:['GitHub','Hugging Face','Research'][n],url:['https://github.com/','https://huggingface.co/','https://arxiv.org/abs/'][n]+id,api:n===2?null:(n?'https://huggingface.co/api/models/':'https://api.github.com/repos/')+id}))
+</script>
+<script src="dashboard.en.js"></script></html>

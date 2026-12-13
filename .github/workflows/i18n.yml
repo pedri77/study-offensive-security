@@ -1,0 +1,15 @@
+name: F015 ES EN
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 scripts/i18n.py --check
+      - run: node tests/F015/check.cjs
+      - run: node tests/dashboard/check.cjs

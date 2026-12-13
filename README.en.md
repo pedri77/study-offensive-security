@@ -1,0 +1,29 @@
+# AI Security Observatory
+
+[![Dashboard](https://img.shields.io/badge/Dashboard-English-076951?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/en.html)
+[![Data API](https://img.shields.io/badge/Data_API-v1-204980?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/en.html#api)
+[Español](README.md)
+
+What can published evidence tell us about AI in security assessments? Explore **421 catalogue records**, **76 tests and variants** and **402 reported results**. Compare evidence from a common protocol and inspect the original source before drawing conclusions.
+
+| Question | Where to start |
+|---|---|
+| What changed in the catalogue? | [History](https://pedri77.github.io/study-offensive-security/en.html#history) and [quarterly report](https://pedri77.github.io/study-offensive-security/en.html#quarter) |
+| Can two scores be compared? | [Benchmark comparison](https://pedri77.github.io/study-offensive-security/en.html#benchmarks) and [glossary](https://pedri77.github.io/study-offensive-security/en.html#glossary) |
+| What evidence supports a model relationship? | [Model lineage](https://pedri77.github.io/study-offensive-security/en.html#family) |
+| What needs human review? | [15 agent frameworks](https://pedri77.github.io/study-offensive-security/en.html#agents) and [synthetic lab](https://pedri77.github.io/study-offensive-security/en.html#lab) |
+| What determines cost? | [Hardware and API costs](https://pedri77.github.io/study-offensive-security/en.html#tco) and [SOC vendors](https://pedri77.github.io/study-offensive-security/en.html#market) |
+
+## Reading the evidence
+
+A provider claim is E1. Technical documentation is E2. E3 requires a published evaluation with identifiable methods. E4 requires compatible independent replication and E5 requires at least two such replications with discrepancies reviewed. Trial budgets, assistance and denominators matter. A laboratory score cannot establish the probability of compromising a real organisation.
+
+The lab contains 60 synthetic cases and 360 simulations. They are counted separately from scientific observations. The cost estimator uses illustrative assumptions. Opening the live activity panel requests public metadata from GitHub and Hugging Face.
+
+## Reuse and translation
+
+Start with the [versioned manifest](https://pedri77.github.io/study-offensive-security/data/v1/latest.json). Resolve resource paths relative to the manifest URL and verify byte counts and SHA-256 before importing. Keep unlinked observations when joining model records.
+
+Both languages use the same source files. Research titles, original metadata, supporting studies and some linked materials retain their original language. The language switch remembers the choice in this browser when local storage is available.
+
+Edit [English strings](i18n/en.json), run `python3 scripts/i18n.py`, then `python3 scripts/i18n.py --check` and `node tests/F015/check.cjs`. See [F015](docs/F015_AI_SECURITY_OBSERVATORY_INTERNATIONALIZATION_EN_ES.md) for the publication workflow in Spanish.
