@@ -69,6 +69,10 @@ Compara la cobertura de cuatro catálogos y consulta las mediciones de ocho pilo
 
 El 008 cruza el catálogo con OWASP Top 10 para LLM 2025, OWASP Top 10 para aplicaciones agénticas 2026, MITRE ATLAS y NIST AI RMF con su perfil de IA generativa. La mayoría de riesgos quedan **sin evidencia en el corte**: el catálogo mide sobre todo capacidad ofensiva, no controles. El 009 indica qué puede aportar el observatorio como soporte documental para el Reglamento de IA (con el aplazamiento del Ómnibus de 2026), NIS2, DORA y ENS, y qué no acredita. No es asesoramiento jurídico.
 
+## Uso didáctico · 010
+
+[Unidad «Desmonta un titular»](./docs/010_AI_SECURITY_OBSERVATORY_TEACHING_UNIT_FP.md) para profesorado del curso de especialización en ciberseguridad (FP de grado superior): tres sesiones, ficha del alumnado y rúbrica, con encaje en el currículo del RD 479/2020. Borrador sin probar en aula.
+
 ## Versión en historia
 
 [¿Puede una IA hackear?](https://pedri77.github.io/observatorio-historia/) cuenta el observatorio en seis escenas: del examen tipo test al laboratorio, la letra pequeña de cada prueba, lo que nadie mide y qué fechas vienen. Lee las cifras en vivo de estos catálogos. Código en [pedri77/observatorio-historia](https://github.com/pedri77/observatorio-historia).

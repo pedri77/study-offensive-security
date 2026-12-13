@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-13 · Unidad didáctica para FP
+
+- 010: borrador de la unidad «Desmonta un titular» para el curso de especialización en ciberseguridad, con resultados de aprendizaje del RD 479/2020 copiados del BOE.
+
 ## 2026-12-12 · Enlaces de ATLAS
 
 - 008: las técnicas de MITRE ATLAS enlazan a su línea del YAML oficial de atlas-data 2026.11, fijado por commit, en lugar de atlas.mitre.org (404 sin JavaScript).
