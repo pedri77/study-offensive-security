@@ -1,0 +1,36 @@
+period,cut,commit,scope,metric,unit,value
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,GitHub,records,124
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,Modelos HF,records,128
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,Datasets,records,33
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,Spaces,records,37
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,Artículos,records,54
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,Modelos frontera,records,20
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,inventory,Especializados,records,25
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,summary,records,records,421
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,summary,tests,tests,76
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,summary,observations,observations,402
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,summary,knownN,tests,14
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,summary,providers,providers,14
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,summary,frameworks,frameworks,15
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Ciberseguridad,tests,20
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Ciberseguridad,observations,147
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Control general,tests,44
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Control general,observations,213
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Fidelidad,tests,3
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Fidelidad,observations,6
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Moderación,tests,9
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,area,Moderación,observations,36
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,levels,E3,tests,76
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,vendors,E1,offers,2
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,vendors,E3,offers,1
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,change,001_github,difference,21
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,change,002_models,difference,0
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,change,005_benchmarks,difference,12
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,change,results,difference,99
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,change,006_agents,difference,0
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,SYNTHETIC_ONLY,cases,cases,60
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,SYNTHETIC_ONLY,runs,runs,360
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,SYNTHETIC_ONLY,A,unsupported,117
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,SYNTHETIC_ONLY,A,escalated,8
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,SYNTHETIC_ONLY,B,unsupported,13
+2026-T4,2026-12-13,9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e,SYNTHETIC_ONLY,B,escalated,128

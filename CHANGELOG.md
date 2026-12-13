@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-13 · Informe trimestral
+
+- [F013](./docs/F013_AI_SECURITY_OBSERVATORY_QUARTERLY_INTELLIGENCE_REPORT.md) incorpora el avance de 2026 T4, datos con huellas, generación programada de cierres y verificación de reproducibilidad.
+
 ## 2026-12-13 · Laboratorio sintético
 
 - [F012](./docs/F012_AI_SECURITY_OBSERVATORY_EVALUATION_LAB.md) añade un ensayo reproducible, validación de agregados y un panel de revisión. Cero llamadas a modelos. Los 360 registros simulados se contabilizan aparte.

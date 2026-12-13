@@ -57,6 +57,12 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 [Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
 
+## Informe trimestral · F013
+
+[Leer el avance de 2026 T4](docs/F013_AI_SECURITY_OBSERVATORY_QUARTERLY_INTELLIGENCE_REPORT.md) · [Panel ejecutivo](https://pedri77.github.io/study-offensive-security/#quarter) · [Indicadores CSV](reports/F013.csv) · [JSON con huellas](reports/F013.json)
+
+Corte congelado del 13 de diciembre. El informe separa cobertura, evidencia comercial y simulaciones. Los cierres automáticos se conservan como artefactos para revisión editorial.
+
 ## Laboratorio de evaluación · F012
 
 [Comparar reglas de revisión](https://pedri77.github.io/study-offensive-security/#lab) · [Protocolo](docs/F012_AI_SECURITY_OBSERVATORY_EVALUATION_LAB.md) · [CSV](catalogs/F012_lab.csv) · [JSON](catalogs/F012_lab.json)

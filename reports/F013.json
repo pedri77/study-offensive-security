@@ -1,0 +1,104 @@
+{
+  "period": "2026-T4",
+  "day": "2026-12-13",
+  "status": "Avance provisional",
+  "commit": "9e5f3b7e161b9f8f0bcfc9666cefb60a6ef3df1e",
+  "sha256": {
+    "catalogs/001_github.json": "3a4c25e50787a8f718b3f9eb9709299b4f1a29ddfe157cd8fff20aaf0def7a4e",
+    "catalogs/002_models.json": "fbb31de0981f2e33abfc2c7e5dbbf7f962d03e803fc8b5ec81c0f493839bd34d",
+    "catalogs/002_datasets.json": "b1cba767694a354109f1d8c37bb4eac42656957b77ef7568d589b429f3fe01d7",
+    "catalogs/002_spaces.json": "08e6d03b009d40ea62025c0632474ebaf82717de9129574ddcdde1bf314de6d0",
+    "catalogs/002_papers.json": "810b7eb3d3fa449d6b548a387cd58549f47e19877fc7a1b75d131809e831b1b8",
+    "catalogs/003_frontier.json": "863683cbea4493941ce4dbf2fb159c4c61510e9d2866f8080d2d4f01638aaa5f",
+    "catalogs/004_models.json": "c691ab06a32e64889c7df2456f8045a2e115678efefb426c6bdc370c3b352021",
+    "catalogs/005_benchmarks.json": "54fa799f624d946b9201692c0eb50ae5ca0369d7e890714d6c56dfd35bf9110c",
+    "catalogs/006_agents.json": "081bcf6bf90ec44ce8947ccbb088ce1ac85c197828d6ef619fb6e097556da2e2",
+    "catalogs/F011_vendors.json": "5bc51a93ba23d55182c9307150d308274090a060e488e3c0f7f74c7b59bd9109",
+    "catalogs/F012_lab.json": "a3e8652435457384890c01fbdd291e32bb22e94fcccd8dc214cecc4f82af21b6",
+    "history/index.json": "41da8a7d879badaf5aa6446635fb9bcb353d48b2dde024b4f2dc2697fdd04f6a"
+  },
+  "inventory": {
+    "GitHub": 124,
+    "Modelos HF": 128,
+    "Datasets": 33,
+    "Spaces": 37,
+    "Artículos": 54,
+    "Modelos frontera": 20,
+    "Especializados": 25
+  },
+  "records": 421,
+  "tests": 76,
+  "observations": 402,
+  "areas": {
+    "Ciberseguridad": [
+      20,
+      147
+    ],
+    "Control general": [
+      44,
+      213
+    ],
+    "Fidelidad": [
+      3,
+      6
+    ],
+    "Moderación": [
+      9,
+      36
+    ]
+  },
+  "levels": {
+    "E3": 76
+  },
+  "knownN": 14,
+  "providers": 14,
+  "frameworks": 15,
+  "vendors": {
+    "E3": 1,
+    "E1": 2
+  },
+  "baseline": "2026-12-12",
+  "baselineDay": "2026-12-12",
+  "comparison": {
+    "001_github": [
+      103,
+      124,
+      21
+    ],
+    "002_models": [
+      128,
+      128,
+      0
+    ],
+    "005_benchmarks": [
+      64,
+      76,
+      12
+    ],
+    "results": [
+      303,
+      402,
+      99
+    ],
+    "006_agents": [
+      15,
+      15,
+      0
+    ]
+  },
+  "simulation": {
+    "kind": "SYNTHETIC_ONLY",
+    "cases": 60,
+    "runs": 360,
+    "arms": {
+      "A": [
+        117,
+        8
+      ],
+      "B": [
+        13,
+        128
+      ]
+    }
+  }
+}

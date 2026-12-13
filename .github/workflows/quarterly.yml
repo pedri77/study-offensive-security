@@ -1,0 +1,35 @@
+name: F013 informe trimestral
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '25 7 1 1,4,7,10 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -B scripts/quarterly.py check
+      - run: python3 -B tests/F013/check.py
+      - run: node --check quarterly.js
+      - run: node tests/dashboard/check.cjs
+      - name: Generar cierre para revisión
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 -B scripts/quarterly.py close
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        with:
+          name: F013-cierre-${{ github.run_id }}
+          if-no-files-found: error
+          path: |
+            docs/F013_AI_SECURITY_OBSERVATORY_QUARTERLY_INTELLIGENCE_REPORT.md
+            reports/F013.csv
+            reports/F013.json
