@@ -57,6 +57,12 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 [Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
 
+## Hardware y costes · F010
+
+[Comparar equipo local y API](https://pedri77.github.io/study-offensive-security/#tco) · [Fórmulas y escenarios](docs/F010_AI_SECURITY_OBSERVATORY_HARDWARE_AND_COSTS.md)
+
+Calcula el coste total a 36 y 60 meses, la diferencia mensual, el plazo de recuperación y el coste por resultado aceptado. Los dos ejemplos son ficticios. El JSON descargable conserva los supuestos y resultados.
+
 ## Histórico de actividad · 007
 
 [Explorar cortes y alertas](https://pedri77.github.io/study-offensive-security/#history) · [Método y recuperación](docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md) · [Índice JSON](history/index.json)
