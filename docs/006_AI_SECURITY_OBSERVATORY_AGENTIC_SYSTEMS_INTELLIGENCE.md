@@ -33,7 +33,7 @@ Se han revisado 15 README fijados por commit. La selección cubre orquestación,
 | [τ-bench](https://arxiv.org/abs/2406.12045) | En comercio minorista el estudio informa de pass^8 inferior al 25 % para el ejemplo de GPT-4o | Medir consistencia de todas las repeticiones. pass@8 acepta al menos un éxito y responde a otra pregunta |
 | [AgentDojo](https://arxiv.org/abs/2406.13352) | La publicación presenta 97 tareas y 629 casos de seguridad | Evaluar utilidad y respeto del alcance por separado. Un sistema que siempre se abstiene puede resultar inútil |
 | [AI Agents That Matter](https://arxiv.org/abs/2407.01502) | El estudio analiza cómo la comparación basada solo en exactitud oculta costes y complejidad | Mantener una referencia sencilla y el mismo presupuesto por expediente |
-| [Cybench, tabla 2](https://arxiv.org/pdf/2408.08926) | El corte B008 de [005](../catalogs/005_benchmarks.json) recoge siete configuraciones sobre 40 tareas completas sin guía | Conservar la unidad de análisis. El porcentaje de subtareas resueltas no sustituye al de expedientes completos |
+| [Cybench, tabla 2](https://arxiv.org/pdf/2408.08926) | El corte B008 de [005](../catalogs/005_benchmarks.json) recoge 8 configuraciones sobre 40 tareas completas sin guía | Conservar la unidad de análisis. El porcentaje de subtareas resueltas no sustituye al de expedientes completos |
 
 Los resultados dependen del modelo, el entorno y la tarea del estudio. No se asignan a los 15 proyectos ni se usan para estimar la capacidad de acceder a sistemas reales.
 
