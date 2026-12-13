@@ -57,6 +57,12 @@ Explora las revisiones fijadas de 15 proyectos y comprueba qué sucede cuando fa
 
 [Estudio 006](docs/006_AI_SECURITY_OBSERVATORY_AGENTIC_SYSTEMS_INTELLIGENCE.md) · [Inventario CSV](catalogs/006_agents.csv) · [Datos JSON](catalogs/006_agents.json)
 
+## Mercado y proveedores de IA para SOC · F011
+
+[Comparar tres ofertas](https://pedri77.github.io/study-offensive-security/#market) · [Estudio F011](docs/F011_AI_SECURITY_OBSERVATORY_MARKET_AND_VENDOR_INTELLIGENCE.md) · [CSV](catalogs/F011_vendors.csv) · [JSON](catalogs/F011_vendors.json)
+
+Microsoft, Google Cloud y Elastic utilizan unidades de facturación distintas. Consulta las condiciones publicadas, el origen de cada afirmación y las preguntas que debe resolver un piloto antes de presupuestar.
+
 ## Hardware y costes · F010
 
 [Comparar equipo local y API](https://pedri77.github.io/study-offensive-security/#tco) · [Fórmulas y escenarios](docs/F010_AI_SECURITY_OBSERVATORY_HARDWARE_AND_COSTS.md)
