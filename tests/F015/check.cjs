@@ -9,6 +9,20 @@ assert.deepEqual(dict.terms.map(t=>[t.id,t.group]),terms.map(t=>[t.id,t.group]))
 assert.equal(terms.length,89)
 for(const t of dict.terms)assert(t.label&&t.definition)
 for(const group of ['html','js','display'])for(const [k,v] of Object.entries(dict[group]))assert(k&&v)
+for(const [,file] of es.matchAll(/<script src="([\w.-]+\.js)/g)){
+  for(const [,key] of read(file).matchAll(/'([^'\n]*)'/g)){
+    if(/[áéíóúñÁÉÍÓÚ]|^[A-Z][a-z]+ /.test(key))assert(dict.js[key],file+' missing translation for '+key)
+  }
+}
+for(const [file,fields] of Object.entries({
+  '001_github':['area'],'003_frontier':['summary'],'004_models':['area'],
+  '005_benchmarks':['area','metric','origin','protocol'],'006_agents':['focus','trial'],
+  F011_vendors:['product','deployment','fact','pricing','claim','evidence','unknown','pilot','independent']
+})){
+  for(const row of JSON.parse(read('catalogs/'+file+'.json'))){
+    for(const field of fields)assert(dict.display[row[field]],file+' missing translation for '+row[field])
+  }
+}
 const ld=s=>JSON.parse(s.split('application/ld+json">')[1].split('</script>')[0])
 const base='https://pedri77.github.io/study-offensive-security/'
 const benchmarks=JSON.parse(read('catalogs/005_benchmarks.json'))
@@ -54,6 +68,14 @@ setImmediate(()=>{
   elements.gq.oninput()
   assert(!elements.gstatus.textContent.startsWith('0 '))
   assert.match(elements.statusline.textContent,/421 of 421 entries/)
+  elements.tiles.children[6].onclick()
+  assert.equal(run('filtered.length'),20)
+  elements.clear.onclick()
+  elements.q.value='securebert'
+  elements.q.oninput()
+  assert(run('filtered.some(d=>d.id==="ehsanaghaei/SecureBERT")'))
+  elements.clear.onclick()
+  assert.equal(run('filtered.length'),421)
   console.log('PASS F015 · bilingual metadata, anchors, 421 records, English filters and 97 glossary entries')
 })
 const storage=new Map()
