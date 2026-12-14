@@ -1,6 +1,6 @@
 [English overview](README.en.md) · [Panel en español](https://pedri77.github.io/study-offensive-security/index.html) · [English dashboard](https://pedri77.github.io/study-offensive-security/en.html) · [Internacionalización F015](docs/F015_AI_SECURITY_OBSERVATORY_INTERNATIONALIZATION_EN_ES.md) · [Auditoría F016](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md) · [Calidad de evidencia F016A](docs/F016A_AI_SECURITY_OBSERVATORY_EVIDENCE_QUALITY_AND_DATA_CONSOLIDATION.md)
 
-[Portal unificado](https://pedri77.github.io/study-offensive-security/index.html) · [Búsqueda global](https://pedri77.github.io/study-offensive-security/index.html#globalQuery) · [Consolidación y auditoría F016E](docs/F016E_AI_SECURITY_OBSERVATORY_MASTER_PLATFORM_CONSOLIDATION_AND_EXECUTIVE_PORTAL.md)
+[Portal unificado](https://pedri77.github.io/study-offensive-security/index.html) · [Consolidación y auditoría F016E](docs/F016E_AI_SECURITY_OBSERVATORY_MASTER_PLATFORM_CONSOLIDATION_AND_EXECUTIVE_PORTAL.md)
 
 [Panel de vigencia](https://pedri77.github.io/study-offensive-security/freshness.html) · [Ingesta y revisión F016B](docs/F016B_AI_SECURITY_OBSERVATORY_AUTOMATED_DATA_INGESTION_AND_FRESHNESS.md)
 

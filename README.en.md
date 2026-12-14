@@ -1,6 +1,6 @@
 # AI Security Observatory
 
-[Unified portal](https://pedri77.github.io/study-offensive-security/en.html) · [Global search](https://pedri77.github.io/study-offensive-security/en.html#globalQuery) · [F016E audit in Spanish](docs/F016E_AI_SECURITY_OBSERVATORY_MASTER_PLATFORM_CONSOLIDATION_AND_EXECUTIVE_PORTAL.md)
+[Unified portal](https://pedri77.github.io/study-offensive-security/en.html) · [F016E audit in Spanish](docs/F016E_AI_SECURITY_OBSERVATORY_MASTER_PLATFORM_CONSOLIDATION_AND_EXECUTIVE_PORTAL.md)
 
 [Scientific executive dashboard](https://pedri77.github.io/study-offensive-security/executive.html?lang=en) · [F016D.5 methodology in Spanish](docs/F016D.5_AI_SECURITY_OBSERVATORY_SCIENTIFIC_INTELLIGENCE_EXECUTIVE_DASHBOARD.md)
 
