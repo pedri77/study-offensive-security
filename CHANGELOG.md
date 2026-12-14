@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Red científica
+
+[F016D.2](docs/F016D.2_AI_SECURITY_OBSERVATORY_SCIENTIFIC_KNOWLEDGE_GRAPH_AND_CITATION_INTELLIGENCE.md) permite navegar por 152 citas internas y explorar firmas, instituciones y evaluaciones desde la bibliografía.
+
 ## 2026-12-14 · Bibliografía científica v2
 
 [F016D.1](docs/F016D.1_AI_SECURITY_OBSERVATORY_SCIENTIFIC_EVIDENCE_EXPANSION_AND_METADATA_ENRICHMENT.md) incorpora 486 artículos de ACL Anthology y añade metadatos a las 137 referencias de arXiv. La API v1 permanece intacta.
