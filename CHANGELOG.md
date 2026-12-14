@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Auditoría F016
+
+[Auditoría y ampliación](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md) con inventario reproducible, mediciones en seis vistas y subrayado de enlaces en ES y EN.
+
 ## 2026-12-13 · Español e inglés
 
 - [F015](./docs/F015_AI_SECURITY_OBSERVATORY_INTERNATIONALIZATION_EN_ES.md) añade navegación bilingüe, preferencia local, glosario inglés, metadatos de idioma y controles automáticos de paridad.

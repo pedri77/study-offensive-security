@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[F016 audit and expansion roadmap (Spanish)](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md)
+
 [![Dashboard](https://img.shields.io/badge/Dashboard-English-076951?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/en.html)
 [![Data API](https://img.shields.io/badge/Data_API-v1-204980?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/en.html#api)
 [Español](README.md)

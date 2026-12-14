@@ -1,0 +1,210 @@
+[
+  {
+    "run": 49169399527,
+    "views": [
+      {
+        "lang": "index",
+        "width": 360,
+        "ready": 220,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.9000000000014552,
+        "errors": [],
+        "overflow": false,
+        "findings": [
+          [
+            "link-in-text-block",
+            "serious",
+            11,
+            [
+              "a[href$=\"#api\"]"
+            ]
+          ]
+        ],
+        "incomplete": 0
+      },
+      {
+        "lang": "index",
+        "width": 768,
+        "ready": 133,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.7000000000007276,
+        "errors": [],
+        "overflow": false,
+        "findings": [
+          [
+            "link-in-text-block",
+            "serious",
+            11,
+            [
+              "a[href$=\"#api\"]"
+            ]
+          ]
+        ],
+        "incomplete": 1
+      },
+      {
+        "lang": "index",
+        "width": 1440,
+        "ready": 135,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.7000000000007276,
+        "errors": [],
+        "overflow": false,
+        "findings": [
+          [
+            "link-in-text-block",
+            "serious",
+            11,
+            [
+              "a[href$=\"#api\"]"
+            ]
+          ]
+        ],
+        "incomplete": 0
+      },
+      {
+        "lang": "en",
+        "width": 360,
+        "ready": 119,
+        "focus": "sort",
+        "download": 2,
+        "p95": 2,
+        "errors": [],
+        "overflow": false,
+        "findings": [
+          [
+            "link-in-text-block",
+            "serious",
+            11,
+            [
+              "a[href$=\"#api\"]"
+            ]
+          ]
+        ],
+        "incomplete": 0
+      },
+      {
+        "lang": "en",
+        "width": 768,
+        "ready": 117,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.8000000000029104,
+        "errors": [],
+        "overflow": false,
+        "findings": [
+          [
+            "link-in-text-block",
+            "serious",
+            11,
+            [
+              "a[href$=\"#api\"]"
+            ]
+          ]
+        ],
+        "incomplete": 0
+      },
+      {
+        "lang": "en",
+        "width": 1440,
+        "ready": 118,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.7000000000007276,
+        "errors": [],
+        "overflow": false,
+        "findings": [
+          [
+            "link-in-text-block",
+            "serious",
+            11,
+            [
+              "a[href$=\"#api\"]"
+            ]
+          ]
+        ],
+        "incomplete": 0
+      }
+    ]
+  },
+  {
+    "run": 49212785537,
+    "views": [
+      {
+        "lang": "index",
+        "width": 360,
+        "ready": 224,
+        "focus": "sort",
+        "download": 2,
+        "p95": 2.100000000002183,
+        "errors": [],
+        "overflow": false,
+        "findings": [],
+        "incomplete": 0
+      },
+      {
+        "lang": "index",
+        "width": 768,
+        "ready": 137,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.7999999999992724,
+        "errors": [],
+        "overflow": false,
+        "findings": [],
+        "incomplete": 1
+      },
+      {
+        "lang": "index",
+        "width": 1440,
+        "ready": 133,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.7999999999992724,
+        "errors": [],
+        "overflow": false,
+        "findings": [],
+        "incomplete": 0
+      },
+      {
+        "lang": "en",
+        "width": 360,
+        "ready": 131,
+        "focus": "sort",
+        "download": 2,
+        "p95": 2.099999999998545,
+        "errors": [],
+        "overflow": false,
+        "findings": [],
+        "incomplete": 0
+      },
+      {
+        "lang": "en",
+        "width": 768,
+        "ready": 120,
+        "focus": "sort",
+        "download": 2,
+        "p95": 2,
+        "errors": [],
+        "overflow": false,
+        "findings": [],
+        "incomplete": 0
+      },
+      {
+        "lang": "en",
+        "width": 1440,
+        "ready": 124,
+        "focus": "sort",
+        "download": 2,
+        "p95": 1.7999999999992724,
+        "errors": [],
+        "overflow": false,
+        "findings": [],
+        "incomplete": 0
+      }
+    ]
+  }
+]

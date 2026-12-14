@@ -1,0 +1,187 @@
+{
+  "active": "2026-12-12",
+  "agents": 15,
+  "commit": "c3c96c089242550d9db79b856a680238427005aa",
+  "cuts": {
+    "005": {
+      "001_github": 103,
+      "002_models": 128,
+      "005_benchmarks": 64,
+      "results": 303
+    },
+    "006": {
+      "001_github": 103,
+      "002_models": 128,
+      "005_benchmarks": 64,
+      "006_agents": 15,
+      "results": 303
+    },
+    "2026-12-12": {
+      "001_github": 103,
+      "002_models": 128,
+      "005_benchmarks": 64,
+      "006_agents": 15,
+      "results": 303
+    }
+  },
+  "dates": {
+    "001_github": {
+      "2026-12-12": 124
+    },
+    "002_datasets": {
+      "2026-12-12": 33
+    },
+    "002_models": {
+      "2026-12-12": 128
+    },
+    "002_papers": {
+      "2026-12-12": 54
+    },
+    "002_spaces": {
+      "2026-12-12": 37
+    },
+    "003_frontier": {
+      "2026-12-12": 20
+    },
+    "004_models": {
+      "2026-12-12": 25
+    }
+  },
+  "domains": {
+    "D01": 2,
+    "D03": 11,
+    "D05": 3,
+    "D09": 10,
+    "D17": 10,
+    "D19": 18,
+    "D20": 11,
+    "D26": 18,
+    "D28": 37,
+    "D29": 3,
+    "D30": 1
+  },
+  "duplicate_ids": {
+    "001_github": [],
+    "002_datasets": [],
+    "002_models": [],
+    "002_papers": [],
+    "002_spaces": [],
+    "003_frontier": [],
+    "004_models": []
+  },
+  "hashes": {
+    "api": {
+      "checked": 11,
+      "mismatch": []
+    },
+    "quarter": {
+      "checked": 12,
+      "mismatch": []
+    }
+  },
+  "inventory": {
+    "001_github": 124,
+    "002_datasets": 33,
+    "002_models": 128,
+    "002_papers": 54,
+    "002_spaces": 37,
+    "003_frontier": 20,
+    "004_models": 25
+  },
+  "levels": {
+    "E3": 76
+  },
+  "lineage": {
+    "declared": 53,
+    "external": 1,
+    "review": 6
+  },
+  "match": {
+    "exacta": 319,
+    "familia": 50,
+    "version": 33
+  },
+  "missing_license": [
+    "microsoft/codebert-base",
+    "microsoft/graphcodebert-base",
+    "sentence-transformers/multi-qa-MiniLM-L6-cos-v1"
+  ],
+  "missing_n": [
+    "B001",
+    "B002",
+    "B003",
+    "B004",
+    "B005",
+    "B006",
+    "B009",
+    "B010",
+    "B011",
+    "B012",
+    "B013",
+    "B014",
+    "B015",
+    "B016",
+    "B017",
+    "B018",
+    "B019",
+    "B020",
+    "B021",
+    "B022",
+    "B023",
+    "B024",
+    "B025",
+    "B026",
+    "B027",
+    "B028",
+    "B029",
+    "B030",
+    "B031",
+    "B032",
+    "B033",
+    "B034",
+    "B035",
+    "B036",
+    "B037",
+    "B038",
+    "B039",
+    "B040",
+    "B041",
+    "B042",
+    "B043",
+    "B044",
+    "B045",
+    "B046",
+    "B047",
+    "B048",
+    "B049",
+    "B050",
+    "B051",
+    "B052",
+    "B053",
+    "B054",
+    "B055",
+    "B056",
+    "B057",
+    "B058",
+    "B059",
+    "B060",
+    "B061",
+    "B062",
+    "B063",
+    "B064"
+  ],
+  "organizations": 95,
+  "result_count": 402,
+  "revision": 3,
+  "rows": 421,
+  "scheduled": {
+    "False": 34
+  },
+  "shared_models": [],
+  "source_reviews": {
+    "2026-12-12": 32,
+    "unknown": 2
+  },
+  "unresolved": 50,
+  "vendors": 3
+}
