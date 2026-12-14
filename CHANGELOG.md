@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Cobertura científica
+
+[F016D.4](docs/F016D.4_AI_SECURITY_OBSERVATORY_FULL_SCIENTIFIC_METADATA_ENRICHMENT_AND_CITATION_COVERAGE.md) completa el contraste de 468 DOI de ACL, añade 195 enlaces internos de OpenAlex y documenta cinco posibles versiones editoriales.
+
 ## 2026-12-14 · Identidad científica
 
 [F016D.3](docs/F016D.3_AI_SECURITY_OBSERVATORY_OPENALEX_CROSSREF_AND_SCIENTIFIC_ENTITY_RESOLUTION.md) incorpora un piloto de 23 DOI con Crossref y OpenAlex, ORCID por firma y filtros institucionales ROR.
