@@ -47,6 +47,7 @@ def build():
     main=main.replace('study-offensive-security#readme','study-offensive-security/blob/main/README.en.md')
     main=main.replace('href="graph.html"','href="graph.html?lang=en"')
     main=main.replace('href="papers.html"','href="papers.html?lang=en"')
+    main=main.replace('href="executive.html"','href="executive.html?lang=en"')
     if set(D['html'])!=used:
         raise ValueError(set(D['html'])-used)
     inline,scripts=inline.split('</script>',1)
