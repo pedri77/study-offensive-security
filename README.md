@@ -2,6 +2,8 @@
 
 [Panel de vigencia](https://pedri77.github.io/study-offensive-security/freshness.html) · [Ingesta y revisión F016B](docs/F016B_AI_SECURITY_OBSERVATORY_AUTOMATED_DATA_INGESTION_AND_FRESHNESS.md)
 
+[Explorar el grafo de evidencia](https://pedri77.github.io/study-offensive-security/graph.html) · [Metodología F016C](docs/F016C_AI_SECURITY_OBSERVATORY_ADVANCED_DASHBOARD_UX_AND_KNOWLEDGE_GRAPH.md)
+
 <p align="center">
   <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 421 fichas integradas. Abrir el panel público."></a>
 </p>

@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Grafo de evidencia
+
+[F016C](docs/F016C_AI_SECURITY_OBSERVATORY_ADVANCED_DASHBOARD_UX_AND_KNOWLEDGE_GRAPH.md) incorpora navegación bilingüe por 60 relaciones, filtros, enlaces persistentes y comparación de cobertura científica.
+
 ## 2026-12-14 · Seguimiento de fuentes
 
 [F016B](docs/F016B_AI_SECURITY_OBSERVATORY_AUTOMATED_DATA_INGESTION_AND_FRESHNESS.md) incorpora el [panel de vigencia](https://pedri77.github.io/study-offensive-security/freshness.html), conciliación diaria y pruebas de fallos parciales.
