@@ -6,6 +6,8 @@
 
 [Bibliografía ampliada](https://pedri77.github.io/study-offensive-security/papers.html) · [Cobertura y criterios F016D](docs/F016D_AI_SECURITY_OBSERVATORY_MASSIVE_DATA_EXPANSION_AND_COVERAGE.md)
 
+[623 referencias y metadatos F016D.1](docs/F016D.1_AI_SECURITY_OBSERVATORY_SCIENTIFIC_EVIDENCE_EXPANSION_AND_METADATA_ENRICHMENT.md) · [API bibliográfica v2](https://pedri77.github.io/study-offensive-security/data/v2/papers/index.json)
+
 <p align="center">
   <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 421 fichas integradas. Abrir el panel público."></a>
 </p>

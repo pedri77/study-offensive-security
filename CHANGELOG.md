@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Bibliografía científica v2
+
+[F016D.1](docs/F016D.1_AI_SECURITY_OBSERVATORY_SCIENTIFIC_EVIDENCE_EXPANSION_AND_METADATA_ENRICHMENT.md) incorpora 486 artículos de ACL Anthology y añade metadatos a las 137 referencias de arXiv. La API v1 permanece intacta.
+
 ## 2026-12-14 · Bibliografía ampliada
 
 [F016D](docs/F016D_AI_SECURITY_OBSERVATORY_MASSIVE_DATA_EXPANSION_AND_COVERAGE.md) añade 83 referencias con metadatos contrastados y una cola separada de 17 candidatas. [Explorar 137 referencias](https://pedri77.github.io/study-offensive-security/papers.html).

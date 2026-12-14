@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[623 records and metadata coverage (Spanish)](docs/F016D.1_AI_SECURITY_OBSERVATORY_SCIENTIFIC_EVIDENCE_EXPANSION_AND_METADATA_ENRICHMENT.md) · [Bibliography API v2](https://pedri77.github.io/study-offensive-security/data/v2/papers/index.json)
+
 [Expanded bibliography](https://pedri77.github.io/study-offensive-security/papers.html?lang=en) · [F016D coverage and criteria in Spanish](docs/F016D_AI_SECURITY_OBSERVATORY_MASSIVE_DATA_EXPANSION_AND_COVERAGE.md)
 
 [Explore the evidence graph](https://pedri77.github.io/study-offensive-security/graph.html?lang=en) · [F016C methodology in Spanish](docs/F016C_AI_SECURITY_OBSERVATORY_ADVANCED_DASHBOARD_UX_AND_KNOWLEDGE_GRAPH.md)

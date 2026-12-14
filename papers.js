@@ -40,7 +40,9 @@ function show([base,batch,acl,extra]){
  const count=add(app,'p');count.id='count';count.setAttribute('role','status')
  const list=add(app,'section')
  function render(){
-  const rows=(mode.value==='all'?published:items.filter(x=>x.status===mode.value)).filter(x=>(area.value==='all'||String(x.topic)===area.value||x.source?.split('.')[1]===area.value)&&[x.id,x.title,x.indexed_title||'',x.doi,x.year,x.submitted,...(x.authors||[]),...(x.institutions||[])].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))
+  const term=q.value.trim().toLowerCase().replace(/^https?:\/\/doi\.org\//,'')
+  const exact=items.some(x=>x.id.toLowerCase()===term||x.doi?.toLowerCase()===term)
+  const rows=(mode.value==='all'?published:items.filter(x=>x.status===mode.value)).filter(x=>(area.value==='all'||String(x.topic)===area.value||x.source?.split('.')[1]===area.value)&&(exact?(x.id.toLowerCase()===term||x.doi?.toLowerCase()===term):[x.id,x.title,x.indexed_title||'',x.doi,x.year,x.submitted,...(x.authors||[]),...(x.institutions||[])].join(' ').toLowerCase().includes(term)))
   list.replaceChildren()
   count.textContent=rows.length+t(' referencias',' references')
   save.disabled=!rows.length
