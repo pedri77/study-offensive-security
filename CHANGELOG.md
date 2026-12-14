@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Resumen científico
+
+[F016D.5](docs/F016D.5_AI_SECURITY_OBSERVATORY_SCIENTIFIC_INTELLIGENCE_EXECUTIVE_DASHBOARD.md) incorpora el mapa institucional, las colaboraciones, las comparaciones interanuales y la exportación del informe en el [panel ejecutivo](https://pedri77.github.io/study-offensive-security/executive.html).
+
 ## 2026-12-14 · Cobertura científica
 
 [F016D.4](docs/F016D.4_AI_SECURITY_OBSERVATORY_FULL_SCIENTIFIC_METADATA_ENRICHMENT_AND_CITATION_COVERAGE.md) completa el contraste de 468 DOI de ACL, añade 195 enlaces internos de OpenAlex y documenta cinco posibles versiones editoriales.

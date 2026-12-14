@@ -14,6 +14,8 @@
 
 [Cobertura científica F016D.4](docs/F016D.4_AI_SECURITY_OBSERVATORY_FULL_SCIENTIFIC_METADATA_ENRICHMENT_AND_CITATION_COVERAGE.md) · [Explorar 347 enlaces de cita](https://pedri77.github.io/study-offensive-security/science.html?id=2024.fever-1.3)
 
+[Panel ejecutivo científico](https://pedri77.github.io/study-offensive-security/executive.html) · [Metodología F016D.5](docs/F016D.5_AI_SECURITY_OBSERVATORY_SCIENTIFIC_INTELLIGENCE_EXECUTIVE_DASHBOARD.md)
+
 <p align="center">
   <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 421 fichas integradas. Abrir el panel público."></a>
 </p>

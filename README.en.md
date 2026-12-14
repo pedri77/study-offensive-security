@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[Scientific executive dashboard](https://pedri77.github.io/study-offensive-security/executive.html?lang=en) · [F016D.5 methodology in Spanish](docs/F016D.5_AI_SECURITY_OBSERVATORY_SCIENTIFIC_INTELLIGENCE_EXECUTIVE_DASHBOARD.md)
+
 [Explore 347 citation links](https://pedri77.github.io/study-offensive-security/science.html?id=2024.fever-1.3&lang=en) · [Metadata coverage in Spanish](docs/F016D.4_AI_SECURITY_OBSERVATORY_FULL_SCIENTIFIC_METADATA_ENRICHMENT_AND_CITATION_COVERAGE.md)
 
 [Scientific identifiers](https://pedri77.github.io/study-offensive-security/science.html?id=2025.trustnlp-main.1&lang=en) · [F016D.3 methodology in Spanish](docs/F016D.3_AI_SECURITY_OBSERVATORY_OPENALEX_CROSSREF_AND_SCIENTIFIC_ENTITY_RESOLUTION.md)
