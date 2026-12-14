@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Portal unificado
+
+[F016E](docs/F016E_AI_SECURITY_OBSERVATORY_MASTER_PLATFORM_CONSOLIDATION_AND_EXECUTIVE_PORTAL.md) integra búsqueda, indicadores de cobertura y navegación común en seis vistas bilingües. Se conservan las rutas del catálogo y los contratos de la API.
+
 ## 2026-12-14 · Resumen científico
 
 [F016D.5](docs/F016D.5_AI_SECURITY_OBSERVATORY_SCIENTIFIC_INTELLIGENCE_EXECUTIVE_DASHBOARD.md) incorpora el mapa institucional, las colaboraciones, las comparaciones interanuales y la exportación del informe en el [panel ejecutivo](https://pedri77.github.io/study-offensive-security/executive.html).

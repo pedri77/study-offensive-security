@@ -1,0 +1,272 @@
+{
+  "commit": "280746d722a715cfb289a921cfbca18c6e0ce032",
+  "run": 49411009974,
+  "views": [
+    {
+      "lang": "es",
+      "width": 360,
+      "path": "index.html",
+      "ms": 873,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "path": "freshness.html",
+      "ms": 117,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "path": "papers.html?lang=es",
+      "ms": 358,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "path": "executive.html?lang=es",
+      "ms": 313,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "path": "science.html?lang=es",
+      "ms": 269,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "path": "graph.html?lang=es",
+      "ms": 148,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "path": "index.html",
+      "ms": 379,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "path": "freshness.html",
+      "ms": 146,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "path": "papers.html?lang=es",
+      "ms": 414,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "path": "executive.html?lang=es",
+      "ms": 269,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "path": "science.html?lang=es",
+      "ms": 245,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "path": "graph.html?lang=es",
+      "ms": 183,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "path": "en.html",
+      "ms": 389,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "path": "freshness.en.html",
+      "ms": 135,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "path": "papers.html?lang=en",
+      "ms": 339,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "path": "executive.html?lang=en",
+      "ms": 244,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "path": "science.html?lang=en",
+      "ms": 229,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "path": "graph.html?lang=en",
+      "ms": 125,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "path": "en.html",
+      "ms": 361,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "path": "freshness.en.html",
+      "ms": 125,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "path": "papers.html?lang=en",
+      "ms": 354,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "path": "executive.html?lang=en",
+      "ms": 257,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "path": "science.html?lang=en",
+      "ms": 226,
+      "overflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "path": "graph.html?lang=en",
+      "ms": 131,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "paper_search_p95_ms": [
+    {
+      "lang": "es",
+      "width": 360,
+      "p95": 0.9000000000232831
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "p95": 0.9000000000232831
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "p95": 0.8000000000465661
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "p95": 0.8000000000465661
+    }
+  ]
+}
