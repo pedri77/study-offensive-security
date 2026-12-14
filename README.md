@@ -10,6 +10,8 @@
 
 [Red científica interactiva](https://pedri77.github.io/study-offensive-security/science.html) · [Cobertura y metodología F016D.2](docs/F016D.2_AI_SECURITY_OBSERVATORY_SCIENTIFIC_KNOWLEDGE_GRAPH_AND_CITATION_INTELLIGENCE.md)
 
+[Identificadores científicos y fuentes](https://pedri77.github.io/study-offensive-security/science.html?id=2025.trustnlp-main.1) · [Metodología F016D.3](docs/F016D.3_AI_SECURITY_OBSERVATORY_OPENALEX_CROSSREF_AND_SCIENTIFIC_ENTITY_RESOLUTION.md)
+
 <p align="center">
   <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 421 fichas integradas. Abrir el panel público."></a>
 </p>

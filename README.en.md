@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[Scientific identifiers](https://pedri77.github.io/study-offensive-security/science.html?id=2025.trustnlp-main.1&lang=en) · [F016D.3 methodology in Spanish](docs/F016D.3_AI_SECURITY_OBSERVATORY_OPENALEX_CROSSREF_AND_SCIENTIFIC_ENTITY_RESOLUTION.md)
+
 [Research network](https://pedri77.github.io/study-offensive-security/science.html?lang=en) · [Citation methodology in Spanish](docs/F016D.2_AI_SECURITY_OBSERVATORY_SCIENTIFIC_KNOWLEDGE_GRAPH_AND_CITATION_INTELLIGENCE.md)
 
 [623 records and metadata coverage (Spanish)](docs/F016D.1_AI_SECURITY_OBSERVATORY_SCIENTIFIC_EVIDENCE_EXPANSION_AND_METADATA_ENRICHMENT.md) · [Bibliography API v2](https://pedri77.github.io/study-offensive-security/data/v2/papers/index.json)

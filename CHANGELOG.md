@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Identidad científica
+
+[F016D.3](docs/F016D.3_AI_SECURITY_OBSERVATORY_OPENALEX_CROSSREF_AND_SCIENTIFIC_ENTITY_RESOLUTION.md) incorpora un piloto de 23 DOI con Crossref y OpenAlex, ORCID por firma y filtros institucionales ROR.
+
 ## 2026-12-14 · Red científica
 
 [F016D.2](docs/F016D.2_AI_SECURITY_OBSERVATORY_SCIENTIFIC_KNOWLEDGE_GRAPH_AND_CITATION_INTELLIGENCE.md) permite navegar por 152 citas internas y explorar firmas, instituciones y evaluaciones desde la bibliografía.
