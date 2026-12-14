@@ -143,27 +143,57 @@
     "2603.14265": {
       "doi": "10.18653/2026.emnlp-main.1157",
       "source": "https://arxiv.org/abs/2603.14265",
-      "status": "related_only"
+      "status": "related_only",
+      "crossref": {
+        "id": "2603.14265",
+        "title": "MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Medical Open-Ended Question Answering",
+        "doi": "10.18653/2026.emnlp-main.1157",
+        "status": "title_match"
+      }
     },
     "2311.05232": {
       "doi": "10.1145/3703155",
       "source": "https://arxiv.org/abs/2311.05232",
-      "status": "related_only"
+      "status": "related_only",
+      "crossref": {
+        "id": "2311.05232",
+        "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+        "doi": "10.1145/3703155",
+        "status": "title_match"
+      }
     },
     "2508.03860": {
       "doi": "10.1007/s10462-025-11454-w",
       "source": "https://arxiv.org/abs/2508.03860",
-      "status": "related_only"
+      "status": "related_only",
+      "crossref": {
+        "id": "2508.03860",
+        "title": "Hallucination to truth: a review of fact-checking and factuality evaluation in large language models",
+        "doi": "10.1007/s10462-025-11454-w",
+        "status": "title_match"
+      }
     },
     "2605.26133": {
       "doi": "10.1007/978-3-031-97144-0_14",
       "source": "https://arxiv.org/abs/2605.26133",
-      "status": "related_only"
+      "status": "related_only",
+      "crossref": {
+        "id": "2605.26133",
+        "title": "Pretraining Data Exposure in Large Language Models: A Survey of Membership Inference, Data Contamination, and Security Implications",
+        "doi": "10.1007/978-3-031-97144-0_14",
+        "status": "title_match"
+      }
     },
     "2507.21504": {
       "doi": "10.1145/3711896.3736570",
       "source": "https://arxiv.org/abs/2507.21504",
-      "status": "related_only"
+      "status": "related_only",
+      "crossref": {
+        "id": "2507.21504",
+        "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+        "doi": "10.1145/3711896.3736570",
+        "status": "title_match"
+      }
     }
   }
 }

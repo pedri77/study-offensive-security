@@ -21,7 +21,7 @@ async function run(){
    await page.locator('details button').first().click()
    assert(await page.locator('#connections button').count()>0)
    const select=page.locator('select').first()
-   for(const [key,count] of [['pilot',23],['orcid',211],['ror',21],['acl',486],['arxiv',137],['citations',88],['evidence',5]]) {
+   for(const [key,count] of [['pilot',468],['edition',5],['pending',0],['orcid',211],['ror',422],['acl',486],['arxiv',137],['citations',242],['evidence',5]]) {
     await select.selectOption(key)
     assert.equal(await n(),count)
    }
@@ -43,6 +43,13 @@ async function run(){
    await page.fill('input','01kd65564')
    assert(await n()>0)
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+   await page.fill('input','2024.fever-1.3')
+   await page.selectOption('#paper','2024.fever-1.3')
+   assert.equal(await page.locator('#network>div:last-child button').count(),1)
+   await page.locator('#network>div:last-child button').first().click()
+   assert.equal(await page.inputValue('#paper'),'2021.fever-1.1')
+   await page.fill('input','10.1145/3703155')
+   assert.equal(await n(),1)
    await page.close()
   }
  }finally{await browser.close()}

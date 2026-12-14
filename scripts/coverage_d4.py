@@ -2,7 +2,8 @@
 import json, re, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
-from doi_pilot import resolve
+from doi_pilot import resolve, norm
+from html import unescape
 
 root = Path('data/v2/science')
 out = root/'coverage'
@@ -74,6 +75,9 @@ def collect():
         else:
             data,err = get('crossref','https://api.crossref.org/works/'+r['doi'])
             result = dict(status=err) if err else resolve(r,'crossref',data)
+        if (result['status']=='review' and result['doi']==r['doi'] and result['year']==r['year']
+                and norm(unescape(result['title']))==norm(r['title'])):
+            result.update(status='match',initial_status='review',normalization='html_unescape')
         records[r['id']]['crossref'] = result
         if i%50==0:
             print('Crossref',i,calls,flush=True)
