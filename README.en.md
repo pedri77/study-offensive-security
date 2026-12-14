@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[Source freshness](https://pedri77.github.io/study-offensive-security/freshness.html) · [F016B methodology in Spanish](docs/F016B_AI_SECURITY_OBSERVATORY_AUTOMATED_DATA_INGESTION_AND_FRESHNESS.md)
+
 [Evidence quality and consolidation F016A (Spanish)](docs/F016A_AI_SECURITY_OBSERVATORY_EVIDENCE_QUALITY_AND_DATA_CONSOLIDATION.md)
 
 [F016 audit and expansion roadmap (Spanish)](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md)

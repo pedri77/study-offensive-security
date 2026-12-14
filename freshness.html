@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vigencia de fuentes · AI Security Observatory</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:4vw;background:#091424;color:#edf5ff;font:16px/1.5 system-ui}a{color:#7ce6df}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.1;margin:.6em 0}#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:24px 0}article,select{background:#12263e;color:inherit;padding:15px;border:1px solid #34516b;border-radius:12px}strong{display:block;color:#89edda;font-size:2rem}section{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px;border-bottom:1px solid #34516b}td:first-child{min-width:210px}small{display:block;color:#b9c9de}select{font:inherit;margin:10px}tr.alert{color:#ffd69a}
+</style>
+<nav><a href="./">← Observatorio</a> · <a href="reports/F016B.json">Corte inicial JSON</a></nav>
+<h1>Vigencia de las fuentes</h1>
+<p id="info" role="status">Cargando el histórico…</p>
+<div id="stats"></div>
+<label>Mostrar<select id="filter"><option value="">Todas las fuentes</option><option value="browser">Captura semanal</option><option value="manual">Revisión editorial</option><option value="alerts">Pendientes</option><option value="disabled">Desactivadas</option></select></label>
+<section tabindex="0" aria-label="Detalle de fuentes"><table><thead><tr><th>Fuente</th><th>Control</th><th>Último éxito o revisión</th><th>Estado</th><th>Responsable</th></tr></thead><tbody id="list"></tbody></table></section>
+<p>El plazo es de 7 días para capturas y 30 para revisiones editoriales. Una revisión vigente puede corresponder a una página que haya cambiado desde entonces. Un fallo conserva la fecha del último éxito.</p>
+<script src="freshness.js"></script>
+<script>
+const el=id=>document.getElementById(id)
+function add(parent,tag,value){const n=document.createElement(tag);n.textContent=value;parent.append(n);return n}
+async function load(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error();return r.json()}
+Promise.all([load('catalogs/000C_sources.json'),load('history/index.json')]).then(([sources,index])=>{
+ const d=freshness(sources,index,new Date().toISOString().slice(0,10))
+ const labels={current:'En plazo',disabled:'Desactivada',overdue:'Vencida',unknown:'Sin fecha',failed:'Falló la captura'}
+ const alertRow=r=>!['current','disabled'].includes(r.status)
+ el('info').textContent='Consulta UTC '+d.today+' · Último corte activo '+d.cut_day
+ for(const [name,n] of [['Fuentes',d.rows.length],['En plazo',d.counts.current||0],['Pendientes',d.rows.filter(alertRow).length],['Desactivadas',d.counts.disabled||0]]){
+ const card=add(el('stats'),'article',name);add(card,'strong',n)}
+ function render(){
+ const list=el('list'),mode=el('filter').value
+ list.replaceChildren()
+ for(const r of d.rows.filter(r=>!mode||r.mode===mode||mode==='alerts'&&alertRow(r))){
+ const tr=add(list,'tr','');if(alertRow(r))tr.className='alert'
+ add(add(tr,'td',r.name),'small',r.id)
+ for(const x of [r.mode==='browser'?'Semanal':r.mode==='manual'?'Editorial':'—',r.last||'—',labels[r.status],r.owner])add(tr,'td',x)}
+ if(!list.children.length)add(add(list,'tr',''),'td','Sin registros').colSpan=5}
+ el('filter').onchange=render;render()
+}).catch(()=>{el('info').textContent='No se pudo conciliar el registro con el histórico. Consulta el corte inicial.'})
+</script></html>

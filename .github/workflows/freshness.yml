@@ -1,0 +1,28 @@
+name: F016B freshness
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 7 * * *'
+  push:
+    branches: [main]
+    paths: ['freshness.js','freshness.html','reports/F016B.json','tests/F016B/**','catalogs/000C_sources.json','history/**','.github/workflows/freshness.yml']
+  pull_request:
+    paths: ['freshness.js','freshness.html','reports/F016B.json','tests/F016B/**','catalogs/000C_sources.json','history/**','.github/workflows/freshness.yml']
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - run: python3 -B tests/007/check.py
+      - run: python3 -B -c "from scripts.history import read; read()"
+      - run: node tests/F016B/check.cjs
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &
+          trap 'kill $!' EXIT
+          CHROME_BIN="$(command -v google-chrome)" NODE_PATH="$RUNNER_TEMP/browser/node_modules" node tests/F016B/view.cjs
