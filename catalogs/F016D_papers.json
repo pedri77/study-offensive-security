@@ -1,0 +1,910 @@
+[
+  {
+    "id": "2608.14626",
+    "title": "LLM Safety Alignment in Low-Resource Languages: A Systematic Literature Review",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2608.14626",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2606.11316",
+    "title": "Schützen: Evaluating LLM Safety in Bulgarian and German Contexts",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2606.11316",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2610.26474",
+    "title": "AfriGuard: Safety and Robust Refusal For African Languages",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2610.26474",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2603.17915",
+    "title": "IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2603.17915",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.24119",
+    "title": "The State of Multilingual LLM Safety Research: From Measuring the Language Gap to Mitigating It",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2505.24119",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2504.04377",
+    "title": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2504.04377",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2508.12733",
+    "title": "LinguaSafe: A Comprehensive Multilingual Safety Benchmark for Large Language Models",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2508.12733",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2606.07874",
+    "title": "Safety is Contextual, LLM-Judges Are Not: Navigating the Rigid Priors of Evaluators",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2606.07874",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2409.13708",
+    "title": "Towards Safe Multilingual Frontier AI",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2409.13708",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2507.14719",
+    "title": "Policy-Grounded Safety Evaluation of 20 Large Language Models",
+    "topic": 0,
+    "indexed_title": "Automated Safety Evaluations Across 20 Large Language Models: The Aymara LLM Risk and Responsibility Matrix",
+    "arxiv": "https://arxiv.org/abs/2507.14719",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2601.22737",
+    "title": "Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2601.22737",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2508.01710",
+    "title": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications",
+    "topic": 0,
+    "arxiv": "https://arxiv.org/abs/2508.01710",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.15935",
+    "title": "MAPS: A Multilingual Benchmark for Agent Performance and Security",
+    "topic": 0,
+    "indexed_title": "MAPS: A Multilingual Benchmark for Global Agent Performance and Security",
+    "arxiv": "https://arxiv.org/abs/2505.15935",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2608.29624",
+    "title": "PrivBench: A Holistic and Modular Benchmarking Platform for Evaluating Text-to-Text Privatization",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2608.29624",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2603.14265",
+    "title": "MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Medical Open-Ended Question Answering",
+    "topic": 1,
+    "indexed_title": "MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Medical Open-End Question Answering",
+    "arxiv": "https://arxiv.org/abs/2603.14265",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2410.17127",
+    "title": "PAPILLON: Privacy Preservation from Internet-based and Local Language Model Ensembles",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2410.17127",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2601.03926",
+    "title": "Doc-PP: Document Policy Preservation Benchmark for Large Vision-Language Models",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2601.03926",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2410.22108",
+    "title": "Protecting Privacy in Multimodal Large Language Models with MLLMU-Bench",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2410.22108",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2605.24765",
+    "title": "CyberMaskQA: A Privacy-Aware Benchmark for Evaluating Large Language Models in Cybersecurity Question Answering",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2605.24765",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2509.00192",
+    "title": "Safe-LLaVA: A Privacy-Preserving Vision-Language Dataset and Benchmark for Biometric Safety",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2509.00192",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2407.06460",
+    "title": "MUSE: Machine Unlearning Six-Way Evaluation for Language Models",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2407.06460",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2410.02879",
+    "title": "Position: LLM Unlearning Benchmarks are Weak Measures of Progress",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2410.02879",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2605.05938",
+    "title": "ICU-Bench:Benchmarking Continual Unlearning in Multimodal Large Language Models",
+    "topic": 1,
+    "indexed_title": "ICU-Bench: Benchmarking Continual Unlearning in Multimodal Large Language Models",
+    "arxiv": "https://arxiv.org/abs/2605.05938",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2610.21799",
+    "title": "Behavioral Forgetting Is Not Privacy in Machine Unlearning",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2610.21799",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2506.20737",
+    "title": "MAGPIE: A dataset for Multi-AGent contextual PrIvacy Evaluation",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2506.20737",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2406.03749",
+    "title": "NAP^2: A Benchmark for Naturalness and Privacy-Preserving Text Rewriting by Learning from Human",
+    "topic": 1,
+    "arxiv": "https://arxiv.org/abs/2406.03749",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2402.02420",
+    "title": "Factuality of Large Language Models: A Survey",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2402.02420",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2311.05232",
+    "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2311.05232",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2407.11005",
+    "title": "RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2407.11005",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2506.00054",
+    "title": "Retrieval-Augmented Generation: A Comprehensive Survey of Architectures, Enhancements, and Robustness Frontiers",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2506.00054",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2602.00723",
+    "title": "Rethinking Hallucinations: Correctness, Consistency, and Prompt Multiplicity",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2602.00723",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2506.06539",
+    "title": "Beyond Facts: Evaluating Intent Hallucination in Large Language Models",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2506.06539",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2508.03860",
+    "title": "Hallucination to Truth: A Review of Fact-Checking and Factuality Evaluation in Large Language Models",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2508.03860",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2407.08488",
+    "title": "Lynx: An Open Source Hallucination Evaluation Model",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2407.08488",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2503.01670",
+    "title": "Evaluating LLMs' Assessment of Mixed-Context Hallucination Through the Lens of Summarization",
+    "topic": 2,
+    "indexed_title": "Evaluating LLMs’ Assessment of Mixed-Context Hallucination Through the Lens of Summarization",
+    "arxiv": "https://arxiv.org/abs/2503.01670",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2508.01781",
+    "title": "A comprehensive taxonomy of hallucinations in Large Language Models",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2508.01781",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2402.06647",
+    "title": "A Survey on Large Language Model Hallucination via a Creativity Perspective",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2402.06647",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.21072",
+    "title": "Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval Augmented Generation",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2505.21072",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2608.26385",
+    "title": "Why RAGs Hallucinate: Penalty-Aware Evaluation of Retrieval-Augmented Generation Systems with Knowledge-Gap Canaries",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2608.26385",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2410.03727",
+    "title": "FaithEval: Can Your Language Model Stay Faithful to Context, Even If \"The Moon is Made of Marshmallows\"",
+    "topic": 2,
+    "arxiv": "https://arxiv.org/abs/2410.03727",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2601.07767",
+    "title": "Are LLM Decisions Faithful to Verbal Confidence?",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2601.07767",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2602.14189",
+    "title": "Knowing When Not to Answer: Abstention-Aware Scientific Reasoning",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2602.14189",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2604.03216",
+    "title": "BAS: A Decision-Theoretic Approach to Evaluating Large Language Model Confidence",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2604.03216",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2607.18240",
+    "title": "Calibrated Selective Fact-Checking via Evidence Chain Evaluation",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2607.18240",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2608.17084",
+    "title": "Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2608.17084",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2607.04430",
+    "title": "Uncertainty-Aware Abstention in Large Language Models with Provable Alignment Guarantees",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2607.04430",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2610.16318",
+    "title": "Strong yet Controllable LLM Abstention without Learning to Abstain",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2610.16318",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2610.21270",
+    "title": "Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2610.21270",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2604.14799",
+    "title": "Knowing When Not to Answer: Evaluating Abstention in Multimodal Reasoning Systems",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2604.14799",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2407.18418",
+    "title": "Know Your Limits: A Survey of Abstention in Large Language Models",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2407.18418",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2608.17994",
+    "title": "Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2608.17994",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2605.14115",
+    "title": "When Evidence Conflicts: Uncertainty and Order Effects in Retrieval-Augmented Biomedical Question Answering",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2605.14115",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2610.07570",
+    "title": "Unanimously Wrong: Certified Abstention from How Medical LLM Consensus Forms",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2610.07570",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2502.06884",
+    "title": "Learning Conformal Abstention Policies for Adaptive Risk Management in Large Language and Vision-Language Models",
+    "topic": 3,
+    "arxiv": "https://arxiv.org/abs/2502.06884",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.00612",
+    "title": "Position: AI Competitions Provide the Gold Standard for Empirical Rigor in GenAI Evaluation",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2505.00612",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2407.04069",
+    "title": "A Systematic Survey and Critical Review on Evaluating Large Language Models: Challenges, Limitations, and Recommendations",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2407.04069",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2406.19314",
+    "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+    "topic": 4,
+    "indexed_title": "LiveBench: A Challenging, Contamination-Free LLM Benchmark",
+    "arxiv": "https://arxiv.org/abs/2406.19314",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2510.06730",
+    "title": "PTEB: Towards Robust Text Embedding Evaluation via Stochastic Paraphrasing at Evaluation Time with LLMs",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2510.06730",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2402.03927",
+    "title": "Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2402.03927",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2605.26133",
+    "title": "Pretraining Data Exposure in Large Language Models: A Survey of Membership Inference, Data Contamination, and Security Implications",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2605.26133",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2507.19219",
+    "title": "How Much Do Large Language Model Cheat on Evaluation? Benchmarking Overestimation under the One-Time-Pad-Based Framework",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2507.19219",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2510.13430",
+    "title": "Evaluating Arabic Large Language Models: A Survey of Benchmarks, Methods, and Gaps",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2510.13430",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2601.14994",
+    "title": "Obscuring Data Contamination Through Translation: Evidence from Arabic Corpora",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2601.14994",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.08389",
+    "title": "Towards Contamination Resistant Benchmarks",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2505.08389",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2606.26101",
+    "title": "Know2Guess: A Contamination-Aware Multi-Zone Benchmark for Knowledge-Boundary Evaluation in Large Language Models",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2606.26101",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.08245",
+    "title": "Large Language Model Psychometrics: A Systematic Review of Evaluation, Validation, and Enhancement",
+    "topic": 4,
+    "arxiv": "https://arxiv.org/abs/2505.08245",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2602.18456",
+    "title": "Beyond single-channel agentic benchmarking",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2602.18456",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2507.21504",
+    "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2507.21504",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2607.28685",
+    "title": "Safety, or Just Capability? A Validity Audit of Agent-Safety Benchmarks",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2607.28685",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2602.16666",
+    "title": "Towards a Science of AI Agent Reliability",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2602.16666",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2603.25764",
+    "title": "Confident and Wrong: Silent Semantic Failures in Coding Agents",
+    "topic": 5,
+    "indexed_title": "Consistency Amplifies: How Behavioral Variance Shapes Agent Accuracy",
+    "arxiv": "https://arxiv.org/abs/2603.25764",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2611.02561",
+    "title": "EEFA: A Framework for the Ethical Evaluation of AI Agents",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2611.02561",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2509.26100",
+    "title": "AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models",
+    "topic": 5,
+    "indexed_title": "SafeEvalAgent: Toward Agentic and Self-Evolving Safety Evaluation of LLMs",
+    "arxiv": "https://arxiv.org/abs/2509.26100",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2505.00753",
+    "title": "LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2505.00753",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2511.14136",
+    "title": "Beyond Accuracy: A Multi-Dimensional Framework for Evaluating Enterprise Agentic AI Systems",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2511.14136",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2604.12875",
+    "title": "AISafetyBenchExplorer: A Metric-Aware Catalogue of AI Safety Benchmarks Reveals Fragmented Measurement and Weak Benchmark Governance",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2604.12875",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2603.18235",
+    "title": "Toward Reliable, Safe, and Secure LLMs for Scientific Applications",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2603.18235",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2504.12914",
+    "title": "In Which Areas of Technical AI Safety Could Geopolitical Rivals Cooperate?",
+    "topic": 5,
+    "arxiv": "https://arxiv.org/abs/2504.12914",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2302.12578",
+    "title": "Fairness in Language Models Beyond English: Gaps and Challenges",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2302.12578",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2507.09701",
+    "title": "MCEval: A Dynamic Framework for Fair Multilingual Cultural Evaluation of LLMs",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2507.09701",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2312.07141",
+    "title": "Multilingual large language models leak human stereotypes across language boundaries",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2312.07141",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2506.23411",
+    "title": "Datasets for Fairness in Language Models: An In-Depth Survey",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2506.23411",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2403.10699",
+    "title": "A Multilingual Perspective on Probing Gender Bias",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2403.10699",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2304.10153",
+    "title": "On the Independence of Association Bias and Empirical Fairness in Language Models",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2304.10153",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2607.14480",
+    "title": "Lower-Resource, Higher Scores: Language Bias in LLM Evaluators",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2607.14480",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2508.20201",
+    "title": "Social Bias in Multilingual Language Models: A Survey",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2508.20201",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2209.12226",
+    "title": "Re-contextualizing Fairness in NLP: The Case of India",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2209.12226",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2603.21050",
+    "title": "ERM-MinMaxGAP: Benchmarking and Mitigating Gender Bias in Multilingual Multimodal Speech-LLM Emotion Recognition",
+    "topic": 6,
+    "arxiv": "https://arxiv.org/abs/2603.21050",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2611.22203",
+    "title": "EGS: A Complementary Safety Framework for Educational LLMs",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2611.22203",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2610.31713",
+    "title": "Omni-UBench: Benchmarking Omni-Modal LLM-based Guardrails Across Safety, Utility, and Reliability",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2610.31713",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2410.22153",
+    "title": "Benchmarking LLM Guardrails in Handling Multilingual Toxicity",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2410.22153",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2602.03328",
+    "title": "GuardReasoner-Omni: A Reasoning-based Multi-modal Guardrail for Text, Image, Video, and Audio",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2602.03328",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2504.00441",
+    "title": "No Free Lunch with Guardrails",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2504.00441",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2605.20203",
+    "title": "GrandGuard: Taxonomy, Benchmark, and Safeguards for Elderly-Chatbot Interaction Safety",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2605.20203",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2605.31073",
+    "title": "ConsisGuard: Aligning Safety Deliberation with Policy Enforcement in LLM Guardrails",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2605.31073",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2512.05339",
+    "title": "Taxonomy-Adaptive Moderation Model with Robust Guardrails for Large Language Models",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2512.05339",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2603.02588",
+    "title": "ExpGuard: LLM Content Moderation in Specialized Domains",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2603.02588",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2501.18492",
+    "title": "GuardReasoner: Towards Reasoning-based LLM Safeguards",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2501.18492",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2606.02041",
+    "title": "SentGuard: Sentence-Level Streaming Guardrails for Large Language Models",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2606.02041",
+    "status": "pending",
+    "observed_on": "2026-12-14",
+    "license": null
+  },
+  {
+    "id": "2403.06009",
+    "title": "Detectors for Safe and Reliable LLMs: Implementations, Uses, and Limitations",
+    "topic": 7,
+    "arxiv": "https://arxiv.org/abs/2403.06009",
+    "status": "metadata",
+    "observed_on": "2026-12-14",
+    "license": null
+  }
+]

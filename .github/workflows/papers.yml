@@ -1,0 +1,23 @@
+name: F016D papers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['papers.*','tests/F016D/**','catalogs/002_papers.json','catalogs/F016D_papers.json','.github/workflows/papers.yml']
+  pull_request:
+    paths: ['papers.*','tests/F016D/**','catalogs/002_papers.json','catalogs/F016D_papers.json','.github/workflows/papers.yml']
+permissions:
+  contents: read
+jobs:
+  papers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1 axe-core@4.10.3
+          python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &
+          trap 'kill $!' EXIT
+          CHROME_BIN="$(command -v google-chrome)" NODE_PATH="$RUNNER_TEMP/browser/node_modules" node tests/F016D/check.cjs
