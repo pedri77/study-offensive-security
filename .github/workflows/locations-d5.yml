@@ -1,0 +1,23 @@
+name: F016D.5 metadata snapshot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/locations_d5.py']
+permissions:
+  contents: write
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 -B scripts/locations_d5.py
+      - name: Save separate snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/v2/science/locations.json
+          git commit -m "F016D.5 metadata sample $GITHUB_RUN_ID"
+          git push origin "HEAD:refs/heads/metadata/f016d5-$GITHUB_RUN_ID"
