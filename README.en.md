@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[Evidence quality and consolidation F016A (Spanish)](docs/F016A_AI_SECURITY_OBSERVATORY_EVIDENCE_QUALITY_AND_DATA_CONSOLIDATION.md)
+
 [F016 audit and expansion roadmap (Spanish)](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md)
 
 [![Dashboard](https://img.shields.io/badge/Dashboard-English-076951?style=for-the-badge)](https://pedri77.github.io/study-offensive-security/en.html)

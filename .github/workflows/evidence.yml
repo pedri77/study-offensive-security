@@ -1,0 +1,18 @@
+name: F016A evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['catalogs/005_benchmarks.json','catalogs/002_models.json','reports/F016_audit.json','reports/F016A_exceptions.csv','scripts/evidence_f016a.cjs','.github/workflows/evidence.yml']
+  pull_request:
+    paths: ['catalogs/005_benchmarks.json','catalogs/002_models.json','reports/F016_audit.json','reports/F016A_exceptions.csv','scripts/evidence_f016a.cjs','.github/workflows/evidence.yml']
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node scripts/evidence_f016a.cjs

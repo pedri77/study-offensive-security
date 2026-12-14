@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Calidad de evidencia
+
+[F016A](docs/F016A_AI_SECURITY_OBSERVATORY_EVIDENCE_QUALITY_AND_DATA_CONSOLIDATION.md) registra 240 excepciones de campo y cinco tamaños candidatos. Se conserva el corte original.
+
 ## 2026-12-14 · Auditoría F016
 
 [Auditoría y ampliación](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md) con inventario reproducible, mediciones en seis vistas y subrayado de enlaces en ES y EN.

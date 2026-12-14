@@ -1,4 +1,4 @@
-[English overview](README.en.md) · [Panel en español](https://pedri77.github.io/study-offensive-security/index.html) · [English dashboard](https://pedri77.github.io/study-offensive-security/en.html) · [Internacionalización F015](docs/F015_AI_SECURITY_OBSERVATORY_INTERNATIONALIZATION_EN_ES.md) · [Auditoría F016](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md)
+[English overview](README.en.md) · [Panel en español](https://pedri77.github.io/study-offensive-security/index.html) · [English dashboard](https://pedri77.github.io/study-offensive-security/en.html) · [Internacionalización F015](docs/F015_AI_SECURITY_OBSERVATORY_INTERNATIONALIZATION_EN_ES.md) · [Auditoría F016](docs/F016_AI_SECURITY_OBSERVATORY_MASTER_AUDIT_AND_EXPANSION_ROADMAP.md) · [Calidad de evidencia F016A](docs/F016A_AI_SECURITY_OBSERVATORY_EVIDENCE_QUALITY_AND_DATA_CONSOLIDATION.md)
 
 <p align="center">
   <a href="https://pedri77.github.io/study-offensive-security/"><img width="100%" src="./assets/observatorio.svg" alt="Observatorio de IA y seguridad. 421 fichas integradas. Abrir el panel público."></a>
