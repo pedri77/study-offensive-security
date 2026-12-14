@@ -20,10 +20,10 @@ async function run(){
    await page.goto('http://127.0.0.1:8123/papers.html?lang='+lang)
    await page.waitForSelector('article',{timeout:5000})
    const list=page.locator('article')
-   assert.equal(await list.count(),137)
+   assert.equal(await list.count(),623)
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
    const selects=page.locator('select')
-   for(const [k,n] of [['base',54],['pending',17],['metadata',83]]){
+   for(const [k,n] of [['acl',486],['base',54],['pending',17],['metadata',83]]){
     await selects.first().selectOption(k)
     assert.equal(await list.count(),n)
    }
@@ -35,7 +35,14 @@ async function run(){
    const download=page.waitForEvent('download')
    await page.click('button')
    const data=JSON.parse(require('node:fs').readFileSync(await (await download).path()))
-   assert.deepEqual(data.rows,batch.filter(r=>r.id==='2406.19314'))
+   assert.equal(data.rows.length,1)
+   assert.equal(data.rows[0].id,'2406.19314')
+   assert(data.rows[0].authors.includes('Colin White'))
+   await selects.first().selectOption('acl')
+   await page.fill('input','10.18653/v1/2025.trustnlp-main.1')
+   assert.equal(await list.count(),1)
+   await page.fill('input','Ryan Pavlich')
+   assert(await list.count()>0)
    await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')})
    const ids=await page.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>v.id))
    assert.deepEqual(ids,[])

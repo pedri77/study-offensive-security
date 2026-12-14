@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict')
+const fs=require('node:fs')
+const root='data/v2/papers/'
+const m=JSON.parse(fs.readFileSync(root+'index.json'))
+function checked(file){
+ const bytes=fs.readFileSync(root+file.path)
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),file.sha256)
+ const data=JSON.parse(bytes)
+ assert.equal(Object.keys(data).length,file.count)
+ return data
+}
+const rows=m.batches.flatMap(checked)
+const extra=checked(m.arxiv)
+const original=JSON.parse(fs.readFileSync(root+m.original))
+const supplement=JSON.parse(fs.readFileSync(root+m.supplement)).filter(x=>x.status===m.supplement_status)
+assert.deepEqual(Object.keys(extra).sort(),[...original,...supplement].map(x=>x.id).sort())
+assert.equal(rows.length,486)
+assert.equal(m.total,623)
+assert.equal(new Set([...rows,...original,...supplement].map(x=>x.id)).size,m.total)
+assert.equal(new Set([...rows,...original,...supplement].map(x=>x.title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,m.total)
+assert.equal(new Set(rows.filter(r=>r.doi).map(r=>r.doi.toLowerCase())).size,468)
+assert(m.batches.every(b=>b.count<=100))
+assert(rows.every(r=>r.url==='https://aclanthology.org/'+r.id+'/'&&r.authors.length&&r.peer_reviewed===null&&m.sources.some(s=>s.name===r.source)))
+for(const [key,n] of Object.entries(m.counts))assert.equal(rows.filter(r=>r[key]).length,n)
+console.log('F016D.1 OK',m.total)

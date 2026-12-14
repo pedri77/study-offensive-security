@@ -14,18 +14,19 @@ link(nav,t('← Observatorio','← Observatory'),t('./','en.html'))
 link(nav,t('English','Español'),t('?lang=en','?lang=es'))
 document.title=t('Bibliografía','Bibliography')+' · AI Security Observatory'
 add(app,'h1',t('Bibliografía de seguridad de IA','AI safety bibliography'))
-add(app,'p',t('Consulta las fichas originales y las nuevas referencias de arXiv. El contraste de metadatos no implica revisión científica.','Browse original records and new arXiv references. Metadata checks do not imply scientific review.'))
+add(app,'p',t('Consulta las fichas originales y las referencias de arXiv y ACL Anthology. El contraste de metadatos no implica revisión científica.','Browse original records and references from arXiv and ACL Anthology. Metadata checks do not imply scientific review.'))
 const msg=add(app,'p',t('Cargando…','Loading…'))
-const names={base:t('Corte original','Original records'),metadata:t('Metadatos contrastados','Metadata checked'),pending:t('Pendientes','Pending')}
-function show([base,batch]){
- const items=[...batch,...base.map(x=>({...x,status:'base'}))]
+const names={acl:'ACL Anthology',base:t('Corte original','Original records'),metadata:t('Metadatos contrastados','Metadata checked'),pending:t('Pendientes','Pending')}
+function show([base,batch,acl,extra]){
+ const items=[...batch,...base.map(x=>({...x,status:'base'}))].map(x=>({...x,...extra[x.id]})).concat(acl)
  const stats=add(app,'div','','stats')
  const published=items.filter(x=>x.status!=='pending')
  for(const [k,v] of Object.entries({total:t('En bibliografía','In bibliography'),...names})){
   add(add(stats,'div',v),'b',k==='total'?published.length:items.filter(x=>x.status===k).length)
  }
+ link(app,t('API bibliográfica v2','Bibliography API v2'),'data/v2/papers/index.json')
  const bar=add(app,'div','','bar')
- const q=add(add(bar,'label',t('Título o identificador','Title or ID')),'input')
+ const q=add(add(bar,'label',t('Título, autor, institución o DOI','Title, author, institution or DOI')),'input')
  q.type='search'
  function menu(label,values){
   const el=add(add(bar,'label',label),'select')
@@ -33,12 +34,13 @@ function show([base,batch]){
   return el
  }
  const mode=menu(t('Colección','Collection'),[['all',t('Bibliografía','Bibliography')],...Object.entries(names)])
- const area=menu(t('Área','Topic'),[['all',t('Todas','All')],...topics.map((v,i)=>[i,v])])
+ const series=[...new Set(acl.map(x=>x.source.split('.')[1]))].sort()
+ const area=menu(t('Área','Topic'),[['all',t('Todas','All')],...topics.map((v,i)=>[i,v]),...series.map(k=>[k,'ACL · '+k])])
  const save=add(bar,'button',t('Descargar JSON','Download JSON'))
  const count=add(app,'p');count.id='count';count.setAttribute('role','status')
  const list=add(app,'section')
  function render(){
-  const rows=(mode.value==='all'?published:items.filter(x=>x.status===mode.value)).filter(x=>(area.value==='all'||String(x.topic)===area.value)&&[x.id,x.title,x.indexed_title||''].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))
+  const rows=(mode.value==='all'?published:items.filter(x=>x.status===mode.value)).filter(x=>(area.value==='all'||String(x.topic)===area.value||x.source?.split('.')[1]===area.value)&&[x.id,x.title,x.indexed_title||'',x.doi,x.year,x.submitted,...(x.authors||[]),...(x.institutions||[])].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))
   list.replaceChildren()
   count.textContent=rows.length+t(' referencias',' references')
   save.disabled=!rows.length
@@ -46,9 +48,23 @@ function show([base,batch]){
    const card=add(list,'article')
    add(card,'small',r.id+' · '+names[r.status])
    add(card,'h2',r.title)
-   add(card,'p',topics[r.topic]||t('Sin clasificar','Unclassified'))
+   add(card,'p',r.source||topics[r.topic]||t('Sin clasificar','Unclassified'))
    if(r.indexed_title)add(card,'p',t('Título del índice — ','Indexed title — ')+r.indexed_title)
-   link(card,'arXiv ↗','https://arxiv.org/abs/'+r.id)
+   if(r.authors){
+    const detail=add(card,'details')
+    add(detail,'summary',r.authors[0]+' · '+r.authors.length+(r.authors_partial?'+ ':' ')+t('firmas','authors'))
+    add(detail,'p',r.authors.join(' · '))
+    if(r.institutions)add(detail,'p',r.institutions.join(' · '))
+    if(r.review_source)link(detail,t('Revisión documentada a nivel de volumen','Review documented at volume level'),r.review_source)
+   }
+   if(r.status==='acl'){
+    add(card,'p',new Intl.DateTimeFormat(document.documentElement.lang,{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(r.month+' 1, '+r.year+' UTC'))+' · '+r.license)
+    link(card,'ACL ↗',r.url)
+    if(r.doi)link(card,' · DOI ↗','https://doi.org/'+r.doi)
+   }else{
+    if(r.submitted)add(card,'p',r.submitted+' · '+r.version)
+    link(card,'arXiv ↗','https://arxiv.org/abs/'+r.id)
+   }
   }
   save.onclick=()=>{
    const a=document.createElement('a')
@@ -57,11 +73,18 @@ function show([base,batch]){
   }
  }
  q.oninput=mode.onchange=area.onchange=render
- msg.textContent=t('Las áreas se aplican al lote nuevo. Para ver candidatos sin confirmar, elige Pendientes.','Topics apply to the new batch. Select Pending to see unconfirmed candidates.')
+ msg.textContent=t('Los filtros distinguen áreas de arXiv y series ACL. Para ver candidatos sin confirmar, elige Pendientes.','Filters distinguish arXiv topics and ACL series. Select Pending to see unconfirmed candidates.')
  render()
 }
-Promise.all(['002_papers','F016D_papers'].map(async name=>{
- const r=await fetch('catalogs/'+name+'.json')
- if(!r.ok)throw Error(name)
+async function json(path){
+ const r=await fetch(path)
+ if(!r.ok)throw Error(path)
  return r.json()
-})).then(show).catch(()=>{msg.textContent=t('No se pudo cargar la bibliografía.','Unable to load bibliography.')})
+}
+async function start(){
+ const dir='data/v2/papers/'
+ const m=await json(dir+'index.json')
+ const [base,batch,extra,...parts]=await Promise.all([m.original,m.supplement,m.arxiv.path,...m.batches.map(x=>x.path)].map(x=>json(dir+x)))
+ show([base,batch,parts.flat(),extra])
+}
+start().catch(()=>{msg.textContent=t('No se pudo cargar la bibliografía.','Unable to load bibliography.')})
