@@ -11,6 +11,7 @@ function link(p,name,url){const a=add(p,'a',name);a.href=url;return a}
 const topics=en?['Multilingual safety','Privacy','Factuality and RAG','Uncertainty and abstention','Evaluation quality','Agent reliability','Fairness','Moderation']:['Seguridad multilingüe','Privacidad','Factualidad y RAG','Incertidumbre y abstención','Calidad de evaluación','Fiabilidad de agentes','Equidad','Moderación']
 const nav=add(app,'nav')
 link(nav,t('← Observatorio','← Observatory'),t('./','en.html'))
+link(nav,t('Red científica','Research network'),t('science.html','science.html?lang=en'))
 link(nav,t('English','Español'),t('?lang=en','?lang=es'))
 document.title=t('Bibliografía','Bibliography')+' · AI Security Observatory'
 add(app,'h1',t('Bibliografía de seguridad de IA','AI safety bibliography'))
@@ -50,6 +51,7 @@ function show([base,batch,acl,extra]){
    const card=add(list,'article')
    add(card,'small',r.id+' · '+names[r.status])
    add(card,'h2',r.title)
+   if(r.status!=='pending')link(card,t('Ver conexiones','Explore connections'),'science.html?lang='+t('es','en')+'&id='+encodeURIComponent(r.id))
    add(card,'p',r.source||topics[r.topic]||t('Sin clasificar','Unclassified'))
    if(r.indexed_title)add(card,'p',t('Título del índice — ','Indexed title — ')+r.indexed_title)
    if(r.authors){
