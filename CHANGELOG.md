@@ -2,6 +2,10 @@
 
 Cambios editoriales y de datos del observatorio. El histórico automático de catálogos está en [007](./docs/007_AI_SECURITY_OBSERVATORY_HISTORICAL_INTELLIGENCE_AND_CHANGE_TRACKING.md).
 
+## 2026-12-14 · Bibliografía ampliada
+
+[F016D](docs/F016D_AI_SECURITY_OBSERVATORY_MASSIVE_DATA_EXPANSION_AND_COVERAGE.md) añade 83 referencias con metadatos contrastados y una cola separada de 17 candidatas. [Explorar 137 referencias](https://pedri77.github.io/study-offensive-security/papers.html).
+
 ## 2026-12-14 · Grafo de evidencia
 
 [F016C](docs/F016C_AI_SECURITY_OBSERVATORY_ADVANCED_DASHBOARD_UX_AND_KNOWLEDGE_GRAPH.md) incorpora navegación bilingüe por 60 relaciones, filtros, enlaces persistentes y comparación de cobertura científica.

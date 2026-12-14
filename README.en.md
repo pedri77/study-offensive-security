@@ -1,5 +1,7 @@
 # AI Security Observatory
 
+[Expanded bibliography](https://pedri77.github.io/study-offensive-security/papers.html?lang=en) · [F016D coverage and criteria in Spanish](docs/F016D_AI_SECURITY_OBSERVATORY_MASSIVE_DATA_EXPANSION_AND_COVERAGE.md)
+
 [Explore the evidence graph](https://pedri77.github.io/study-offensive-security/graph.html?lang=en) · [F016C methodology in Spanish](docs/F016C_AI_SECURITY_OBSERVATORY_ADVANCED_DASHBOARD_UX_AND_KNOWLEDGE_GRAPH.md)
 
 [Source freshness](https://pedri77.github.io/study-offensive-security/freshness.html) · [F016B methodology in Spanish](docs/F016B_AI_SECURITY_OBSERVATORY_AUTOMATED_DATA_INGESTION_AND_FRESHNESS.md)
