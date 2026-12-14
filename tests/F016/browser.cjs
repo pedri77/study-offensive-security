@@ -49,6 +49,9 @@ async function audit(){
       })
       console.log('F016 measurement',JSON.stringify({lang,width,ready,focus,download:rows.length,p95:perf,errors,...scan}))
       assert.deepEqual(errors,[])
+      assert.equal(scan.overflow,false)
+      assert(!scan.findings.some(([id])=>id==='link-in-text-block'))
+      assert(perf<=300)
       assert.equal(focus,'sort')
       await page.close()
     }

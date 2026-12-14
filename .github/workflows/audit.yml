@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['tests/F016/**', '.github/workflows/audit.yml']
+    paths: ['index.html','en.html','catalog.js','dashboard.en.js','tests/F016/**', '.github/workflows/audit.yml']
 permissions:
   contents: read
 jobs:
