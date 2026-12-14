@@ -45,6 +45,7 @@ def build():
     main=re.sub(r'>([^<>]+)<|(?:aria-label|placeholder|title|alt)="([^"]+)"',translate,'<header>'+main)
     main=main.replace('href="en.html" hreflang="en" lang="en"','href="./" hreflang="es" lang="es"')
     main=main.replace('study-offensive-security#readme','study-offensive-security/blob/main/README.en.md')
+    main=main.replace('href="graph.html"','href="graph.html?lang=en"')
     if set(D['html'])!=used:
         raise ValueError(set(D['html'])-used)
     inline,scripts=inline.split('</script>',1)
