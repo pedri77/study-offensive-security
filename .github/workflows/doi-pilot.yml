@@ -1,9 +1,6 @@
 name: F016D.3 DOI pilot
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/doi_pilot.py']
 permissions:
   contents: read
 jobs:

@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['science.*','data/v2/science/**','tests/F016D2/**','catalogs/005_benchmarks.json','.github/workflows/science.yml','data/v2/papers/**','scripts/f016d1.py','papers.*','tests/F016D/**','catalogs/002_papers.json','catalogs/F016D_papers.json','.github/workflows/papers.yml']
+    paths: ['scripts/doi_pilot.py','scripts/entities.py','science.*','data/v2/science/**','tests/F016D2/**','catalogs/005_benchmarks.json','.github/workflows/science.yml','data/v2/papers/**','scripts/f016d1.py','papers.*','tests/F016D/**','catalogs/002_papers.json','catalogs/F016D_papers.json','.github/workflows/papers.yml']
   pull_request:
-    paths: ['science.*','data/v2/science/**','tests/F016D2/**','catalogs/005_benchmarks.json','.github/workflows/science.yml','data/v2/papers/**','scripts/f016d1.py','papers.*','tests/F016D/**','catalogs/002_papers.json','catalogs/F016D_papers.json','.github/workflows/papers.yml']
+    paths: ['scripts/doi_pilot.py','scripts/entities.py','science.*','data/v2/science/**','tests/F016D2/**','catalogs/005_benchmarks.json','.github/workflows/science.yml','data/v2/papers/**','scripts/f016d1.py','papers.*','tests/F016D/**','catalogs/002_papers.json','catalogs/F016D_papers.json','.github/workflows/papers.yml']
 permissions:
   contents: read
 jobs:
@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - run: python3 -B scripts/entities.py
       - run: node tests/F016D/api.cjs
       - run: |
           npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1 axe-core@4.10.3

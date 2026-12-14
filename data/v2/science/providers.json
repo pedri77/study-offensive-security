@@ -1,0 +1,685 @@
+{
+  "observed_on": "2026-12-14",
+  "run": "https://github.com/pedri77/study-offensive-security/actions/runs/49300270868",
+  "observations": [
+    {
+      "id": "2025.trustnlp-main.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2025.trustnlp-main.1",
+      "title": "Beyond Text-to-SQL for IoT Defense: A Comprehensive Framework for Querying and Classifying IoT Threats",
+      "year": 2025,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2025.trustnlp-main.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2025.trustnlp-main.1",
+      "title": "Beyond Text-to-SQL for IoT Defense: A Comprehensive Framework for Querying and Classifying IoT Threats",
+      "year": 2025,
+      "work": "https://openalex.org/W4411119418",
+      "citations": 9,
+      "references": 43,
+      "institutions": [
+        [
+          "The University of Texas at San Antonio",
+          "https://ror.org/01kd65564"
+        ]
+      ]
+    },
+    {
+      "id": "2024.trustnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2024.trustnlp-1.1",
+      "title": "Beyond Turing: A Comparative Analysis of Approaches for Detecting Machine-Generated Text",
+      "year": 2024,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2024.trustnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2024.trustnlp-1.1",
+      "title": "Beyond Turing: A Comparative Analysis of Approaches for Detecting Machine-Generated Text",
+      "year": 2024,
+      "work": "https://openalex.org/W4401043320",
+      "citations": 4,
+      "references": 19,
+      "institutions": [
+        [
+          "Bandung Institute of Technology",
+          "https://ror.org/00apj8t60"
+        ],
+        [
+          "Faculty of Electrical Engineering and Computing in Zagreb",
+          "https://ror.org/04e90ca47"
+        ],
+        [
+          "Mohamed bin Zayed University of Artificial Intelligence",
+          "https://ror.org/0258gkt32"
+        ],
+        [
+          "University of Zagreb",
+          "https://ror.org/00mv6sv71"
+        ]
+      ]
+    },
+    {
+      "id": "2023.trustnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2023.trustnlp-1.1",
+      "title": "Towards Faithful Explanations for Text Classification with Robustness Improvement and Explanation Guided Training",
+      "year": 2023,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2023.trustnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2023.trustnlp-1.1",
+      "title": "Towards Faithful Explanations for Text Classification with Robustness Improvement and Explanation Guided Training",
+      "year": 2023,
+      "work": "https://openalex.org/W4385734102",
+      "citations": 14,
+      "references": 64,
+      "institutions": [
+        [
+          "Harbin Institute of Technology",
+          "https://ror.org/01yqg2h08"
+        ],
+        [
+          "Peng Cheng Laboratory",
+          "https://ror.org/03qdqbt06"
+        ]
+      ]
+    },
+    {
+      "id": "2025.fever-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2025.fever-1.1",
+      "title": "Automated Claim–Evidence Extraction for Political Discourse Analysis: A Large Language Model Approach to Rodong Sinmun Editorials",
+      "year": 2025,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2025.fever-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2025.fever-1.1",
+      "title": "Automated Claim–Evidence Extraction for Political Discourse Analysis: A Large Language Model Approach to Rodong Sinmun Editorials",
+      "year": 2025,
+      "work": "https://openalex.org/W4412889021",
+      "citations": 2,
+      "references": 15,
+      "institutions": [
+        [
+          "Yonsei University",
+          "https://ror.org/01wjejq96"
+        ]
+      ]
+    },
+    {
+      "id": "2024.fever-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2024.fever-1.1",
+      "title": "The Automated Verification of Textual Claims (AVeriTeC) Shared Task",
+      "year": 2024,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2024.fever-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2024.fever-1.1",
+      "title": "The Automated Verification of Textual Claims (AVeriTeC) Shared Task",
+      "year": 2024,
+      "work": "https://openalex.org/W4404781905",
+      "citations": 62,
+      "references": 45,
+      "institutions": [
+        [
+          "King's College London",
+          "https://ror.org/0220mzb33"
+        ],
+        [
+          "Korea Advanced Institute of Science and Technology",
+          "https://ror.org/05apxxy63"
+        ],
+        [
+          "Queen Mary University of London",
+          "https://ror.org/026zzn846"
+        ],
+        [
+          "University of Cambridge",
+          "https://ror.org/013meh722"
+        ]
+      ]
+    },
+    {
+      "id": "2025.privatenlp-main.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2025.privatenlp-main.1",
+      "title": "TUNI: A Textual Unimodal Detector for Identity Inference in CLIP Models",
+      "year": 2025,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2025.privatenlp-main.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2025.privatenlp-main.1",
+      "title": "TUNI: A Textual Unimodal Detector for Identity Inference in CLIP Models",
+      "year": 2025,
+      "work": "https://openalex.org/W4411119871",
+      "citations": 17,
+      "references": 67,
+      "institutions": [
+        [
+          "Nanyang Technological University",
+          "https://ror.org/02e7b5302"
+        ],
+        [
+          "Southeast University",
+          "https://ror.org/04ct4d772"
+        ]
+      ]
+    },
+    {
+      "id": "2025.uncertainlp-main.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2025.uncertainlp-main.1",
+      "title": "Uncertainty-driven Partial Diacritization for Arabic Text",
+      "year": 2025,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2025.uncertainlp-main.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2025.uncertainlp-main.1",
+      "title": "Uncertainty-driven Partial Diacritization for Arabic Text",
+      "year": 2025,
+      "work": "https://openalex.org/W4416033703",
+      "citations": 1,
+      "references": 17,
+      "institutions": [
+        [
+          "Mohamed bin Zayed University of Artificial Intelligence",
+          "https://ror.org/0258gkt32"
+        ]
+      ]
+    },
+    {
+      "id": "2025.blackboxnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2025.blackboxnlp-1.1",
+      "title": "CE-Bench: Towards a Reliable Contrastive Evaluation Benchmark of Interpretability of Sparse Autoencoders",
+      "year": 2025,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2025.blackboxnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2025.blackboxnlp-1.1",
+      "title": "CE-Bench: Towards a Reliable Contrastive Evaluation Benchmark of Interpretability of Sparse Autoencoders",
+      "year": 2025,
+      "work": "https://openalex.org/W4416037585",
+      "citations": 6,
+      "references": 18,
+      "institutions": [
+        [
+          "The Ohio State University",
+          "https://ror.org/00rs6vg23"
+        ]
+      ]
+    },
+    {
+      "id": "2024.uncertainlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2024.uncertainlp-1.1",
+      "title": "Calibration-Tuning: Teaching Large Language Models to Know What They Don’t Know",
+      "year": 2024,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2024.uncertainlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2024.uncertainlp-1.1",
+      "title": "Calibration-Tuning: Teaching Large Language Models to Know What They Don’t Know",
+      "year": 2024,
+      "work": "https://openalex.org/W7126433453",
+      "citations": 81,
+      "references": 32,
+      "institutions": []
+    },
+    {
+      "id": "2024.genbench-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2024.genbench-1.1",
+      "title": "Evaluating the fairness of task-adaptive pretraining on unlabeled test data before few-shot text classification",
+      "year": 2024,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2024.genbench-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2024.genbench-1.1",
+      "title": "Evaluating the fairness of task-adaptive pretraining on unlabeled test data before few-shot text classification",
+      "year": 2024,
+      "work": "https://openalex.org/W4404782346",
+      "citations": 7,
+      "references": 47,
+      "institutions": []
+    },
+    {
+      "id": "2024.blackboxnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2024.blackboxnlp-1.1",
+      "title": "Optimal and efficient text counterfactuals using Graph Neural Networks",
+      "year": 2024,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2024.blackboxnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2024.blackboxnlp-1.1",
+      "title": "Optimal and efficient text counterfactuals using Graph Neural Networks",
+      "year": 2024,
+      "work": "https://openalex.org/W4404752307",
+      "citations": 8,
+      "references": 51,
+      "institutions": [
+        [
+          "National Technical University of Athens",
+          "https://ror.org/03cx6bg69"
+        ]
+      ]
+    },
+    {
+      "id": "2023.fever-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2023.fever-1.1",
+      "title": "Rethinking the Event Coding Pipeline with Prompt Entailment",
+      "year": 2023,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2023.fever-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2023.fever-1.1",
+      "title": "Rethinking the Event Coding Pipeline with Prompt Entailment",
+      "year": 2023,
+      "work": "https://openalex.org/W4386576840",
+      "citations": 7,
+      "references": 34,
+      "institutions": [
+        [
+          "ETH Zurich",
+          "https://ror.org/05a28rw58"
+        ],
+        [
+          "Swiss Data Science Center",
+          "https://ror.org/02hdt9m26"
+        ]
+      ]
+    },
+    {
+      "id": "2023.genbench-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2023.genbench-1.1",
+      "title": "90% F1 Score in Relation Triple Extraction: Is it Real?",
+      "year": 2023,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2023.genbench-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2023.genbench-1.1",
+      "title": "90% F1 Score in Relation Triple Extraction: Is it Real?",
+      "year": 2023,
+      "work": "https://openalex.org/W4389524343",
+      "citations": 2,
+      "references": 29,
+      "institutions": [
+        [
+          "Tata Consultancy Services (India)",
+          "https://ror.org/01b9n8m42"
+        ]
+      ]
+    },
+    {
+      "id": "2023.blackboxnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2023.blackboxnlp-1.1",
+      "title": "Knowledge-Grounded Natural Language Recommendation Explanation",
+      "year": 2023,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2023.blackboxnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2023.blackboxnlp-1.1",
+      "title": "Knowledge-Grounded Natural Language Recommendation Explanation",
+      "year": 2023,
+      "work": "https://openalex.org/W4389518400",
+      "citations": 10,
+      "references": 46,
+      "institutions": [
+        [
+          "Robert Bosch (Germany)",
+          "https://ror.org/01fe0jt45"
+        ],
+        [
+          "Robert Bosch (India)",
+          "https://ror.org/04my8ty22"
+        ],
+        [
+          "Robert Bosch (United States)",
+          "https://ror.org/02venad53"
+        ],
+        [
+          "University of Florida",
+          "https://ror.org/02y3ad647"
+        ]
+      ]
+    },
+    {
+      "id": "2022.fever-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2022.fever-1.1",
+      "title": "Retrieval Data Augmentation Informed by Downstream Question Answering Performance",
+      "year": 2022,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2022.fever-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2022.fever-1.1",
+      "title": "Retrieval Data Augmentation Informed by Downstream Question Answering Performance",
+      "year": 2022,
+      "work": "https://openalex.org/W4285236375",
+      "citations": 10,
+      "references": 16,
+      "institutions": [
+        [
+          "Allen Institute for Artificial Intelligence",
+          "https://ror.org/05w520734"
+        ],
+        [
+          "University of Washington",
+          "https://ror.org/00cvxb145"
+        ]
+      ]
+    },
+    {
+      "id": "2022.privatenlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2022.privatenlp-1.1",
+      "title": "Differential Privacy in Natural Language Processing The Story So Far",
+      "year": 2022,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2022.privatenlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2022.privatenlp-1.1",
+      "title": "Differential Privacy in Natural Language Processing The Story So Far",
+      "year": 2022,
+      "work": "https://openalex.org/W4287889073",
+      "citations": 79,
+      "references": 49,
+      "institutions": [
+        [
+          "Technical University of Munich",
+          "https://ror.org/02kkvpp62"
+        ]
+      ]
+    },
+    {
+      "id": "2022.trustnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2022.trustnlp-1.1",
+      "title": "An Encoder Attribution Analysis for Dense Passage Retriever in Open-Domain Question Answering",
+      "year": 2022,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2022.trustnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2022.trustnlp-1.1",
+      "title": "An Encoder Attribution Analysis for Dense Passage Retriever in Open-Domain Question Answering",
+      "year": 2022,
+      "work": "https://openalex.org/W4287888903",
+      "citations": 14,
+      "references": 53,
+      "institutions": [
+        [
+          "University of Waterloo",
+          "https://ror.org/01aff2v68"
+        ]
+      ]
+    },
+    {
+      "id": "2022.blackboxnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2022.blackboxnlp-1.1",
+      "title": "A Minimal Model for Compositional Generalization on gSCAN",
+      "year": 2022,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2022.blackboxnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2022.blackboxnlp-1.1",
+      "title": "A Minimal Model for Compositional Generalization on gSCAN",
+      "year": 2022,
+      "work": "https://openalex.org/W4385573256",
+      "citations": 3,
+      "references": 35,
+      "institutions": [
+        [
+          "Technical University of Munich",
+          "https://ror.org/02kkvpp62"
+        ]
+      ]
+    },
+    {
+      "id": "2021.fever-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2021.fever-1.1",
+      "title": "The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task",
+      "year": 2021,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2021.fever-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2021.fever-1.1",
+      "title": "The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task",
+      "year": 2021,
+      "work": "https://openalex.org/W3212606841",
+      "citations": 237,
+      "references": 27,
+      "institutions": [
+        [
+          "King's College London",
+          "https://ror.org/0220mzb33"
+        ],
+        [
+          "University of Cambridge",
+          "https://ror.org/013meh722"
+        ]
+      ]
+    },
+    {
+      "id": "2021.privatenlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2021.privatenlp-1.1",
+      "title": "Understanding Unintended Memorization in Language Models Under Federated Learning",
+      "year": 2021,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2021.privatenlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2021.privatenlp-1.1",
+      "title": "Understanding Unintended Memorization in Language Models Under Federated Learning",
+      "year": 2021,
+      "work": "https://openalex.org/W3170672407",
+      "citations": 121,
+      "references": 38,
+      "institutions": [
+        [
+          "Google (United States)",
+          "https://ror.org/00njsd438"
+        ]
+      ]
+    },
+    {
+      "id": "2021.trustnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2021.trustnlp-1.1",
+      "title": "Interpretability Rules: Jointly Bootstrapping a Neural Relation Extractorwith an Explanation Decoder",
+      "year": 2021,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2021.trustnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2021.trustnlp-1.1",
+      "title": "Interpretability Rules: Jointly Bootstrapping a Neural Relation Extractorwith an Explanation Decoder",
+      "year": 2021,
+      "work": "https://openalex.org/W3169128440",
+      "citations": 4,
+      "references": 32,
+      "institutions": [
+        [
+          "University of Arizona",
+          "https://ror.org/03m2x1q45"
+        ]
+      ]
+    },
+    {
+      "id": "2021.blackboxnlp-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2021.blackboxnlp-1.1",
+      "title": "To what extent do human explanations of model behavior align with actual model behavior?",
+      "year": 2021,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2021.blackboxnlp-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2021.blackboxnlp-1.1",
+      "title": "To what extent do human explanations of model behavior align with actual model behavior?",
+      "year": 2021,
+      "work": "https://openalex.org/W3116662254",
+      "citations": 28,
+      "references": 48,
+      "institutions": [
+        [
+          "Johns Hopkins University",
+          "https://ror.org/00za53h95"
+        ],
+        [
+          "Meta (United States)",
+          "https://ror.org/01zbnvs85"
+        ],
+        [
+          "University of North Carolina at Chapel Hill",
+          "https://ror.org/0130frc33"
+        ]
+      ]
+    },
+    {
+      "id": "2021.nlp4if-1.1",
+      "provider": "crossref",
+      "status": "match",
+      "doi": "10.18653/v1/2021.nlp4if-1.1",
+      "title": "Identifying Automatically Generated Headlines using Transformers",
+      "year": 2021,
+      "references": 0,
+      "internal_dois": []
+    },
+    {
+      "id": "2021.nlp4if-1.1",
+      "provider": "openalex",
+      "status": "match",
+      "doi": "10.18653/v1/2021.nlp4if-1.1",
+      "title": "Identifying Automatically Generated Headlines using Transformers",
+      "year": 2021,
+      "work": "https://openalex.org/W3158796155",
+      "citations": 18,
+      "references": 16,
+      "institutions": [
+        [
+          "Ludwig-Maximilians-Universität München",
+          "https://ror.org/05591te55"
+        ],
+        [
+          "University of Sheffield",
+          "https://ror.org/05krs5044"
+        ]
+      ]
+    }
+  ]
+}

@@ -21,7 +21,7 @@ async function run(){
    await page.locator('details button').first().click()
    assert(await page.locator('#connections button').count()>0)
    const select=page.locator('select').first()
-   for(const [key,count] of [['acl',486],['arxiv',137],['citations',88],['evidence',5]]) {
+   for(const [key,count] of [['pilot',23],['orcid',211],['ror',21],['acl',486],['arxiv',137],['citations',88],['evidence',5]]) {
     await select.selectOption(key)
     assert.equal(await n(),count)
    }
@@ -33,6 +33,16 @@ async function run(){
    await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')})
    const ids=await page.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>v.id))
    assert.deepEqual(ids,[])
+   await select.selectOption('all')
+   await page.fill('input','2025.trustnlp-main.1')
+   await page.selectOption('#paper','2025.trustnlp-main.1')
+   assert.equal(await page.locator('#providers a').count(),3)
+   assert.equal(await page.locator('a[href^="https://orcid.org/"]').count(),4)
+   await page.fill('input','0000-0003-3479-2774')
+   assert(await n()>0)
+   await page.fill('input','01kd65564')
+   assert(await n()>0)
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
    await page.close()
   }
  }finally{await browser.close()}
